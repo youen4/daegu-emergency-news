@@ -1,9 +1,16 @@
 {
-  "generatedAt": "2026-11-28T07:59:35.041035+00:00",
+  "generatedAt": "2026-11-28T17:37:47.509194+00:00",
   "categories": {
     "emergency_general": {
       "label": "응급의료 일반",
       "items": [
+        {
+          "title": "\"중증응급환자 이송·수용 점검\"…경북소방, 포항성모병원과 맞손",
+          "source": "국제뉴스",
+          "date": "2026.11.28.(토) 23:05",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1SRmlLX2NpTDh0MG95Q0pDa1doalFETzNBT0ZVR1YzbmpWTjF4ODNJRXJLTkFJckUwWUFiM0FCMlRJTHo5MlpwUWR3NG5wQUVWU1Q1VEtsc3REeWg1STU3QUJzX3FfQkVyWDF4NkNn?oc=5",
+          "region": "national"
+        },
         {
           "title": "인천시, 응급·공공의료 미래발전 심포지엄 열어… 이송·수용 협력 방안 논의",
           "source": "국민기자뉴스",
@@ -72,15 +79,7 @@
     },
     "er_runaround": {
       "label": "응급실 뺑뺑이",
-      "items": [
-        {
-          "title": "[인터뷰] 응급실 뺑뺑이 '쌍둥이 비극' 아버지 \"응급체계 작동 안해, 정부 규명 필요\"",
-          "source": "더팩트",
-          "date": "2026.11.25.(수) 17:02",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE02SFJPc3ljdEtHTktuSlZmNGJvQ09ETzRWci1qY3EyTFdfYnUtMnlDRm82by1Gb2xtZWJ1R3Z6X0FpamduNGVPc3lPQnZ4Vmpu0gFQQVVfeXFMTTZIUk9zeWN0S0dOS25KVmY0Ym9DT0RPNFZyLWpjcTJMV19idS0yeUNGbzZvLUZvbG1lYnVHdnpfQWlqZ240ZU9zeU9CdnhWam4?oc=5",
-          "region": "national"
-        }
-      ],
+      "items": [],
       "error": null
     },
     "disaster": {
@@ -111,7 +110,7 @@
           "title": "고양시, 터널 복합재난 대응훈련 실시",
           "source": "잡포스트",
           "date": "2026.11.26.(목) 10:18",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0zc1FxZFFuUW9NNkJCd2J3ZnpGTmFtOU1CNkZuNjNWSEJFQmljM1UxRkZaMlMwV050dlBENEU1QjUxYTdNZXVtNHZHY0hydU1XMnFiWWlPYjJfWVhyUUlJT2xNM1Z0dnhWYUNXdGtrYm1pUdIBckFVX3lxTE0zc1FxZFFuUW9NNkJCd2J3ZnpGTmFtOU1CNkZuNjNWSEJFQmljM1UxRkZaMlMwV050dlBENEU1QjUxYTdNZXVtNHZHY0hydU1XMnFiWWlPYjJfWVhyUUlJT2xNM1Z0dnhWYUNXdGtrYm1pUQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1xendDNEFqdzVLUDE2RkJ5V3RfQXp4Q2gydy1Tc2xkbEVDeUdubWZmejNqWnoyMDZXaUhMM25lVk9IY012MnR4dWdybVFDWDJ5OHlMTGJjNE92bnNnRUFxamNCV3dQcDNFRnJ4cGVB0gFyQVVfeXFMTTNzUXFkUW5Rb002QkJ3YndmekZOYW05TUI2Rm42M1ZIQkVCaWMzVTFGRloyUzBXTnR2UEQ0RTVCNTFhN01ldW00dkdjSHJ1TVcycWJZaU9iMl9ZWHJRSUlPbE0zVnR2eFZhQ1d0a2tibWlR?oc=5",
           "region": "national"
         },
         {
@@ -131,7 +130,7 @@
           "title": "병원서 숨지면 범죄인가",
           "source": "일요시사",
           "date": "2026.11.26.(목) 15:39",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBjcXRpUlg5ZV9nektnMTBJdk9nUXFlREs0WU9JdWM3Ri03VWdYQlFGaW9JQ0FjNEdyREhKbXFKMzZLMnVLbW9BakpIeFlGVzVaeXBoZ0Rid1FKYWhfaWJneXo1MUQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBERnZDZmdpZEIxU2wybENpTWtuaWVHUnBQUm4yYzBMelh5azJOemI1S3U3S0FYX21NWXJUVG03YUpnRlFyMDUxNW5yODBJeWlDYjJGWmxEbWtXR1BkeThac3VR?oc=5",
           "region": "national"
         }
       ],
@@ -225,13 +224,6 @@
           "region": "national"
         },
         {
-          "title": "광주 신현초등학교, 생명을 살리는 소중한 첫걸음, 직접 몸으로 익힌다! 광주소방서 연계 '5학년 심폐소생술 안전교육' 진행",
-          "source": "뉴스라이트",
-          "date": "2026.11.27.(금) 13:50",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1PWmRFMVhNX0NlcDhFQnNtazJUZ2RmeEFDT0JGdkRtZHlWZFpvN3lhSmE3UGN5cTdvZ1FnZENoaFRtYXFNSUthb25aTElpQVZZUmlLQ2YtemRsQUw5S1E0?oc=5",
-          "region": "national"
-        },
-        {
           "title": "쿠팡, 단체 헌혈 캠페인 진행···“임직원과 함께하는 따뜻한 나눔“",
           "source": "이뉴스투데이",
           "date": "2026.11.27.(금) 12:20",
@@ -249,7 +241,7 @@
           "title": "쿠팡, 임직원 헌혈 캠페인 진행…\"생명 살리는 따뜻한 나눔\"",
           "source": "뉴스;트리",
           "date": "2026.11.27.(금) 10:35",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9pVWNfYlJzUDMxTWNyd0JyMGowZmhkdnVmTExvV1ROU2hCdDduTUVPdGExZ0ZrRGlfTGFSUVcxNl9zWW9wZ2ljSV9tUGJzaEtSWDY5b3FmNXoyeWtn?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5DMnoyQWhwd2JLUm42VWd6dThmVWk0akMtNnpicEppSWY5ejlJWHNlbU8zdFB2ZDc5ZGlCbHBtQXRZN2dRcTJ1SkdoYmJ5amktQllDS09JUzEyQUN4d1V1d3p3?oc=5",
           "region": "national"
         },
         {
@@ -263,7 +255,7 @@
           "title": "쿠팡, 광진구서 임직원 단체 헌혈…헌혈증 기부",
           "source": "브릿지경제",
           "date": "2026.11.27.(금) 10:07",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Qa29EMzJNNnE3OEY0WEF3WlhvYzZHZ1F6TmlfbE93cUFGVkRfQnlfZVpwNW9uaTd0Wmkta0pvUW84aFV4NG5JZktVbV9lX0hILV96UV9JZTUwUQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBSQ2prZ0htRV9VWEhUa010SXU5cTd2eUd4MWlaZXJzX01LWHRRM2lyUEZkWklCN2l1SjJLbHc1aDF4dm92R1ROeU9TRUxycnE0cm40MW1ZSQ?oc=5",
           "region": "national"
         },
         {
@@ -319,7 +311,7 @@
           "title": "[ESG] ﻿쿠팡, 임직원 헌혈 캠페인 전개",
           "source": "비즈니스리포트",
           "date": "2026.11.27.(금) 09:12",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBhZENlMDRHMHdVb19mNmM4eTVvTHRtMDczWHRTeENoVmxxX2owRDYyLXo2czFtUXRUQ09CYklHenE1Ny1jcGtDOGtrTThoLWk2X1YtczBHM0RZTmFMY2FaVEVqcGpleV8yTGY0Wmk1Yw?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE12eUYxM3FraFlFd0xZNjBwNk9QbFB2Y3dhZTQzS3dxZEcyZ0pFTDZkaVdUM0JlRU1QalZvblFYYjgtQlFucDRtOUEyWW1oLVRTS194UTVuNmVMVlVTQ29QeURWTzI1ZmRneVktTEhVOEI?oc=5",
           "region": "national"
         },
         {
@@ -341,6 +333,13 @@
           "source": "OhmyNews",
           "date": "2026.11.26.(목) 17:28",
           "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBDVHdLaThqSzBvSnMxSHpTMjZtelR5SUhyTWxMdjBPcFpZeU8yYUFUQ2Q3dzRRaWg1MkFnZ1d2bGV3QndtR2tmNDZRQnRILU9BaUt2RHFUT1RZeTZSUklFTTAtNHQyUlJmYWd1RFlVLVQ3TlRB?oc=5",
+          "region": "national"
+        },
+        {
+          "title": "연구실 사고 누적 45건···안전교육 넘어 구조적 대책 필요",
+          "source": "이대학보",
+          "date": "2026.11.26.(목) 17:00",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBKaE5oVUJHT2RvMmU5Q3JGdEpxbklEb3ZERlBfa2p1RThHb0NHMU14MlpVWFR5eEJ1WEc1bmlkNl9rZEZXY25WUmRQa3B1TXNwUm5hcDFtX0dKbGRKYXM1bnZHOHpuSTJ0QkHSAW5BVV95cUxPOF9MU0VjWF9sVWFqMXFPeXMxS3EzZ0JhRHBBQ3pUMXlGU04zdzJHZFNGVDh2cGREV2JWaVdQSm53WDgxaGJsa2tYYlJLbWJiUFpJSjhKMEZwLVRPY1kxYWV4ODZENWxkZEkwbDAyQQ?oc=5",
           "region": "national"
         },
         {
