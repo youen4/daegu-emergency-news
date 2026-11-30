@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T17:57:34.720600+00:00",
+  "generatedAt": "2026-11-30T00:25:30.191436+00:00",
   "categories": {
     "emergency_general": {
       "label": "응급의료 일반",
@@ -33,13 +33,6 @@
           "region": "national"
         },
         {
-          "title": "경상북도 소방본부, 중증응급환자 이송·수용 협력체계 강화",
-          "source": "국제i저널",
-          "date": "2026.11.27.(금) 12:48",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1fLUdCNnN5dk1NbG5ZRzNyR1dRZTB0aHcxRENuZmsxMXViV1FCa0Z3Xzg3VmhlcXh0Nm5VN05mdGdTWlc2bDZZMVJydlpGVEtTOWluMkFqR2lHOGZCQzRheVFqMlBGWWc?oc=5",
-          "region": "national"
-        },
-        {
           "title": "인천시, 응급·공공의료 미래발전 심포지엄…\"이송·수용 협력 방안 논의\"",
           "source": "어반톡",
           "date": "2026.11.27.(금) 12:21",
@@ -51,13 +44,6 @@
           "source": "복지투데이",
           "date": "2026.11.27.(금) 10:20",
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9teFpqUUdqYk5EVk5rbHhKT1dza05kZ2IwMWlKeUtUV0w5cjRxcXc4aW1oOG9vV2VobmplVlFwX3BTQ1ZueC1DTFhlN28wMGd4VUpHc1VNaDQtcmstZ0xsSjBvRjBRMTlsbTAwYw?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "인천시, 응급·공공의료 발전 심포지엄 개최··· 기관 협력과 환자 이송 논의",
-          "source": "인천투데이",
-          "date": "2026.11.27.(금) 08:47",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ackpJMEVwLS13eVU2R3UxSUxvOHBzb2VwR1Y1WElKTE5ZSTBYbXllaVVSaFNSQ21UNExHdW42TnBnVHh6Z1hfT2p5OXlzWTZfQWVWeHF5QTNWdHhkNDZENlhPYnJrempjTjVxa0lZX0s?oc=5",
           "region": "national"
         }
       ],
@@ -100,13 +86,6 @@
           "region": "national"
         },
         {
-          "title": "국립소방병원, ‘제1회 소방의학 국제 심포지엄’ 성료… 대한민국 소방의학의 새 지평 열어",
-          "source": "한국의약통신",
-          "date": "2026.11.29.(일) 07:52",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBScGpzbFc1WFA1aEtiZXo4R0tCOUNTbnBQTkFobEYwU0N0OW8yRkdlemdobXdra3UtazZsYkxibENOTFhEOWRQM09YWjlnTGFvU0FlWTgwckQ3WkxSU3g5Y2NLeVc4MmtjblNr?oc=5",
-          "region": "national"
-        },
-        {
           "title": "구미소방서, 유관기관 합동 ‘긴급구조종합·다수사상자 구급대응훈련’ 실시",
           "source": "영남경제",
           "date": "2026.11.28.(토) 17:20",
@@ -114,17 +93,17 @@
           "region": "national"
         },
         {
+          "title": "국립소방병원, ‘제1회 소방의학 국제 심포지엄’ 개최",
+          "source": "메디팜뉴스",
+          "date": "2026.11.27.(금) 15:07",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1DMDN6ZV9fd3dUTzZ1M2NMcm03M0RJRkFEaGlJU0pnY1Z6RmNHTnRYNmx5NTBEMi15ZWo4OVBLNGdFaGhRWUFRcEI4OG5PeHVaZmZJV3JmUVpaeXRKbk9XSzJYeFR6WXEzSWE5TkRkOHZRTmZEUWfSAXZBVV95cUxNQzAzemVfX3d3VE82dTNjTHJtNzNESUZBRGhpSVNKZ2NWekZjR050WDZseTUwRDIteWVqODlQSzRnRWhoUVlBUXBCODhuT3h1WmZmSVdyZlFaWnl0Sm5PV0syWHhUellxM0lhOU5EZDh2UU5mRFFn?oc=5",
+          "region": "national"
+        },
+        {
           "title": "동아대 재난관리학과 김동욱 박사과정생, 경인행정학회 학술대회 ‘대상’",
           "source": "부산일보",
           "date": "2026.11.27.(금) 14:20",
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1SWlJTdTUtaVJ0Q2p3UE81UGJNVFBDZDJsZzNpV2hoTVFwTDBwR3hRUm45TEZ4VDhoV0xNdHVfSFR3QlA0VlB5Szllb2U3LWVFLXhVOGtYaWo3Y2tSWDU1NmIxQWF6TUYyUkI4UnBVRFljQmxndWdFTA?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "다친 소방관의 현장 복귀, 스포츠의학에서 길 찾는다",
-          "source": "간호사신문",
-          "date": "2026.11.27.(금) 12:14",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE44dXhDbFBsUVlnbTg5UWFEUDJtSUhPQ1FjTmlGNkZxVGhzcmNmT3RKU28wTnRsd3A4MDlkNXlSY1pGQjRIOWMxVlFhYTloUVpuNTFfR1FNd2RmR3JvQllDT2ptNDFDcV9iWU4tNmtn?oc=5",
           "region": "national"
         },
         {
@@ -153,6 +132,20 @@
       "label": "기타",
       "items": [
         {
+          "title": "이랜드그룹, 헌혈문화 확산 공로로 한마음혈액원 감사패 수상",
+          "source": "매일일보",
+          "date": "2026.11.30.(월) 09:13",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBzeHh4aHZYbVNzVDFUb0RFQ1FGd29hTkk0ZVg1enMwUjYyY2QzeC1sVVpLVTZnME9NNDRhejVjS2c1cnF3OHRKWEtvNU1DeFMzajdRTnlDU3dkSzJZSWlTMjNYN1E?oc=5",
+          "region": "national"
+        },
+        {
+          "title": "평택도시공사, 올해 네 번째 사랑의 헌혈 행사 진행",
+          "source": "비욘드포스트",
+          "date": "2026.11.30.(월) 09:08",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9NNFhHNEJRdWRxZHRtMTJNZmx1MVBNOVpSV2RRdUE2Njd1emUzczYzOHgwOVlvcVUzV25XOHpyWmVYaEViX1YwU0RCdHNZalNLM1VJS0x3S0xDbThyZXJDbDVzdGUtZnZacjZGQnRGSW5OR1JNQVZTSDZpZTA?oc=5",
+          "region": "national"
+        },
+        {
           "title": "대구시, 전국 최초 ‘두근대구 심폐소생술 청년 서포터즈’ 첫해 활동 마무리",
           "source": "시사뉴스",
           "date": "2026.11.30.(월) 02:43",
@@ -178,6 +171,20 @@
           "source": "일간투데이",
           "date": "2026.11.29.(일) 09:08",
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB6cVNJZWw0NmZ1Ulg4YXUwVkozbHFTcTZnTHpHTnVKcnY4UUhqNFpZV081TUxrYUFLcHlmS1hMUnZFV1A4aE9URzVzTk5oTE90aFFTc0NrX3lISUdtVFZ1RlVVSi1RbWR1OHBz?oc=5",
+          "region": "national"
+        },
+        {
+          "title": "[발행인 칼럼]안전은 생명을 지키기 위한 최소한의 약속",
+          "source": "안전정보",
+          "date": "2026.11.28.(토) 15:19",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9tREdhdE9kZGZsQU1hWnVXSWE4ZktCeDhzQ0k0TlRITmZpbnFKbzJSQVNaSF9Tcjc1dUYxOW9rN1dmZ0wxTWRobHdjYXEwZF83TTZpcXNzLXc5M1FXdl9JRUN1VERkVzdZ?oc=5",
+          "region": "national"
+        },
+        {
+          "title": "자발적인 헌혈을 통해 긍정적인 가치를 전파합니다.",
+          "source": "Vietnam.vn",
+          "date": "2026.11.28.(토) 15:16",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSWc1aU9tZUg3UW5Ga2lGSjZoMGxGV2FKMEViUVYyUVV4dWZPRnYzVVh4VHZ6LTdQT19nYlZWYUF0UnNGNGl4TnVtUmx0RFVZbmR6WE40bHlqQmVXVGtPQWVITGZ6cFBzZ0RrMXNHNHZEVkM0SW81REh6UDFreEpvYmZweXNMR1ZGNXN4bTM4VQ?oc=5",
           "region": "national"
         },
         {
@@ -209,6 +216,13 @@
           "region": "national"
         },
         {
+          "title": "울릉군보건의료원, 심폐소생술(CPR) 교육으로 지역사회 응급대응 역량 강화",
+          "source": "코리아타임뉴스",
+          "date": "2026.11.27.(금) 18:30",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBuTUt2TlFKc0kyUmxWTTJRYmtaZXpiczhnR01qNUwyMk82dURibGExWF9BUG1Eb09EWE5JNXgyVU5sZ3lhcXpiUGl3dXlyMEF5Sk5UX2NoYkJfVEMxc0xITldGTlN3aUNWemc?oc=5",
+          "region": "national"
+        },
+        {
           "title": "한국건강관리협회 부산동부검진센터(동래), 부산혈액원과 함께하는‘임직원 사랑의 헌혈봉사’실시",
           "source": "국제신문",
           "date": "2026.11.27.(금) 18:15",
@@ -216,17 +230,17 @@
           "region": "national"
         },
         {
-          "title": "울릉군보건의료원, 심폐소생술(CPR) 교육으로 지역사회 응급대응 역량 강화",
-          "source": "한경일보",
-          "date": "2026.11.27.(금) 17:51",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE85ZE1xWE9adkVpMzAwWGNGSlA2NWlrdTVWM0ZxVHRpM3BWNjIzUDBkcTM5NzFSZklRX1NTYWUyMnJKY1N2REJpQU15VXYySmFZRnRRa0JRZnlTU1pLWkJTVlpLNFg4TUk?oc=5",
-          "region": "national"
-        },
-        {
           "title": "쿠팡 임직원 단체 헌혈…헌혈증 기부 예정",
           "source": "르몽드디플로마티크",
           "date": "2026.11.27.(금) 17:38",
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA5YTlmdGdCWmFfQWVoX1R3RzU2WFdSMnpHcENwVWRNRF9XZE9nYzI3dHRrbm4td2JkbkNyTVBfRUktUDFEZDBSUFhXZ0ZyV0F0bWpTQmx5NW1LeFZqS3RycVFBMHRwNlVMT1HSAW5BVV95cUxNd1liOGNFcnV5cDM2RC16aU81cU51SFI3ZkRwbnZ4QXpvUVU2NnJqZVh1b1RTejMtOHlLNE43QV9VYzl4bXFEcmhCdXVPVDRZa2tOOHlVWjFPUDdwNlVfVDdwelJQZXlROVZILUU3dw?oc=5",
+          "region": "national"
+        },
+        {
+          "title": "한세실업, 국내외 지역 맞춤형 사회공헌",
+          "source": "한국섬유신문",
+          "date": "2026.11.27.(금) 16:59",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBVQkxHSmhRYWIyR1U0UWdjMmZOalFwdFJKdWlzdGdSMDJHcFlTSGZLY3BjN0V6RkEzaExCSkMtQ245NXJuWWxJQllKTWVyZ0hTLUVmdTBSX1d3Z3FWS09xblpXaWlMeGhi?oc=5",
           "region": "national"
         },
         {
@@ -244,6 +258,13 @@
           "region": "national"
         },
         {
+          "title": "쿠팡 임직원, 연말 맞아 헌혈 봉사활동…헌혈증 기부 추진",
+          "source": "메가경제",
+          "date": "2026.11.27.(금) 14:53",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBaQVYyV0loTlJtVVRabTBSam1TREZRNVJybHdBY1gzbnlLU0IwcjU2UGhqN1FtdFNObjRWZmtVNmJON1ZxMXVQM2FVM1hjcWdtdElxelZETldWRVp0MWFpZGpXQ3RlX3IxaFRtVWZORkE2d9IBckFVX3lxTFBaQVYyV0loTlJtVVRabTBSam1TREZRNVJybHdBY1gzbnlLU0IwcjU2UGhqN1FtdFNObjRWZmtVNmJON1ZxMXVQM2FVM1hjcWdtdElxelZETldWRVp0MWFpZGpXQ3RlX3IxaFRtVWZORkE2dw?oc=5",
+          "region": "national"
+        },
+        {
           "title": "쿠팡, 한마음혈액원과 임직원 헌혈 봉사활동 진행",
           "source": "헬로티",
           "date": "2026.11.27.(금) 14:23",
@@ -251,24 +272,24 @@
           "region": "national"
         },
         {
-          "title": "쿠팡, 단체 헌혈 캠페인 진행···“임직원과 함께하는 따뜻한 나눔“",
-          "source": "이뉴스투데이",
-          "date": "2026.11.27.(금) 12:20",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4xSlNmTFBoc08weGtfNkcyc3dkZXVyc2dCRk1FUlZzanRkc0VWZlZuejBkakVyODZJTFZ6MUhjQm9ndWFmLVdEa291VGlXUjhvelBpOEtDRDZWZ09XNEVwZU9BNGMzaFd4T0J0MC16ZFPSAXRBVV95cUxPU0xKenItMElXV1J6b1E2NnZIbUFJcWJFSzRYQ3JRMG82bHJiMjJkUmwtTmJpbnpWa1hIYmxpeFVrZWg5NTNMUGs2YW05d19wa3JZR090c3BVbTV5VGVUdGZQdEZhVTNtQzZsVW55bjBnT2pmMg?oc=5",
+          "title": "한세실업, 국경 넘은 상생 실천… 장학금부터 헌혈·환경보전까지",
+          "source": "뉴스탭",
+          "date": "2026.11.27.(금) 12:48",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5BcmlIQTA3RWlsRGpKOGhsQnI4NExjNzN3b2ZWMlYyOC1KTV9pS242V043Rm9KWVRlQm81Y1hZWXhlcGZDMGM0d0tOWUNZSUVjaVl2cGZCa2pWOTM4ZzdYQWVsdTlEeXlDRllHUg?oc=5",
           "region": "national"
         },
         {
-          "title": "쿠팡, 임직원 헌혈 캠페인…생명 나눔 실천",
-          "source": "백세시대",
-          "date": "2026.11.27.(금) 11:28",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ZNnNKU0FWalBOUXNKbmp1c1ZXVkRJNU1naWRZSTU3YUhMN3NxRHR5bEotU1lRLWtfUWU1Y0VFbkptS2pRaS1WLTktQ3BPenQtNmI5ZTFBaDRPNHJjODhVOFctZmRKTkx3MzRV?oc=5",
+          "title": "쿠팡, 단체 헌혈 캠페인 진행···“임직원과 함께하는 따뜻한 나눔“",
+          "source": "이뉴스투데이",
+          "date": "2026.11.27.(금) 12:20",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBzcFpjMmEtX1RuREJNMFhCYlBZc3Mtd0ZrMlhfdmtQSFNMWDgzMEZ2TzlUM2NMcG9yZzUzRmw4S05Yd0k3dXpWYkVsbjdwcnNKMjl5cHp5ZXg3dDh5NmpkNldPbmNKNTlUX252c3dUZkRZQdIBdEFVX3lxTE9TTEp6ci0wSVdXUnpvUTY2dkhtQUlxYkVLNFhDclEwbzZscmIyMmRSbC1OYmluelZrWEhibGl4VWtlaDk1M0xQazZhbTl3X3BrcllHT3RzcFVtNXlUZVR0ZlB0RmFVM21DNmxVbnluMGdPamYy?oc=5",
           "region": "national"
         },
         {
           "title": "쿠팡, 단체 헌혈 캠페인으로 '생명나눔 실천'…임직원 참여 확산",
           "source": "비즈월드",
           "date": "2026.11.27.(금) 10:44",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5YUEk5VzRFRjQ1VXo3T3B0YWF2RHgtZ2dzYlA4UXZUcWlMWUU3YmxWUTA4MkNDODA5TXRiTmZQZkNLU3lCRWlJeG4zcHVjLVZfdUdqRG12dUtIVmZZY01lY29DOC1iV2NKcnc?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1XOUZ4TENmcFFtTTQyeVh1R1JUN0t2dWJfQmU3bDZST3NoZWtlVmNEeVVCVTdCenVsU1JVLTVDbXIxR0VXbncySHZ5X1dKeV9DczRnMjN2VHZsZlJGRDk4T0w1OVVMV3MzSF9B?oc=5",
           "region": "national"
         },
         {
@@ -307,59 +328,17 @@
           "region": "national"
         },
         {
+          "title": "쿠팡, 임직원 헌혈 봉사...헌혈증 기부",
+          "source": "디지털투데이",
+          "date": "2026.11.27.(금) 09:58",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0yb01tQlE1ZWxkUkR3T1hacWNpMWZsckJaZmhQenNPUXU5X0JNN084Y3RWX1VJaGRCS1JuUnFjNmROc2xVdHJLVG5XRzVuVXlUWW1QU3ZrQ2wxSVBjRi14a2lZNUdubnFhaGFSTlRjNEVvMnc?oc=5",
+          "region": "national"
+        },
+        {
           "title": "쿠팡, 임직원 참여 ‘생명나눔 헌혈 캠페인’ 전개",
           "source": "뉴스케이프",
           "date": "2026.11.27.(금) 09:52",
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5zWmRUYVdkRUwxclplWnhfNUlYUmZRSDJPV3Y4TWFuZ2tNWTVHb2syTFQySUtTdXlzQkhMeWdzN1dMSHotai1VcWpsMGJCTEVlS0xVRFhGS3doeFJkajM3MVhKMHdXZWJwWTNpZtIBcEFVX3lxTE9Wd0VxeDh5Vml5ZzRnbUxzTlpkNGR1c2gxRE9Ob1pqd3FaSkN2Y2xHRklaSkdPU05ZdFRaVGlnUXhWMzJpYTI1YXZyaV84WTNRbHRsVFdXYmFQQ1ZJNGRVTVhNUnZyOTQwdkNYRVN4NFo?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "소병훈 의원, 「환자기본법 일부개정법률안」 대표발의… “수면·전신마취 중 환자 사망 시 모든 의료기관 의무보고”",
-          "source": "뉴스데일리",
-          "date": "2026.11.27.(금) 09:44",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBod0xVbnpPeVJfekJvb2lrc1J2dkJQelVIdXo0d0NpYXdsS3pWZlVqS1EzQnJPZDhvdUVxX2JlNUdJci00MS1SRmZ5Vkt2d28weGl1N1ZhUmVEM2NQVm4yRTZNcEV4ZGpka09j?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "쿠팡, 임직원 단체 헌혈 봉사…헌혈증 기부로 나눔 실천",
-          "source": "더트래커",
-          "date": "2026.11.27.(금) 09:40",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1qNDdwbHFad1pTb2RlT3lTZDZ2RVNLUGw5VzhKX1JCcHFydXlPV2RrbnMzY09IZ0JtTkhaSkpVczBuMXJ0Tms0X3NkMUZLU01EX3NHNVIzUjI?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "쿠팡, 임직원 참여 헌혈 봉사활동 진행",
-          "source": "BBS불교방송",
-          "date": "2026.11.27.(금) 09:36",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1yX0NMcXlFR2haWG9fUF9zX2ZjWlJzRHlFeksxNExRNm1KclZpTTVQTjBVajA0cmZPb0R5Nlk4Nmh1UFdWYUNETk5KVTlnMldmc0lsZXV6Vk14VXhiSXhadWZaaUtxd21tS1Q4?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "쿠팡, 임직원 참여 헌혈 캠페인 전개…생명나눔 실천",
-          "source": "스마트경제",
-          "date": "2026.11.27.(금) 09:35",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1YNEdRcmVYVjNKVzI0dnVPSnV0R2xnX3ZRUHAxbWxVM0xXNFdvTUUzYUNuTXBZWmVQbkc5NHU4b0xJbjlBNzhROXdqRG9qR0NnSlY2a0F2UnFFVkt5blF3cmVDR2hBb3ZvcmFuSWpJRQ?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "쿠팡, 임직원 참여 단체 헌혈 캠페인 진행…헌혈증 기부 예정",
-          "source": "뉴스드림",
-          "date": "2026.11.27.(금) 09:19",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBxMUVBWkNQeU5lQ2RCUlRaYzl3OEU0OVp6RlA5Rkc1SnhDaEphNDJxTUFFb0RiZ2VjTjJSRGpWZGNrTmxmU1E5THFlR01Bc3NRU1NqekRuRndSd1F3TXNWUmN0ZHA3cW02dGZj0gFuQVVfeXFMTkRyb1NKS3c3S0JfcDZvRUlHTDRlX0xoOFFCZ2dodnBYRmMwWlY4TDBiM3Z5WVYtcEc4LVZYWHh0WUZGazFzbjdCN3ZudUQtUUwxaFRvSEhsUzdCc2lPdUM1czl4RWlicnJfSzhnSGc?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "쿠팡, 임직원 단체 헌혈 봉사활동 진행",
-          "source": "FETV",
-          "date": "2026.11.27.(금) 09:16",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAyRFQ1MEZJTlNUdk5wcDF4cGFUb3g4Y2N1WE5JUTJhaXNTSS00SUMtVXF4cklRdm8zcHFvWWFBUlRzR3pDM01HeEZ4c0pBZ3pGS0dVVzVrb0pVVExtNWhldXdaalYzZjV2?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "쿠팡 임직원, 단체 헌혈로 생명나눔 실천…헌혈증 기부도 추진",
-          "source": "워크투데이",
-          "date": "2026.11.27.(금) 09:15",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9VaXZLbUpFX19nZmJTcDF0TlJSdnl6aktiWGtwdHNDaUtHdW1TNHRpM1FIaXdMZjBIZVJDMGd4d0cxaVhieVJyRHJpaU5xZmdLN1NWREtmam95NEJ5aXZDM2ZaT0pzRUFfdVZJSg?oc=5",
           "region": "national"
         }
       ],
