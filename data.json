@@ -1,9 +1,16 @@
 {
-  "generatedAt": "2026-11-30T13:56:05.356016+00:00",
+  "generatedAt": "2026-12-01T05:51:40.676390+00:00",
   "categories": {
     "emergency_general": {
       "label": "응급의료 일반",
       "items": [
+        {
+          "title": "[단독] 심장혈관 막힌 응급환자 치료 문턱 낮아진다…쇄석술 수가 8개 신설",
+          "source": "www.ebn.co.kr",
+          "date": "2026.12.01.(화) 10:47",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8tR3RJRW9qU040MERDV01oNGdZUHc3cW5vM2QzekFXenZKN3FMS1VUWk9XdzR3bTR0MUE0U3VjeVc1VVp3QW5XV1BkcFFUbFRGYzNmZk9MMmdCek8xdEc4Q2dKc1ZwT21s?oc=5",
+          "region": "national"
+        },
         {
           "title": "제주한라병원·연세의대 의료 인재 양성 맞손",
           "source": "제민일보",
@@ -12,10 +19,24 @@
           "region": "national"
         },
         {
+          "title": "제주한라병원서 연세의대생 임상실습…지역의료 현장 배운다",
+          "source": "제주의소리",
+          "date": "2026.11.30.(월) 15:57",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1JeUVVYnRPemZzR3Uycjd3SjJzWHlneWt0NnR2Yzc5NHJkdHZMYlcxMElvZElzX1FZY0lWLUhWRWpVY3Zhd3k3MWlLaFBNcHowZ2lKbGlIbWRMd0hKRWFQeWFxYnZaUnBSVzhn?oc=5",
+          "region": "national"
+        },
+        {
           "title": "인천시, 응급·공공의료 미래발전 심포지엄 열어… 이송·수용 협력 방안 논의",
           "source": "인천교육일보",
           "date": "2026.11.30.(월) 15:44",
           "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9yN0dKNmR4c29CTEFzdTI4VC1fZW5NSnpva0VlRHQzSWR5OWJWVy1BS1ZSZ1h0b1lYNHdUVXNId3duWENJdUNNT2wwUWNDZWZobkkzTXpydk1OWUF5c2pTZ1NiMkNiUDNp?oc=5",
+          "region": "national"
+        },
+        {
+          "title": "충남 중증응급질환자 3명 중 1명 원정 진료… 상급병원 확대될까",
+          "source": "한국일보",
+          "date": "2026.11.30.(월) 15:13",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1aQzRHNVBPOV9Qczgwc01CbGVjMWkxVjVUSld3bnlWd2wxb2U4Sm9rN3VUNnpOY3d2NGdaenBWUkkzSFo1aVFzdEFSdGFrZk15LXdNTjZETG9ZM0pGZm5ENXZlVFktdVJ5QXkyZ1hCYTR5UjjSAXNBVV95cUxNWkM0RzVQTzlfUHM4MHNNQmxlYzFpMVY1VEpXd255VndsMW9lOEpvazd1VDZ6TmN3djRnWnpwVlJJM0haNWlRc3RBUnRha2ZNeS13TU42RExvWTNKRmZuRDV2ZVRZLXVSeUF5MmdYQmE0eVI4?oc=5",
           "region": "national"
         },
         {
@@ -38,20 +59,6 @@
           "date": "2026.11.28.(토) 23:05",
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1SRmlLX2NpTDh0MG95Q0pDa1doalFETzNBT0ZVR1YzbmpWTjF4ODNJRXJLTkFJckUwWUFiM0FCMlRJTHo5MlpwUWR3NG5wQUVWU1Q1VEtsc3REeWg1STU3QUJzX3FfQkVyWDF4NkNn?oc=5",
           "region": "national"
-        },
-        {
-          "title": "\"새벽에 열 나는 아이, 무작정 응급실 갔다가 진료비 90% 폭탄 맞는다\"",
-          "source": "국제뉴스",
-          "date": "2026.11.28.(토) 14:50",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE96dlAxNEJYOUlBUmhaWXE2TXFHSnBqeExkSExWMGd2RDBtaGxKRWxDSkN4cVpIUXo0d1VWS1BrR3lRTUFMYTRjMWJ1SFhKbHBMZUJTeHJGZ29WUzg1RHNpRXBLbjAwaXVzY3Vua2F3?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "경북소방, 포항성모병원서 중증응급환자 수용체계 점검",
-          "source": "국민기자뉴스",
-          "date": "2026.11.28.(토) 08:24",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9NUGRqNTdfcnp1U0pCakEzZHR1QWpRenNWSGZ6bmNMNl9PREdONDdrZ29IVktVNTkyTzBjMHFESmt4cjlvV2dYb0F0NkdiXzZHMEwxdVRZNl85RHZ6YjBvZ29BRVB0SGvSAWdBVV95cUxPTVBkajU3X3J6dVNKQmpBM2R0dUFqUXpzVkhmem5jTDZfT0RHTjQ3a2dvSFZLVTU5Mk8wYzBxREpreHI5b1dnWG9BdDZHYl82RzBMMXVUWTZfOUR2emIwb2dvQUVQdEhr?oc=5",
-          "region": "national"
         }
       ],
       "error": null
@@ -64,6 +71,41 @@
     "disaster": {
       "label": "재난의료",
       "items": [
+        {
+          "title": "동남권의학원, 공공의료 서비스 평가 '최우수' 등급 획득",
+          "source": "국제뉴스",
+          "date": "2026.12.01.(화) 12:59",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9BdlplQUkyWS1zakkxWGdjTU9Da3huUnlETXY2Y3JEYTAtb0dtUS10NWROc0lXbW5MZ0I0N0lJR2l1MjUtX1kyM21uY254QkM5V1JwcEczTlVrTkpCbFBXSkZwTzRwQTVMeDd3bkZ3?oc=5",
+          "region": "national"
+        },
+        {
+          "title": "동남권원자력의학원, 공공보건의료계획 시행 평가 '최우수 등급'",
+          "source": "뉴스1",
+          "date": "2026.12.01.(화) 12:27",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vWm5URWxWMzV3bEdIQTNLWXVVcGE5dTRkWUxKMzk2V2lqMlZpMlRZSmpIaUtEVG9XWHBZZGxwUkpxTDZ3TjFnM25HSUdKSFgxVlk4X0g4MHhJQ0g0YnlJ?oc=5",
+          "region": "national"
+        },
+        {
+          "title": "동남권원자력의학원, 공공보건의료계획 시행결과 평가 ‘최우수’",
+          "source": "메드월드뉴스",
+          "date": "2026.12.01.(화) 09:22",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ubHhfZzBFbG96MUFveHdQdWlwYzRTY0VLWVlGa2dFRkhSZFk5LXlwNUxyZFZlVjRCRVlYQnlIT2hLV0JIX1VTM21xMm42SFQ5R1drdmdkamlCS3BmWUhYWDM0X0dBWERGaU15Qg?oc=5",
+          "region": "national"
+        },
+        {
+          "title": "구미소방서, 긴급구조종합훈련·다수사상자 대응훈련 실시:시대일보",
+          "source": "시대일보",
+          "date": "2026.11.30.(월) 18:57",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE03bExaUFQ2dURKZnAzN29DOG9fUnBlMjVDM3JTRXpTTEwtRzdSTHJpU0gySGRFcFZral9vNjFESW1zWGlBdmRVcG9NU05vcUpRaENsMEF4Y3FBTG0wT0JnVVl4MWZJQknSAWdBVV95cUxNN2xMWlBUNnVESmZwMzdvQzhvX1JwZTI1QzNyU0V6U0xMLUc3UkxyaVNIMkhkRXBWa2pfbzYxREltc1hpQXZkVXBvTVNOb3FKUWhDbDBBeGNxQUxtME9CZ1VZeDFmSUJJ?oc=5",
+          "region": "national"
+        },
+        {
+          "title": "국립소방병원, 제1회 소방의학 국제 심포지엄 개최",
+          "source": "헬스포커스뉴스",
+          "date": "2026.11.30.(월) 12:06",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFByN2Y4dEpwdlZnaHQtSFJaQU5HWkdVMjNOWUR4MnBtLVBQeUhsRTZaTGd6ZGZTaVBmaExfVzJqX2JxUjhSRU50SFBOanBPRHZlTWI0QzgySmJ4Unh1dzdKekNuTFVQdVFDVlRQdFp0emV6Zw?oc=5",
+          "region": "national"
+        },
         {
           "title": "서울특별시의회 의장 표창 수상",
           "source": "병원신문",
@@ -86,13 +128,6 @@
           "region": "national"
         },
         {
-          "title": "국립소방병원, 제1회 소방의학 국제 심포지엄 개최",
-          "source": "MEDI:GATE NEWS",
-          "date": "2026.11.29.(일) 09:39",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE53eVlpOEVMcVQ1dDZ1TEhidXZXdUF1aFI4TXdkZTRyQk1NRVVXYTJ2UzROcUdYekltNGJHeFdKUE1PU3U4eks2RG85S1o1SkZ6LUdpNUJ3?oc=5",
-          "region": "national"
-        },
-        {
           "title": "국립소방병원, ‘제1회 소방의학 국제 심포지엄’ 성료… 대한민국 소방의학의 새 지평 열어",
           "source": "한국의약통신",
           "date": "2026.11.29.(일) 07:52",
@@ -104,13 +139,6 @@
           "source": "영남경제",
           "date": "2026.11.28.(토) 17:20",
           "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1qLTBCdC0wdUZneHp0dVBTaXRBeHVadk5JaHVyR21uU05ndXlRY1AwendlZmVHM1VaY2lwRnNMVkdyVlc3ZjRPZU1pWXFUa3QzQ3RkT3dtTWhZM2RNal80UlV1dFJJQ1U?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "서울대병원, ‘서울시 권역책임의료기관 원외대표협의체’ 개최",
-          "source": "병원신문",
-          "date": "2026.11.28.(토) 15:00",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0ydlFNak9uSlQyTmF3UG1maV9MU3EzeXhNZ3pDMDlEWkVWRnp2cVNZbUpWbnpGZDNSNXkxd0tWYms4cmpncm9yMTdyT09rOXVQX1BCbUtfSEtHVmZzQXNkdUhkYk1NY2d3?oc=5",
           "region": "national"
         }
       ],
@@ -124,6 +152,62 @@
     "etc_misc": {
       "label": "기타",
       "items": [
+        {
+          "title": "\"지역 혈액 수급 안정 기여\" 아세아시멘트·휴메딕스 제천공장 감사패 수상",
+          "source": "충북일보",
+          "date": "2026.12.01.(화) 13:47",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0weVVNcE84WDRkSmxEWmUtdkktLXZ5N1ZEY0dGdzVST0xXRkxRMmEwWWJYcnR4b0UzYnU5R3p5NFJrbE1sek9MWXZBb3pwX0ZJQk9Sc0dEUUU1MG5Qc18zN0t3?oc=5",
+          "region": "national"
+        },
+        {
+          "title": "대구교통공사, 노·사·민이 함께 ‘생명 나눔’ 헌혈 실천",
+          "source": "국민기자뉴스",
+          "date": "2026.12.01.(화) 12:07",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBuSnJQbWxpSlRsRXRvbFJrQzJRa3owVm1HTFl2dEs0aWxGWnRhTVlCWV9BdlkyazYteVRGVk5ENi1UVG9xalNyeTZoZ0w0RE9lNzZCT1hySXdDc2lOejh2UlduYWVDVkXSAWdBVV95cUxQbkpyUG1saUpUbEV0b2xSa0MyUWt6MFZtR0xZdnRLNGlsRlp0YU1ZQllfQXZZMms2LXlURlZORDYtVFRvcWpTcnk2aGdMNERPZTc2Qk9Yckl3Q3NpTno4dlJXbmFlQ1ZF?oc=5",
+          "region": "daegu"
+        },
+        {
+          "title": "대구 청년 117명, AED 382대 점검…심폐소생술 안전망 강화",
+          "source": "뉴스아이이에스",
+          "date": "2026.12.01.(화) 10:09",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5Vc3pKVGxiaEt1U1ZHVW9mbjZSZGVjdHh4d0dXa2RlbV9uMjdWQ1JKZVFFZzhwYzZxdzN2TVNQME5LSFdmeUdhRU43bXd4c3JZR3VfWTdEUmVHSV9EeFU5anpYNXI1WU1QdEJHcDJySk1RQdIBckFVX3lxTE5Vc3pKVGxiaEt1U1ZHVW9mbjZSZGVjdHh4d0dXa2RlbV9uMjdWQ1JKZVFFZzhwYzZxdzN2TVNQME5LSFdmeUdhRU43bXd4c3JZR3VfWTdEUmVHSV9EeFU5anpYNXI1WU1QdEJHcDJySk1RQQ?oc=5",
+          "region": "daegu"
+        },
+        {
+          "title": "[위클리오늘] 울릉군 오늘(11. 30",
+          "source": "위클리오늘",
+          "date": "2026.12.01.(화) 09:50",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0xdnItdGlaOVZSSzF3SUN4UDNNT00yVFFBZHFwN0dieGVlQzlLbkFmbUVBZFN5T3pKS2dJZUhEQXN6UXJrMmRudGRUWFQxemtNSGhRX1luRnZxc2tiSmJhNjc5R0s3U2ZCT3JseXdR?oc=5",
+          "region": "national"
+        },
+        {
+          "title": "이랜드그룹, 40년 이어온 헌혈 나눔…한마음혈액원 기업 감사패 수상",
+          "source": "나눔경제뉴스",
+          "date": "2026.12.01.(화) 06:41",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBQMGQtdEY1S0hNN09rcVU3WmZTdW5hVmlwektRWXNnb3Jpb1NUbExuMWRscmZheDV5STJDYjcxRERLVldTeV9fcDk5TGc4VGQ3WVVrNElkRWlacXJjV0F3YmlnMFRBNkJMVjVNNg?oc=5",
+          "region": "national"
+        },
+        {
+          "title": "'사파 헌혈의 날' 행사에서 236단위의 혈액이 기증되었습니다.",
+          "source": "Vietnam.vn",
+          "date": "2026.12.01.(화) 00:44",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNcVJfV1UwcTZncXVQdVk1YUk3Y2lQcUkxRzRMcHFLS2g3WklwbmJndy1EU2FXbGZQNG1UTHU5bUh4a1IzSldGbWUxUGJvbXQzZlpQTXB4cUo1d2dUTmhpT3U5SFd0bjZXQks3Uk5Tb3hYOFNCY2lpQVZaWHpwblJadlZfQmJhdw?oc=5",
+          "region": "national"
+        },
+        {
+          "title": "라이테온 베트남은 2026년 자발적 헌혈의 날을 통해 나눔의 정신을 전파합니다.",
+          "source": "Vietnam.vn",
+          "date": "2026.11.30.(월) 23:47",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRnljY0o5QmdsSVdvLVRxLUN4blozNzRoNmFRdHdWX2N3cjQxN2JBQW9ZS05BX1hBTHRoM3pYVDBOa1pQLTRyZlhnWThZSnVSVDYzdS04dGVZOFd6ampmX0FmTXNDTnhWLXVPaE0xNkhhNmpxSUdMT0hFcWtjWklBLTlkODhreVM0TmlkTDVISGFTVkJMLUpEZVpUWi1QLVpubEdGN2cwRTJ4dw?oc=5",
+          "region": "national"
+        },
+        {
+          "title": "평택도시공사 임직원, 겨울철 혈액 수급 돕는 단체헌혈",
+          "source": "뉴스타운",
+          "date": "2026.11.30.(월) 23:45",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBTZlYwMnVkV1ZGNERaeXA2UHZUNEx0X0hyRmxFUUJkaVpSWWJyb0lpaXdLcGxuSnE5QXVzVllHQm1mVHFUT3J4TjBXUjFianplVFhOZHp4Q3hWREhIX3BUZWVtclNhd29IdC1heTZn?oc=5",
+          "region": "national"
+        },
         {
           "title": "건협 부산동부검진센터 ‘임직원 사랑의 헌혈봉사’",
           "source": "국제신문",
@@ -139,18 +223,18 @@
           "region": "national"
         },
         {
-          "title": "이랜드그룹, 40여 년 이어온 헌혈 나눔 공로 인정받아...나눔문화 지속",
-          "source": "잡포스트",
-          "date": "2026.11.30.(월) 16:49",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9KOXNVQ2ZRaklSNkNLM0R0SU1RVGgzYTdub2lVOXZKV2lLOFRkZGNCRkNKVWFjRjduYXNqV0s0N1FFRlNPX1c1cWpzTloySko2T2EtNVhhWjlMYXFUcmxjSlBTQmpxUzcyVnpvN0dB0gFyQVVfeXFMTWNSZDJobHluNmdZOUFLNGJfQmpBWlRsbTRRZjR6OFI1SThDYUlkV1NHQVprQmx2ZXM5RjdvVWF5ZEJMOVRKZ3FLNUhrZFNQQmJfWm81UHh0cXpuYW5zOENqTUZBWXpBMDF5V2xiTzJ3Tkxn?oc=5",
-          "region": "national"
-        },
-        {
           "title": "'핑크 오브 호프'는 헌혈을 통해 생명을 구할 수 있다는 메시지를 전합니다. 당신의 생명과 나의 생명을 구하는 헌혈의 중요성을 알리는 캠페인입니다.",
           "source": "Vietnam.vn",
           "date": "2026.11.30.(월) 16:38",
           "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbTJfaVVXZEIxSGFNSUhybWVWMjBZV21GRERSWmhwcnRsaU1BYmFRRDdDd1d5c0xCVzl6LWYwZkVwc3QtV1JEQTNYUTBQcks1bkRNcXE2RVIzcjd5dzUwZzJLR0h3Uk1BZXFXRWZUcHF5dzRjcnlVcEVZRWlWdURJb09JSmdTWkdWa0lLdl93OTQ3TDVGdDFqWTFRWGxNU3V2dENuTmRzS3c?oc=5",
           "region": "national"
+        },
+        {
+          "title": "영남이공대 간호학과 학생들, 대구시장·시의회 의장 표창",
+          "source": "대경일보",
+          "date": "2026.11.30.(월) 16:33",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBqQTFpamJGRnI3d0RXUktlSTMyemM1bktrMk5fMlhhMlMwV2FNV3dpOGpMODNTZDNtZTVxb0Z6LTNGcWozdFQzM1VpaldmeWctaXktYnB5aWFmU29mZVM3ZnNiLXlkYllU?oc=5",
+          "region": "daegu"
         },
         {
           "title": "바다 지키던 손길, 이번엔 생명 살렸다…동해해경 따뜻한 헌혈 동참",
@@ -174,17 +258,24 @@
           "region": "national"
         },
         {
-          "title": "[민주 유통가] 이랜드그룹·한샘·우아한형제들",
-          "source": "민주신문",
-          "date": "2026.11.30.(월) 13:27",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE11djl4QlpuMzRlcnZhMTZlUVlvZ2ZrX05COGlrWExQUzFtaTB5SEN2V2xYanBFVUNXblFDd282R1dsa3FuYVRSZFFjV3hUdXBrRWFhOUZWcmFaX290c215WjlkMHkxSUXSAWtBVV95cUxNQS13QXZyT2xabkN0aHpBMXoteEluMkpmMFN1WU5iNmhEcThXZ09aVmJjS2Z6bGh3Yng0dEU0anV6eEJ1NXlhUGh1VkFPWjNQUDJieXo5WGNlbGJnZW9TSWxHV0poWHNTSVZPdw?oc=5",
+          "title": "고흥군, 자동심장충격기 관리책임자 교육 실시",
+          "source": "전남투데이",
+          "date": "2026.11.30.(월) 12:50",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5FaW1MTmdpaGJKNi1RUElrdGd5aUZDNnhtM2M3a1FybzRkZDExa2phYUtfbmNlSlJNdkc0QjJMa2t0UEZGZ2cwNTk5b0JVVTF3Rm5qYVBUY1ZPOFpXVW11SGxmZ1RGUQ?oc=5",
+          "region": "national"
+        },
+        {
+          "title": "이랜드그룹, 40년 이어온 임직원 헌혈 나눔…한마음혈액원 감사패 수상",
+          "source": "위메이크뉴스",
+          "date": "2026.11.30.(월) 11:56",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBlbFBxUjM2cE4zXzVBYWYzZXpUdG1XQTYwUGxJaE9Ya3NXWkwyNXVJYXVPZ0N1enlIcWVPWWFPQWF3MkJIa1pyMUN4OWlzUzREWG9ERFNfcjdzWmZXY3k5Yg?oc=5",
           "region": "national"
         },
         {
           "title": "이랜드그룹, 한마음혈액원 기업 감사패 수상…임직원 헌혈문화 확산",
           "source": "스마트경제",
           "date": "2026.11.30.(월) 11:41",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE14MzNwWm5OR2szUnNSbHN1czVYZDI1NWtENU96eWp4anFGdGpoVVJ3RENYTUVWZWVUQlAwc1ZST3lvSi1lMmFsU2tselBPZl9oZUpIbmxSeVBDWEY4ZXJETmdwUXhEVVl0cUhybFRGZGI?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5xS19sS1psai1KUHFVRW1iTHRWVHVaa2gxb0JIUHczUVo2aEM5NUhRLUluUEQ2T1FwMTNmdE81Tzc1SEZrdzZmWjR2SVd2aUFCTHVnOGEtVXJnOEY0TlVqNzlhMmxVeXA4YTF1NVZJdw?oc=5",
           "region": "national"
         },
         {
@@ -230,13 +321,6 @@
           "region": "national"
         },
         {
-          "title": "이랜드그룹, 임직원 헌혈 나눔 공로로 한마음혈액원 감사패 받아",
-          "source": "스페셜타임스",
-          "date": "2026.11.30.(월) 10:22",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9LSS1QLWFnV0dCa0xNanh3RmNJMmtITEVndzBPazE5blFHckxDVUpmajZ0QU5jWUxuYXZpNVRZdFVtUUNqeEZvd0lkRDZiN1M1TVhOWVJ4UTJTUVhZWVpxbWFET09TQTh5aV9QNkp0U1VSUQ?oc=5",
-          "region": "national"
-        },
-        {
           "title": "헌혈증 1004매 기부한 이랜드…40여년 생명나눔 공로 인정",
           "source": "핀포인트뉴스",
           "date": "2026.11.30.(월) 10:10",
@@ -277,62 +361,6 @@
           "date": "2026.11.30.(월) 02:43",
           "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5QRXRlT0d5M3VKTkVfcHF0MElHRXA4N0laNGl0bEdjenRLWllxbWVPb3pFQ2k4aG9wZ3pkWTl4dzBMcjFUR1NZbkNSSXNqcXpYTml5MmVHSXZYcXVXejJUek81aw?oc=5",
           "region": "daegu"
-        },
-        {
-          "title": "구리시, 대한적십자사 ‘우수 헌혈 단체 감사패’ 받아",
-          "source": "전국도민일보",
-          "date": "2026.11.29.(일) 12:24",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE52TjBrY2xSdFhFYmU4Ri01YndENklhWEZKWUgxMnZTcU9vNE5lcHBVa0J3dTFmc2pLWF9lbU5rTi1HMmpqSTRCbFF4OEtkR09BenpQdXQ4SGVXbnUweHVCQVJIWkUzbEJE0gFrQVVfeXFMUHlzUG1idmhPenNxSF84blgxTXFOMHJfNDZtR21WZnIzYkxHelIzLTU2b05tMEdDWUtqWG9uUU9yS3FGNlhKSnFTVm8zMndVbEdodXoxWnYyc1VGdElTOUxBM0U5MzAzLXZnemM?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "대구광역시, 청년 심폐소생술 서포터즈 첫해 활동 마쳐...AED 382대 점검",
-          "source": "국제뉴스",
-          "date": "2026.11.29.(일) 11:00",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE55N3pYYXVNcmRnNGs5S0pmQ0xiT0Fua2h3dzByRjhBdnI3YlBETU90MmMtSUVKNjRfVkpfaTZIUUhNTFNRbi1lTGk2aGY0c0NhdG9KbWU4akJyMHRBY2NKdVNFWDdXZ0ppSGpZZ3h3?oc=5",
-          "region": "daegu"
-        },
-        {
-          "title": "한국도로공사서비스 광주전남권역본부, 생명 나눔을 위한 사랑의 헌혈캠페인 실시",
-          "source": "일간투데이",
-          "date": "2026.11.29.(일) 09:08",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB6cVNJZWw0NmZ1Ulg4YXUwVkozbHFTcTZnTHpHTnVKcnY4UUhqNFpZV081TUxrYUFLcHlmS1hMUnZFV1A4aE9URzVzTk5oTE90aFFTc0NrX3lISUdtVFZ1RlVVSi1RbWR1OHBz?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "“수면·전신마취 중 사망 ... 의료기관 의무보고”",
-          "source": "팩트저널",
-          "date": "2026.11.28.(토) 16:23",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5YaURfdE9FeFAzYndPN1NQVTNrTG1VZFoySHBBY1ZCZ1ZablY4VXFqVWNoV2xjSnBXN3lqb1pNWjhpZ1laLWMwaWw3T2JFN0JtVHFGeXJ4SFRfN3I0SDNidGZn?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "자발적인 헌혈을 통해 긍정적인 가치를 전파합니다.",
-          "source": "Vietnam.vn",
-          "date": "2026.11.28.(토) 15:16",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSWc1aU9tZUg3UW5Ga2lGSjZoMGxGV2FKMEViUVYyUVV4dWZPRnYzVVh4VHZ6LTdQT19nYlZWYUF0UnNGNGl4TnVtUmx0RFVZbmR6WE40bHlqQmVXVGtPQWVITGZ6cFBzZ0RrMXNHNHZEVkM0SW81REh6UDFreEpvYmZweXNMR1ZGNXN4bTM4VQ?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "독감 확산에 헌혈 줄어…전남광주 혈액 수급 비상",
-          "source": "뉴시스",
-          "date": "2026.11.28.(토) 09:00",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBtUWQ1bEtZZS1LWS1FY20zckFhaXA0aEhmWF9BaDF6bzhSbmRVb1hKVW01WklzdTB3WjZLN1hsWFU0MEVacGZnSTQxM2QxeUJOb3dlU2c0cG1nY2c5MkFLQtIBeEFVX3lxTFBHSmJ5YWRrWGZyVXh0OGZZSjNYQTNEaENPNlZxeUp6MkctbWJlbVJfQmpFSENYX1FPME1sd05KbVY1RlpQVVVVUFZ4VkxLZmV4Nmh3ZWQ3U3gzNzRzbzZEYUQ4NU9KUktyRnF1RV9XZXVTdDBHYzRJeg?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "운동하러 갔다가 다치지 않으려면…고령자가 확인해야 할 체육시설 안전관리",
-          "source": "한국공공정책신문",
-          "date": "2026.11.28.(토) 08:49",
-          "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9BX2RGd09FTzNKeWhPX2dYSnBmdVpIaG9nNzZuQ3FVZU44OHpENHZQT1RPaGI4V3gyMDVRN0tsMWRjdHc?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "[사회공헌 Pick] 한국도로공사서비스·LH·고려아연, 헌혈 나눔·사할린 동포 주거 지원·장애인 예술인 고용",
-          "source": "라이센스뉴스",
-          "date": "2026.11.28.(토) 06:00",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB5Ti15aG5fcVVsX01menJjbHhlZnFDMGJ5RDN0S0VMNnlCeURKc3VVb0FaUVVGY0FkTktyeDEtRkxvbU9CR25IcTFya1BxNHpmcHJMczFkNWJ0RlFtbWVCRmVsUEhlb2I2RS0w?oc=5",
-          "region": "national"
         }
       ],
       "error": null
