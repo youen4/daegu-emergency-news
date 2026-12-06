@@ -1,14 +1,42 @@
 {
-  "generatedAt": "2026-12-06T00:13:34.593833+00:00",
+  "generatedAt": "2026-12-06T07:48:20.957318+00:00",
   "categories": {
     "emergency_general": {
       "label": "응급의료 일반",
       "items": [
         {
           "title": "순천시, 응급의료 합동훈련 워크숍 … ‘골든타임에 빈틈은 없다!’",
-          "source": "www.sisakoreanews.kr",
-          "date": "2026.12.04.(금) 08:13",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9uR3JVUTdENEJKSEhnMUdwTDBmeGZfTTZ3eThnRk5pYUxtZnFlYU43VFJFZGEyV0pVRWFVdW0waFBmQzdJYjlDYkl6SQ?oc=5",
+          "source": "내외통신",
+          "date": "2026.12.06.(일) 16:04",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9vZVd3dmNyTDlzTVZTV19GOEN2T2ZNdWlaTnJjeHh4V2F1UU9pMXNNcXBWMGNJZkk5anIyTnc5QkdSVmhRSXFPMlR3aGNBbUtyNDdRc1NEcG9VdzdPN0lJb2xNOXRCc2FWVkNz?oc=5",
+          "region": "national"
+        },
+        {
+          "title": "관상동맥우회술 1등급 81곳…종합점수 평균 95.1점, 전 차수 대비 0.2점 상승",
+          "source": "https://www.medicalworldnews.co.kr/",
+          "date": "2026.12.04.(금) 12:11",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1HMDhieU96ZHlmcHFBX3NXUU5Zb1kwZzlKdGRfR0EtX3NpR1VDeEJLLXVyVkY0c3ZRVm81YTdXNENiY0h1bHNCQjlGeGtpVXdsUVhfenQyZFZzZFZCU2ZpU2hyMUtEbXpNWXhr?oc=5",
+          "region": "national"
+        },
+        {
+          "title": "양산소방서 “올바른 119구급차 이용 문화 확산에 동참해주세요”:FPN Daily",
+          "source": "FPN-소방방재신문",
+          "date": "2026.12.04.(금) 09:41",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZHdxbV90Y0xQeXNrWmxsSGdIZzhnWWhzU2JLb2szYzhiSjl0MVZraTFhLXlfQ2pXdDd2djRhZFBib1NCU05uaXVQMHZKaFV6c3lUZVRjQ2Q4NU1OdkxWOXdidlpNRk5JOFZtcWpIWjQzV3dHR0t1WDE1RU9jQ1E1bEJLNEtOWHItNUotNnhuX1R4N3JhdzEtNS1xS1k0N2tFbUxydEhhWHRYeTJNcXlGeklEYmNGbzFYR2piLXFKM1hYRFhvMmVnd1gzMEQ?oc=5",
+          "region": "national"
+        },
+        {
+          "title": "속초의료원 응급실 정상화 임박…만만찮은 극복 과제",
+          "source": "데일리메디",
+          "date": "2026.12.04.(금) 05:57",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9leGppS3ZsSUI0a1pZaGFaMUdvOE81TnBWSzVLMDhIUXpoYVFiRUZrVDRxUWZaa3YyZzY3UnFkNmJ5ZUFGa1BTXzNWdThQZklzeTFBLW5sSlZhNDdYR3lLRm1lUQ?oc=5",
+          "region": "national"
+        },
+        {
+          "title": "안산시의회 현옥순 의원 대표 발의 ‘공공심야어린이병원 지원 조례안’, 상임위 통과",
+          "source": "광교신문",
+          "date": "2026.12.04.(금) 02:19",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB4QnBOWU9HaXVScmtXOU5na25BdlkwNnY0cWJJYndmazRSZ19lUzkydThDXzNIYUczU0w1UnczUm1pQTBYRDZ5eVpEWnVSaXRDcERCdE5hRFRVTzF5eDJvNkNiU3ZBSUkx?oc=5",
           "region": "national"
         },
         {
@@ -16,55 +44,6 @@
           "source": "영남일보",
           "date": "2026.12.03.(목) 21:24",
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA2eVUtUzRDR2tYNkJrZklTMy04UmVaOUtHTENNMXktMmNuMlJpYXg3VkpGSUFzb2ktWUI3SVd4ZmEzeVh2Xy1MQnpuUnlhVDVNUjhhNDVuSTdMTDNackN6NWRPclZ1aXhKRFVV?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "구급차에서 응급실까지…전남 동부권 합동훈련 '이송 검증'",
-          "source": "뉴스후플러스",
-          "date": "2026.12.03.(목) 15:50",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAyQlJTSHVXa1NndWo5ZE9tNm9tb2JQSHh3Wm1nQjRHNnF6RTd6NFdRWjVLeGdzWjJLdVM3aHdJQ0JFQTVvZUdienJKc2ZxVVB0RVdoaFdpOWp0Q0U2RVZXb2h4czBOakdPT3A1MFRB?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "경기도 예방가능외상사망률 6.6%로 급감…6년 만의 71% 개선 성과 : 정책",
-          "source": "의약일보",
-          "date": "2026.12.03.(목) 15:06",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9MVE5MTXhsZ3Q0Z18wM0xCY3hFS3kwNDJYa2Q3LTBxRm4xVjI0UnhfZXFzTGVoM3ZGYWJ0T29mN1lRQ2xmbVVyT3lwU2RQdGZkQUV2OQ?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "순천시, 응급의료 합동훈련 워크숍 개최…골든타임 확보 강화",
-          "source": "웹이코노미",
-          "date": "2026.12.03.(목) 14:21",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9aNGZkMEI2cVJJZGRWc0Q0YmVnUVBmdlJZUmFiaEJreGNvV25fc0VUOEpzTkNEMUctTHE0TmRLZzVlc1FBeVVMRmVvS2N5Q2VyTjBVaE9sY0dvMHVUMTl3eFlTMmd0SW1KZjktWGpfRTJQQQ?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "순천시, 응급환자 이송·진료 표준교육 5회 마무리",
-          "source": "한국사회복지저널",
-          "date": "2026.12.03.(목) 13:55",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5RWHBKU3JGaDhuVmZNejhuRXk2RkJoVEswbVlGazk3Z21hd2NOWjhMOVNkZV9mR2pkWnZGMTk1aEZZdGNYWTE4Z3lMaUh3NUNGMWVTNFdZTmNVNTk2Y0pkQi1JODgzY0h4X2NR?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "순천시, 응급의료 ‘한 팀’ 만든다…119·의료진 공동훈련 확대",
-          "source": "남도일보",
-          "date": "2026.12.03.(목) 13:22",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE00YUJ6X0JMRGNsTUNrbnpDOGp1TnB6Y3MtLWtxbU1vUy02RmFqUjVJMWNFTDFOYTlsT0g1RWo5eHIzckFlYkxvS3JfeFAyY1FoUXNuUlM2UHNjMXF3RERBLUh3S05XZ2luYkp3S9IBcEFVX3lxTE1kYnBMQ29qZzNHX3B2Uld6UnVXRl94dzBMVGY0MEkybms1NnZXZ0dFMWNHdG9fbFRWMWUtVUM0SlFnTGFwYWsydXNLWmJTbEFQMXV0ek5ub2ZiUkJJZFZhYm5zN201NnlFdXRlQ3JyRXY?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "순천시, 119구급대원·응급실 의료진 합동 '2026년 응급환자 표준진료 교육' 마무리",
-          "source": "순천독립신문",
-          "date": "2026.12.03.(목) 11:47",
-          "url": "https://news.google.com/rss/articles/CBMiywNBVV95cUxPMmI3c1l2U1BPanNDNmdpZWFMNWNRUlJXSmtiSXh6MnlMZWhQSFZOOHRwdkVfeXdMb3pHc1M1RkZTM1ZpVXlrbXRZaFRJSjgwNEY0ajd0TEdhU0NES2Vsck9xMUtzenNEa19GYTlaSWQyRkwyTkRfcXdzRFlYUTdSbUZaczA3QVpTdVVud1IwYWNIMXI4YVhQQWdBMy12Vl9hN3JWWjBIYmRTcWoxeDRFcDVCRmxIQkhEaWl5QjNYdWxZRUlDZlZ3LWFLbmRheVVMR2JyeHh4ejVlVXZva2NScFctV3JaLWd3U3ZCUGRuR3g5NkNrT2RfeGU1aEJpTy1weGxYRW1jNThvU1BjRnc1dFFJLWVSSlRkdDFTRWlVR1BtU0FSMGZtQm52SVpKX1B6eWJpalpOQ05NSG1LR254VWdzRTUtUGtIbHJzeUEwRlctV3BHLVhnOG9oOThudTl3bWstQ1kyZHhrNFpzaDF1TVpXamM0QjFYVkhCV05Dc1RZbEttRFlTeERuLTNQQnpXaDRPXzNFWFVvRy1QbkhYeWo4YjB4UWxVOFhIek43T2tZMXE2WEJVMENMUnFWNTFaTTBLOExVelV6S1k?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "정신응급부터 퇴원 후 관리까지…조선대병원 집중치료 강화",
-          "source": "메디파나뉴스",
-          "date": "2026.12.03.(목) 09:59",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9OV1dlNElNeDViSXR2RkcxdVVZUkdPcDMyVWJ2ci1Fa1UzSFZMWVpITWM2d0d1N2t0SVlJNHRlZm16M3dhbDlZX2dkT0VIQV9aSmtMQVBxYll1WmJIYmVIcThRazJpd09lQ0hJ?oc=5",
           "region": "national"
         }
       ],
@@ -101,6 +80,13 @@
           "region": "national"
         },
         {
+          "title": "월성 원자력안전정보공유센터 개소···\"4개소 모두 개소하고 지역주민 소통강화\"",
+          "source": "공공투데이",
+          "date": "2026.12.04.(금) 11:04",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5acGx1ejhFaHNpSGFiTHlELWN6WjFLRU85by1nZjhQSVZmVjZ1Vk05c2I3YUp0SXV4d1NpUnlHTlEzcFlnb3lLa2tkYmpVM2ZkUDY5S2ZBZFQ4Y2h6VWZwMGRMWXB1a3U2bnluaWZ4c1A?oc=5",
+          "region": "national"
+        },
+        {
           "title": "서울대병원 SMICU, 중증환자 병원 간 이송 1만 건 달성",
           "source": "헬스미디어뉴스",
           "date": "2026.12.04.(금) 09:43",
@@ -134,20 +120,6 @@
           "date": "2026.12.03.(목) 17:07",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0yME1DMUF1Rlh3ZlJyZ3ZMX2dWRXBJbF9LT1RYWGVrSk9iX2pVLVlCY3FlYXRUa3lVM0U5RTBIZXk0RUliQmF0c1l1Y21jUQ?oc=5",
           "region": "national"
-        },
-        {
-          "title": "[2027예산안 탐구] 민생 회복부터 AI 투자까지…3대 분야 살펴보니",
-          "source": "한스경제",
-          "date": "2026.12.03.(목) 14:49",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA4VVAyaTZ1cTlxZG9NbUhFV045YkxqdldJN29UN09Ec2M1bmtjSnN6ZEc4dHpMNHZGcVJOSzdjaGJtNUFUR0VnMk53VFVGOW5qb2l4SWFrMGZBNU0tU2dwbkl6a2FhazRTRmtR0gFvQVVfeXFMTVZ1ZncyOF9McjB0S0FZVHhwNnA1Zm81TkRocTZQRnpMeVkzTXpSdlJ0c2ktWnhOSkdYeVNyd3VzcUNtRmtKMm0yYnlmSXF0TGxua0pKM3gxOVNTbVVYRWFxcHlSbGRkQm9uSTliNl9j?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "강진군, 귀농어귀촌 종합평가 ‘5년 연속’ 수상",
-          "source": "이코노믹포스트",
-          "date": "2026.12.03.(목) 12:09",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBUV1hRVzVyNlJrcGFuUmhlTzFXdUhvdjRhRlFjRzhGbHRBVmhjVVg0WGtpdFE1MGJ2RHNNMnBNVXRtTWpsMk4wT2J4Q1c?oc=5",
-          "region": "national"
         }
       ],
       "error": null
@@ -160,6 +132,34 @@
     "etc_misc": {
       "label": "기타",
       "items": [
+        {
+          "title": "서울F&B 원주공장 임직원 단체헌혈",
+          "source": "강원도민일보",
+          "date": "2026.12.06.(일) 16:16",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5RV1V6Y1NJcGRqV1ZJMFRnN0FqMUJxUUZIa0ljTFpYRjFnOFB0VXFlWktLQUg2ejZHY0JpTFhVUUxWQ0JZSEZNUDI4Mm9pUlpfZ25MMjhWTEJsemFEVkpMREJWOW5LSlU?oc=5",
+          "region": "national"
+        },
+        {
+          "title": "국제 자원봉사자의 날을 맞아 2,500단위 이상의 혈액이 수집되었습니다.",
+          "source": "Vietnam.vn",
+          "date": "2026.12.06.(일) 14:24",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNzVoOFhIS0JvcEd5MS00cU4yTFh5YWIxOXAzTWtORVl6WWhaVFVrMTFxNk9ESEZNRWVfVTJnMDI4LTNWZ1dYc2xlR0NlWUVmbGJsMU1ReEZiYkpJSUtPd1FENng1SUg5ZERMOXNtb3FfMUhfdzNkM0NDNWhpMG5iMDZ3YW43bEs1aXNPVXg0NzlOWUF1eWRCdk1YYkk?oc=5",
+          "region": "national"
+        },
+        {
+          "title": "구미시, 헌혈로 생명나눔 실천…시민 참여 확산",
+          "source": "www.hidomin.com",
+          "date": "2026.12.06.(일) 11:08",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5OQTQxSXRFRHVNS0dPVmFTZFNRajFLZlY0SU1rWTBodWQ0R05mbENfVThhakExVzVldXBJNXA4SkxmbFFKU3RkUXFQRjh2ZzQyXzZ2Nm9WTkxKTEc4WlNvMm9mblNFS2lCTkE?oc=5",
+          "region": "national"
+        },
+        {
+          "title": "'구미시민 헌혈의 날' 행사 개최...소중한 생명을 살리는 실천",
+          "source": "경북신문",
+          "date": "2026.12.06.(일) 10:41",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9fM1JEVFh5RnliclE3QWlJSUFHY0NORDVXRTlSR1BVRVIxeXZxOVJVU0twZHU3LXFfSV9fQmpOVXgweGdkOTBHOHlfbE43SUZIMHkxWUtTdnQ?oc=5",
+          "region": "national"
+        },
         {
           "title": "서울에프엔비 원주공장 임직원, 단체헌혈로 생명나눔 실천",
           "source": "신아일보",
@@ -179,13 +179,6 @@
           "source": "Vietnam.vn",
           "date": "2026.12.05.(토) 14:11",
           "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeW5odkJzd0tFNnByV0VmYng2T3JBTGgxNkJOYndTbFg1bTM0aTlXazdRdjFITDNLQVZqV3MwX29EZXBqS1pNbktkODVDX0NzTWp0NUV0aUpWSm13Q1lwMGNNNHBOWDdpajd2WG9hWWR6b0tvODBVVnlkekJMUHpqVjl2anAzYmJSLTQ1dlRQME9DNDNQTDRVZVNaU0VRRXFJWFpZN0lR?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "[인터뷰] \"혈액 보유량 ‘주의’ 단계 우려\"…겨울철 헌혈 줄어드는 이유",
-          "source": "JTBC",
-          "date": "2026.12.05.(토) 12:58",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBoVVpyejJHWmF0amRxY0o5ZVVmbnU3dnhzUFBpM2RvWl9ETDFlT21DcjltdEVoNjZHOXpadlBMN1JfbHZiYWpQekY0bmZjV3VLZ2c?oc=5",
           "region": "national"
         },
         {
@@ -210,6 +203,13 @@
           "region": "national"
         },
         {
+          "title": "마포구공단, 올해 헌혈 1만6800mL로 생명나눔 실천",
+          "source": "시정일보",
+          "date": "2026.12.05.(토) 01:04",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5iOWgwZlNESGVUR2FfRG43ekNUNWpGV05Oc3JudGtJOVhiVEVlTG12b1BoSkxMMEh4aXhta3E2VnFwT25qdXVNOGNreGswamJoUTg3LXlPRy02RGNzdVR5OWdhSElkNFJ0Rlln?oc=5",
+          "region": "national"
+        },
+        {
           "title": "UNITEI 헌혈 캠페인: 강의실에서 아름다운 선행을 전파합니다.",
           "source": "Vietnam.vn",
           "date": "2026.12.04.(금) 22:05",
@@ -217,24 +217,10 @@
           "region": "national"
         },
         {
-          "title": "VRG의 청소년들은 2026년 자발적 헌혈의 날을 통해 선행을 베풀었습니다.",
-          "source": "Vietnam.vn",
-          "date": "2026.12.04.(금) 21:34",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNHV5bkFpR1NKbnpCa3VoRUZZZnVJaUtBSHVwMW5TdVBYb1VYNkpJNm4waUUwYVRQTmRCNUpmeGVteC14c0tYZlRpQXg5TjFHZHdwZWFzV2Z1MVVQa2tCSjRONmZoVE1IakF6S0ozVlF0NWkxdVU4VXc4dDVrZW9mX1BBT05vWFRCMFE2SmNBSTZpUy1Hc0ZPTWpMUkQyRGo4em5rTg?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "미래 군사 엔지니어들의 '붉은 일요일' 만남",
-          "source": "Vietnam.vn",
-          "date": "2026.12.04.(금) 17:00",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTHEtZ2tRZHRobWNvb3huODM5ZGZwdW9ZM0hVNUgteGxuek90WlpObmVpajJBQXM0MVd1MktmQnhtcEVZN1J3N3E4ZkdGazlWd2VWZEt6Smx3NFk5clB5NXJYOHFvQlF6akJ5OXg5aXlhekJkNklWYkQ4YlF1NDVaY0VISTMxV1E?oc=5",
-          "region": "national"
-        },
-        {
           "title": "겨울철 부족해지는 혈액…추위 녹이는 따뜻한 마음, 헌혈로 나눠요",
           "source": "대한민국 정책브리핑",
           "date": "2026.12.04.(금) 14:28",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWWJDYWJJSng4V1ZCOVotdHpCbGJ1bkdjbkpwa0ljNmF0elZHcEJLWGU5aENmV3d3b2JWRjN4MWhQQ0s2RTVLSW9URmZNVzBGRkZMbWFRZFVPOEFRLUV4WHc1eGswYlFaQzNURmRwNS11dUV0dU5hMlZKQ3FOY3hKYlFkXzZEQlE?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOYlBsclZKbXkzbmpFVFBPUHBBaHpKNDZlZzB2Z0xpdGNsUDg3d3JwUjk2cm5QX1F1Sm1uUjVkQkd0WVhYbmUyM3VwYWlDRmJRbjFjZ0gteTVCQ2xxT1pfb1hTcGJyY3lJajY1elc2cVdkazNVTlQ5eC1sTVhWR0draXROYWRheVE?oc=5",
           "region": "national"
         },
         {
@@ -252,13 +238,6 @@
           "region": "national"
         },
         {
-          "title": "동두천시 보건소 혈액사업 발전에 공로로 대한적십자사 표창",
-          "source": "인천일보",
-          "date": "2026.12.04.(금) 13:40",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBBdkNiTXMxOFJKbXF4Q3hKejFqYUdiYkVKTVAxNmdTLVIxUUNNWTVHYnZmdmxDam5pT2VtT21oX0w3V0N2aEppYjFraU0yTUR1NXU2c0lrUGtiQndaSWlvbW8waGg2UHQ2Q1lsdG1aMkI?oc=5",
-          "region": "national"
-        },
-        {
           "title": "양산소방서, 혈액 수급난 해소 위한 헌혈 동참:FPN Daily",
           "source": "FPN-소방방재신문",
           "date": "2026.12.04.(금) 09:41",
@@ -273,10 +252,10 @@
           "region": "national"
         },
         {
-          "title": "경기도교육청, 생명을 살리는 4분의 기적을 배우다, ‘응급처치와 심폐소생술’ 교육 실시",
-          "source": "엔디엔뉴스",
-          "date": "2026.12.03.(목) 23:33",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1zUjNZYVA3emJwdWV3a05sOXMyY3RpSGVNd0sxUVI2T2p2Rkg0ODJBNk1wR0Jxa2prUVhRY2JQZkpHbEwwSWxVT2hZQ2J3Sy01MGhtNS1EVm1yTnRfWGlzQTQwcUM4TWFxNE5yXzIzdXlQd9IBckFVX3lxTE1zUjNZYVA3emJwdWV3a05sOXMyY3RpSGVNd0sxUVI2T2p2Rkg0ODJBNk1wR0Jxa2prUVhRY2JQZkpHbEwwSWxVT2hZQ2J3Sy01MGhtNS1EVm1yTnRfWGlzQTQwcUM4TWFxNE5yXzIzdXlQdw?oc=5",
+          "title": "경기도교육청, 생명을 살리는 4분의 기적을 배우다, ‘응급처치와 심폐소생술’ 교육 실시 > 뉴스",
+          "source": "더코리아",
+          "date": "2026.12.03.(목) 20:03",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5CbjRIOUd6R3NfUHBYRm4tbTg2VDQ5a19nVTNicFFoTkFyOUdQNVRUSmNCeEJrRGNDSXlWalpzVEw5TkhMTHRKTUpYMA?oc=5",
           "region": "national"
         },
         {
@@ -287,52 +266,17 @@
           "region": "national"
         },
         {
+          "title": "경기도교육청, 본청 직원 대상 심폐소생술·자동심장충격기 실습…최희숙 과장 “응급대응 교육 지속”",
+          "source": "월드장애인사랑뉴스",
+          "date": "2026.12.03.(목) 18:06",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9NX2w5SG5LcUllVWpLbzFxQzRZYndFMnhEWUhkc3dyRFdTVF9sU2YtTFh4ZUptaTlFSG1OeGFfQU1vSEl3UnZsUDNhbVdjZHY5ZEpEazFTZmxKR0h3b1JaUjVLM0RiaDNSZktfN09mbw?oc=5",
+          "region": "national"
+        },
+        {
           "title": "경기도교육청, 응급처치와 심폐소생술 교육 실시",
           "source": "뉴스팟",
           "date": "2026.12.03.(목) 17:40",
           "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1BN2YwTWU0eEhMQjRCeUtOX2JDQnZ0WUdRQUZrY3VXSW9CVXJXSWJWQzRxeXpqRmVscDF2aklnQWhlbTA?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "청운면, ‘주민 헌혈의 날’ 운영… 헌혈 중요성 알리며 자발적 참여 독",
-          "source": "양평시민의소리",
-          "date": "2026.12.03.(목) 12:39",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE43Nm5NcWJfMXYyRzlTOTJzemVqdXBBNUYyeFk2bVVOM0JvSWU3blBXX3k1X25Vak04eVdqQ2VhRnlEQ1FPNk90X2NBd0RiUVdxM2luZmlyOFNTcDhkeVFmempla3lwYXM?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "청운면, ‘주민 헌혈의 날’ 운영… 생명나눔 실천 앞장",
-          "source": "경남포스트",
-          "date": "2026.12.03.(목) 11:51",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5LSWN6UkFWajkySDRxOUFhWi1vRDhVTHJQSU5GbVNQTTdrYVVteW9SbzB1ZjBpY3FBc2h2alg3Z3R6dlpJeWx4cDU4VFZ0YUxN?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "선행: 한 여성이 45번이나 헌혈하며 자선 프로그램에 대한 인식을 높였습니다.",
-          "source": "Vietnam.vn",
-          "date": "2026.12.03.(목) 11:43",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbmxMR0QtZ0pVZTZsTk12ZzNuR0lMcHJ0OUNyYXllZ2dlUXJZUG1wNlJlSDB1MGVQdTI1SEl1LWdScTR0OEl6cW5ncVQzQ1FxQWJiLXk2ekRQQzBGTEUyTXJyYlRxTXN4SzZlMDNnZVcxTFhIaHRvdi1QZmxRQzZ2OXBkTjBuOU1EakN0V0JRUDNDNEpRSlJEcUFQWmhIY3AwUTFiV1plcXNwaW8?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "한국자유총연맹 금정구지회 남산동위원회, 5년간 모은 헌혈증서 210매 기증",
-          "source": "국제신문",
-          "date": "2026.12.03.(목) 11:08",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPT1NOa1doNnZRalV4U1k3VFlKMS1VTFFCTWF3R0FIYlIzelUyTjdXVVBvZ00zMWkzU2FWajQtaGFMNXlGOERNdGVfZmdRNnNaVDNGTVZ3QVh3Z21fc1QtWEwyMDZJT2ZReGtCQVFmbkVrM2hjaThhUTRsR1d0OElKX2xEd216VkhwSGpKdWdR?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "경산소방서 의용소방대, 하반기 사랑의 헌혈로 생명나눔 실천",
-          "source": "OMATE 시니어",
-          "date": "2026.12.03.(목) 10:54",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBIODRqRjAwVnRVRmFnZUp0S1lianB6UVlsOVo2cWVNblFGcE9kaUxKRUphWEE1dHY4RUpqS3N4V2w1LVBwaHRYSEQyS1FwTExuWmYtMlpneHlYRWtFRi1LVDdaVm4?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "【금정】한국자총 남산동위원회…'헌혈증서 210매 기증'",
-          "source": "투데이 부산",
-          "date": "2026.12.03.(목) 09:43",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1QQldFTmV3N3FNQWFaalpaV1ZVQ0JzV0lUczJSV1BjbTJJTElsTnRITGZXLWE3VWpvS01QczBfSm5NMV9ZeUpTY2NCUTdvWUpCMVJIQ1dzVXdzTmFtRmNGUlFzbjZ2Ym41cnM4?oc=5",
           "region": "national"
         }
       ],
