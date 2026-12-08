@@ -1,21 +1,35 @@
 {
-  "generatedAt": "2026-12-08T04:27:30.089252+00:00",
+  "generatedAt": "2026-12-08T18:43:13.270508+00:00",
   "categories": {
     "emergency_general": {
       "label": "응급의료 일반",
       "items": [
         {
-          "title": "'대전을지대병원 첫 모교 출신 병원장' 신종호 병원장 \"진료·응급의료 강화\"",
-          "source": "충청뉴스",
-          "date": "2026.12.08.(화) 11:45",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5QcGpzTXNfdWNWSS1BNXNmTHZXRWF0SkJxZ1Uwei1WWFNXRWZ3WFFsVlY0MnhqckJJck5iUUpWWE1KYU9pREZfNWtLUUlMLW5qRDdPbVVCdG1CN21tZWF3QWliTEtQY3h5dGw0?oc=5",
+          "title": "첫돌 맞은 수원덕산병원…수준 높은 서수원 의료거점, 치유의 공간 도약",
+          "source": "경기일보",
+          "date": "2026.12.08.(화) 21:00",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9YNjUzWThiZXduNnEtUVRRcUl0THBPRTZTYzJrWEh4OURTMlMzNUc4T01IS3ZhQU1KV1dpSzAzT0k2UnFZa2JxZVNPRjlpN1VtRHhVQ0JpOUpTQzQ?oc=5",
           "region": "national"
         },
         {
-          "title": "응급인터벤션센터 개소 일산백병원 “응급진료부터 혈관 시술까지 신속한 연계”",
+          "title": "'대전을지대병원 첫 모교 출신 병원장' 신종호 병원장 \"진료·응급의료 강화\"",
+          "source": "충청뉴스",
+          "date": "2026.12.08.(화) 11:45",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9weEJRb0xNWGp3MkwtXzlUeklBeGk3SVVGRnhQdHByS1N5NWRseEtERUxqSl8zRFpkcmptWGRTZl9ta1doeGU1UFdxTnMzS3JvV1BfOXZ1RnVPcDJ5U2lWTHZDUmZhaFlyQzNnRg?oc=5",
+          "region": "national"
+        },
+        {
+          "title": "일산백병원 ‘응급인터벤션센터’ 개소…“응급진료부터 혈관시술까지 신속 연계”",
           "source": "에너지경제신문",
           "date": "2026.12.08.(화) 06:20",
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ieUZ6bHlaLWZfRGR3RVhtaXlHbG9aN0E1MEl3X2h3ZHY4ek90RWNJRWsxMXFLaVFFdE0yS3lCSWFNWE1sYURVYkpZOWM2R0dUQThNQWFZMEtoYms?oc=5",
+          "region": "national"
+        },
+        {
+          "title": "심근경색·뇌졸중…서산에서 어디까지 치료받을 수 있나",
+          "source": "서산시대",
+          "date": "2026.12.07.(월) 17:43",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1hWkJIR1RFa2o3UVpua0RjWGVEX3laMU01SXhFblVHSUtsVjBwTmV1enFGQld2YmdQUTNEWXpuZXk0NUhHcURQei1NWXdLSUdWVVZQNTZvczJHNFZkWFZFXy15RUxzdHfSAWpBVV95cUxPaUFlSEZRX3F2OXBWazl2MjVEbEJIUjh0bzFmc3NwbFM2QnZzZERiNlI2VExGLVVwMG1ZYWFoWDBWSzFaeUExRHdZUnlQbEo2a2h0RF96VkRLdDczQ1JhNU8xeUZJYThlLTZn?oc=5",
           "region": "national"
         },
         {
@@ -64,7 +78,7 @@
           "title": "목포 전남대병원 분원 건립 용역 착수…2033년 개원 목표",
           "source": "연합뉴스",
           "date": "2026.12.07.(월) 10:38",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBoMGVYQ2ZFOGlnVGxrRGFnNlVNWkNTcENYUWlSMDFtY0p0QTRqYmNGMWZrMHFSelJEUGVNb1lWQ2JBcUxlUU9nTGdNN2hDandEZk02NS1hVFBnM19jOVFzX9IBYEFVX3lxTFBoMGVYQ2ZFOGlnVGxrRGFnNlVNWkNTcENYUWlSMDFtY0p0QTRqYmNGMWZrMHFSelJEUGVNb1lWQ2JBcUxlUU9nTGdNN2hDandEZk02NS1hVFBnM19jOVFzXw?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YVFViWk01aFJiY3A1TWZ6UFdUZ05hcGd6X016b1BFNklCSEVpYmZmdm9BSnhtQ0lDRFV1TXgwREN6cEN5OFJLOW5vZmZIWWdZeGVUNGZhb08tcFnSAWBBVV95cUxQaDBlWENmRThpZ1Rsa0RhZzZVTVpDU3BDWFFpUjAxbWNKdEE0amJjRjFmazBxUnpSRFBlTW9ZVkNiQXFMZVFPZ0xnTTdoQ2p3RGZNNjUtYVRQZzNfYzlRc18?oc=5",
           "region": "national"
         }
       ],
@@ -72,20 +86,54 @@
     },
     "er_runaround": {
       "label": "응급실 뺑뺑이",
-      "items": [
-        {
-          "title": "대구서 또 응급실 뺑뺑이…28주 쌍둥이 1명 숨지고 1명 뇌손상",
-          "source": "KBS 뉴스",
-          "date": "2026.12.05.(토) 21:31",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1JZDR4ZmRaUHgzLWpta3d6MjhJMXJ2RS1UY2dNcnpPb0ViM2F2cWc5bXFVa2luaEMtRjRIVXczS1NmWjk2SUhNakZOcWxpb1QzY3g5dERwaWxaSl9mdWc?oc=5",
-          "region": "daegu"
-        }
-      ],
+      "items": [],
       "error": null
     },
     "disaster": {
       "label": "재난의료",
       "items": [
+        {
+          "title": "보건복지부, 중앙응급의료센터에서 주관한 제3회 2018 재난의료 종합훈련대회",
+          "source": "내외방송",
+          "date": "2026.12.09.(수) 00:52",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5jWnVsd3dSWUdCclpodXViQmRKSm1nSTRUcG5DaWRIeWFqQVIzdkhlcXJYUzFNZXhiYVdwWUJfRDBDTGJpa05qMEZUSTZ0WklGUXhpWlBCWmMxazJQZWxTSWdwQ21mUVRo?oc=5",
+          "region": "national"
+        },
+        {
+          "title": "사후 구호 넘어 ‘선제적 방패’로…희망브리지, 기후재난·의료 사각지대 메운다",
+          "source": "비즈월드",
+          "date": "2026.12.08.(화) 19:23",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9zVXhQWmFzZlpwMlE2QWJ4MVVYNE5SSkQtazdJX1p4bHFTcmhXNzZwRjlPQUhzcHczcFhxYnVBRENmcU1fQk9XTmI1U3h3MzJlcmpCa2VpeEF6clJEajZheDhkdC1OV190eUs4?oc=5",
+          "region": "national"
+        },
+        {
+          "title": "동남권원자력의학원, 방사선 재난 의료 대응 역량 높인다",
+          "source": "뉴데일리",
+          "date": "2026.12.08.(화) 18:02",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5tNkN6NnZBMnNrU3pmS0NnRVREdkdybXZtc0Vfb29WSHdYZ21BeW5TT0RYc1hsdDA3akUtTmNWd09qelg0ZEhRM1BGMEQzbmMzOUJqWmZhbTJpWUFVODVzWjR2ZmJFNHF2SXFVYlNCRF95WmpMUlRFRUZIbUpGS0HSAX9BVV95cUxObTZDejZ2QTJza1N6ZktDZ0VURHZHcm12bXNFX29vVkh3WGdtQXluU09EWHNYbHQwN2pFLU5jVndPanpYNGRIUTNQRjBEM25jMzlCalpmYW0yaVlBVTg1c1o0dmZiRTRxdklxVWJTQkRfeVpqTFJURUVGSG1KRktB?oc=5",
+          "region": "national"
+        },
+        {
+          "title": "희망브리지, 강원 재난의료 안전망 '확충'…5억원 투입해 현장 대응력 강화",
+          "source": "한국NGO신문",
+          "date": "2026.12.08.(화) 15:47",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBxMlNMWmJ4WGFXbGdOWk5hSHZTcnVhVktzVEI4Q1FvanVPUFJubmJ4ZXZLMUpIVXB4TnRRTlV3UEFrTllZYmc3NXc5dERDSEItTWhXSUNfTGU5a1Q1WGM4akdveHB5ajlf?oc=5",
+          "region": "national"
+        },
+        {
+          "title": "희망브리지, 강원 재난의료에 5억원…이동형 인공호흡기 등 확충",
+          "source": "파이낸셜뉴스",
+          "date": "2026.12.08.(화) 14:15",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE10Y1kwbmdINUtxZnlXU1R0WlN3dGRQYk5ZOG5HNkU5SGgxaGxkTGpQanJDc3dIRVJUdS15Tk5TY2tMTnlDdS1FcTUwMDdQeFh1MFp1aXRVc0wzQQ?oc=5",
+          "region": "national"
+        },
+        {
+          "title": "희망브리지 – 원주세브란스기독병원 ‘재난 의료 및 대응’ 협력",
+          "source": "세이프투데이",
+          "date": "2026.12.08.(화) 11:47",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1vdnF3d3FzVEZGUXVJeEFVRFZiTzN3V1RRekMzYWQ5Q210Ykt0Z1pVWXdvOFpZOUxZZW9xVmtZSHpVaDBIdlpsY2dlclhMcHVvaGc3cG5rbzd1QmxGWDd3Ni1fUVFGeUMzcURn0gFuQVVfeXFMTUwzZFZieTMtM3ctMnZaYUxBeXp5WEZrZWRESU42MEZvUDMyQ18xQ1hFRlVQMVVTTjZiUGpDWjRzQ2ZsTm9IekJQTWlncTN1ajdhRXpmdXpBQ1hsYktUNkZyZGdOT0lTWmh4U2hZb3c?oc=5",
+          "region": "national"
+        },
         {
           "title": "희망브리지, 원주세브란스병원과 강원권 재난의료 대응체계 강화",
           "source": "이로운넷",
@@ -108,38 +156,10 @@
           "region": "national"
         },
         {
-          "title": "희망브리지 전국재해구호협회, 기후재난 취약이웃 돌봄 사업에 총 10억 원 지원… 한파 대응 본격화",
-          "source": "디스커버리뉴스(DISCOVERYNEWS)",
-          "date": "2026.12.08.(화) 01:04",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1lenluSVkzc2w0bnNXSjlXYkt4VnJUWnRiVWRyU082NzA0cnFPYXNHMW1EZEV2NnA0WHpqbk5DYk5VQzRFVkJOTjUtaVJqYTIxSjJPRWE2ZGFFN0YtaDVHLVdHNDAtUmxXc0ZNMHAza3pVUQ?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "동남권원자력의학원, 2026년 방사선비상진료 심포지엄 개최",
-          "source": "메드월드뉴스",
-          "date": "2026.12.07.(월) 22:42",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9XX2NvVjZoNlVXOF9FNEllU25KNEc4NHFza0ZIQzlsQjhNRzd2ZG5Hak41N0hhQzhkUWVyMUdXdkVFaFhZRHhLck5fQUoxelNwSEJ2Rkw0TGN5VWg3MDZRUnU1eDVxTFU?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "동남권원자력의학원, 8일 ‘방사선비상진료 심포지엄’ 개최",
-          "source": "부산일보",
-          "date": "2026.12.07.(월) 21:29",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5pdm9WV3pPVGY4a3ROTDlYQlUwTU94QWRBYWZBMkV3SFh5YVJIcy10LUNNc05EV2F5QTY4bTNqeFFORmJZVm9kVVpGYllMTFhYcEpNUkVEcUxNRnExV09paDRxM3R4VUNPTW5waUxfMVZZOHd3Q1VfdjVZVQ?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "광명소방서·광명시·지역 의료기관, ‘빈틈없는 응급의료 안전망 구축’ 맞손",
-          "source": "경기일보",
-          "date": "2026.12.07.(월) 17:05",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5pUzVxU2J5ZWJfYjd1TVY0QXlDMV9lWVBmeWJWTC1YMG1mYl82bFdNUDN4S05RWHZHZTRzVlJrandmbFNfRno3WFZlQlM0bVBfNlZSb0xNX3ZyN1E?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "신라대 치위생학과 동아리 WE함, 소통고리 대학생 자원봉사 공모대전 최우수상",
-          "source": "국제신문",
-          "date": "2026.12.07.(월) 16:01",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcnh2ODZLeXU2eHYwcldTMkFQdWNITXBpVjN5R2NibWVPMHRGU2VMYWI4LTljeHFGSk5QT3dzeHpkTWhQZWQyclZTaFZKNm5Ga0swZHhZTmRxQ0Q2WlZOZ1VzeW95YUVndWp3SF9pUDk4ZHBHNllhNGZJQkRJOHhPbjVQdGhuSDdDSHlMLXJn?oc=5",
+          "title": "강원권 재난거점병원 3곳뿐…희망브리지·원주세브란스, 5억 투입해 대응력 보강",
+          "source": "열린뉴스통신",
+          "date": "2026.12.06.(일) 17:00",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9KWXRzelJvWXFGUWNTQkozQ1VrdVJWYWZONmpSSm1XRkYweGVDaWRaNks4NGZkdndsM2p0OEUzQlNhY21YT19TWXRwU3RjOEdEbE5YbF8zbzJ5RWs1UWJSelMtbHJpZw?oc=5",
           "region": "national"
         }
       ],
@@ -153,6 +173,118 @@
     "etc_misc": {
       "label": "기타",
       "items": [
+        {
+          "title": "영천시보건소, 하반기 심폐소생술 등 응급처치 교육 실시",
+          "source": "한국방송뉴스",
+          "date": "2026.12.08.(화) 22:21",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1OV2RRZEJ5eXFjdWJJUDRvU0tHQTdRdl9uaTVQQXdDLWR4ZW5QMUtoaV9PdGZMSGpaY3gwLXctdDE1V1Qyczl6UktGT1NGVUYwRnEtQVVEUko5dmdTaFE?oc=5",
+          "region": "national"
+        },
+        {
+          "title": "영천시보건소, 시민 대상 심폐소생술·응급처치 교육",
+          "source": "한국NGO신문",
+          "date": "2026.12.08.(화) 21:48",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE01U3R6N0VaZ3ZIRHRYdmNiODNWczI4aXZSYTB2U2FpZ3lVUFM4cnk1aFdpakpmNF80aC05SDM0QTh0anA1bVY3NEZJVThfaDhmRl9UVkxQVVI0MTBJRTBZT29ZdGFlM3dy?oc=5",
+          "region": "national"
+        },
+        {
+          "title": "영천시보건소 하반기 심폐소생술 교육…자동심장충격기 사용법 익혀",
+          "source": "국제뉴스",
+          "date": "2026.12.08.(화) 21:24",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8zS3NRWV9ieGszVjl1cEFOaDJVMVFEUUhlaDRkNzBwMnBSTmd6RlRGNUN6NkhvRGFaRTRVWkdIeDJLOGx0ZTZiVFhYVy1panpud3JqZ0RiRFg3Qml5OXJBQU9jWVlWRGprYmNhVktR?oc=5",
+          "region": "national"
+        },
+        {
+          "title": "연수구, 지속적인 헌혈로 혈액 수급 안정에 기여한 구민·기관 표창",
+          "source": "자치의정브리핑",
+          "date": "2026.12.08.(화) 21:15",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBqRXdscDNRc0VDLUhvTnVDanpSRk5QRHkzZzdBeDRXX1ZvclRNLWNaczE2X3lDdUlTQ1hlZGVCRFRVNThjdWRZS1E5bEVqX0ZlWXduYUl0VjFuUjdsYW5Z?oc=5",
+          "region": "national"
+        },
+        {
+          "title": "EVN의 헌혈 주간을 통해 의료 치료를 위해 1만 단위의 혈액을 확보할 예정입니다.",
+          "source": "Vietnam.vn",
+          "date": "2026.12.08.(화) 20:28",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOczFtZEZwem5jblFvRklaeWt4Y3Q4UE5STmV1M1FWZms0Q0tqZnV5V1huX0xWRW9zMklnajhWeTJlRzdCdG1KWEhrLW9fWm9kN25qa2llM0daUjJzMUU5dG8zRG9XalZQemR2STJPTnBLRlROTU5jSXp6U2NBRnh3Uk1XZ0xJRllyT3c?oc=5",
+          "region": "national"
+        },
+        {
+          "title": "EVN이 12번째 자발적 헌혈 프로그램을 시작합니다.",
+          "source": "Vietnam.vn",
+          "date": "2026.12.08.(화) 17:28",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSHBLVGV5QnMzOU5jdUIwWjR3ay1NcFp6VlZuXzhLSVloUWJWQmg2WXVFWVV1RTJwWGI0NDIxbkNGSVBFMk00eW96b2NpNlY4NmN4TFZYU3lTaHY1NTZScnczM3NPRExxVDRrZFhuckdzQWt5X3E5YWVyUlFueWowdmFBTjh0NkVXekloc0ZR?oc=5",
+          "region": "national"
+        },
+        {
+          "title": "국토안전관리원·서울시·KISA, 건설현장 AI CCTV 성능검증 체계 구축",
+          "source": "NSP통신",
+          "date": "2026.12.08.(화) 17:14",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5XMmthYjhMQmZmVW81RzBKXzZ1cVRlQldjVS1yNFpqSktfUlQ3aHN3dGNpdnNjblhjQ08xdTNUUU1GY0IwNmRaSDQtZXdjZ2EyS2FVVmtHZnVnYnBtXzczUw?oc=5",
+          "region": "national"
+        },
+        {
+          "title": "119 영상통화 하며 심폐소생술…6학년 아들 '엄마 살렸다'",
+          "source": "한국경제",
+          "date": "2026.12.08.(화) 16:09",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE04YW53ZkgwNjNPRVk5Q2R2YnU5TU5MQWQ5RUdXVEVSTGlzQmNGM1ljTEl4aGFKMVNHUXFlbjZPR3JPVEFGVi14SGtCaXg2d0pYNllfMDJ1QWtGUQ?oc=5",
+          "region": "national"
+        },
+        {
+          "title": "서울시, 겨울철 영등포 쪽방촌 주민의 안전 강화 위해 120대의 가스버너를 전기인덕션으로 교체",
+          "source": "환경포커스",
+          "date": "2026.12.08.(화) 15:37",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBHVm5wQV95ZF9rN0kwUnItS09DdVBmWTI4Zi1yN1hLVVhGVXZQRTZENjlyajN6ZlNBSzNmbi1hMmx3bXA5UEl3dks5X0NKVVdnbFl0V21tS1YwNmFiRjZFUExHTQ?oc=5",
+          "region": "national"
+        },
+        {
+          "title": "은행연합회, 은행권 공동 ATM 설치 4→8곳 확대",
+          "source": "연합뉴스",
+          "date": "2026.12.08.(화) 15:28",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE13NVprb21DRkprQ1JEbThmMjJaLV9CbXRJdS1ralhnSVdTTlBrS2toRnB0VHB6c0ZvdkFsTFBLX1h6M2dvWFRWQXoyRjNUa0lTSFlObHhsbXMydzlnZ1hISdIBYEFVX3lxTE13NVprb21DRkprQ1JEbThmMjJaLV9CbXRJdS1ralhnSVdTTlBrS2toRnB0VHB6c0ZvdkFsTFBLX1h6M2dvWFRWQXoyRjNUa0lTSFlObHhsbXMydzlnZ1hISQ?oc=5",
+          "region": "national"
+        },
+        {
+          "title": "남원시, 농어촌민박 사업자 169명 안전·위생교육…개정법 미리 안내",
+          "source": "www.gukjenews.com",
+          "date": "2026.12.08.(화) 15:10",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4ybEdLN0lzQ3lHV01rd092V0NfVE56dlZkWmNzeS12Sy1Sb3pZcHVuR0dXRWdZT2J4RmJqR0dSOExVRFRCaTFsNVlDNmgwVVhGRDdSRVlJRmRPZi1BeFJwX2tQdUhpSFl5MWs4OVFR?oc=5",
+          "region": "national"
+        },
+        {
+          "title": "인천 연수구, 헌혈 유공 구민 2명·송도고·포스코인터내셔널 표창",
+          "source": "경인매일",
+          "date": "2026.12.08.(화) 15:00",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9XWHotMi1xaTFMUEpzYkdQWVZ1Vl9Md2Y2YkIxUFotWXhqeGI5eFdaa1NhdUFwTmlpcl9uSG9uX2RDOEU1dzhsSFVGT1Bfc0dpWlZScGdiNEE1OWplSURVNk50MHZERFJ4?oc=5",
+          "region": "national"
+        },
+        {
+          "title": "인천중부소방서-의소대, ‘어린이 Dream Festival’ 행사서 안전체험 운영:FPN Daily",
+          "source": "FPN-소방방재신문",
+          "date": "2026.12.08.(화) 14:52",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPY1k3a0pzLVUxeUpheU9tempEOUVLb2hnMF9rMzRUdllLRnUydzR5Y0ptYW9xdUZEVXVyd3hMWXN0TGdMeGlBdkRqQjNxNDZiMFp3RF9NRFkwbnlRQXBHcDVFUDg0aEMzU3JCVTQ3QWtwcl9pSGJPTFJyQjd3X1dWVUk1bjRSMjgwQlRkQ1AyZ0ozTkpuWXg0bXREenBoOXV5dzlwNVdSTXZZWVNETnBvU0Vic0dmeUpMUWlBZi1HM0RvWFd5d3Jhd3plc1M?oc=5",
+          "region": "national"
+        },
+        {
+          "title": "휴무일 마라톤 참가한 인천 소방관, 심정지 시민 구해",
+          "source": "연합뉴스",
+          "date": "2026.12.08.(화) 14:21",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9vX2RxbGE1cnhIUWdpcmZ3Mjd0RF9DZXFPeVF0a09nWm5hUHNQbllQS09VVEc5TFZEU2JkeHN5eU9nOEptWU9pLVlIbEd1VVR5MW9mRS1UcEVSeGfSAWBBVV95cUxPOTljM3dyVEVVb2YyUTd6b2JjTzNfVUQ5YVJNcUZsRmJQN1NONnZnQVNJTWhqY2dNOG9xVkNLOGQ5Yzkzd2RSTWZCNllmbWFoQUhvWmVVSnlCSG9idmZOcVQ?oc=5",
+          "region": "national"
+        },
+        {
+          "title": "연수구, 지역보건사업 헌혈 유공자 표창 수여",
+          "source": "전국도민일보",
+          "date": "2026.12.08.(화) 13:35",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ndF9UYllxMVpGVjVrZGNmbnhkQ1lyUGN0OXY4bUlLMFlvWFVmenoyb1UwZlZCd0lZWDdVOVR2TE5CdFZoU25XTHgwZ09nMDd3eW96TFZ4WkdJMjdVSWJ5OURrLWFHdFJw0gFrQVVfeXFMTkpDemxHQVRPaG9ZelR1enFIRHJxZW93XzNMRlpRZ2swc2U4d0V5X0V6RkN0cWs3R1J2RDlNUTRpT3d5LXZDOER1WWRZUTZzMUkxNVR0ZjBnSlJzU2E4akszNTZjSlZEcW9TV00?oc=5",
+          "region": "national"
+        },
+        {
+          "title": "인천시 연수구 지역보건사업 헌혈 유공자 표창 수여",
+          "source": "경기신문",
+          "date": "2026.12.08.(화) 12:59",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBPNkdZQnplR2FqOGw0dmFmVVBPSFhXY29KYnZhbmE3MmZtSGtvSlRxdE16VVRHM3BjVWxnU0lfTUQya2RMZGl3aUNYbU1YakpJaE5VOUxnZWcydXFmY1VyXzRB?oc=5",
+          "region": "national"
+        },
         {
           "title": "연수구, 2026년 지역보건사업 헌혈 유공자 표창 수여",
           "source": "세정포커스",
@@ -217,10 +349,24 @@
           "region": "national"
         },
         {
-          "title": "영등포 쪽방 주민 새 보금자리 갈때까지 안전하게…市전기 인덕션 120대 교체",
-          "source": "한국방송뉴스",
-          "date": "2026.12.07.(월) 15:36",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9LQXRVVUFFS0d1bjJTQTZTTE1XRHNvQjJocGZmd01jNmxPMDdOTVpZYTc2ZGJPUUI3bWlLVVBGT3V5RnhPWVJKVWRMTG5fRUNpOUZZZmJHeEd0aElLaGc?oc=5",
+          "title": "골든타임은 4분 … 1600여 가구 아파트에 심장충격기 '달랑 1대'",
+          "source": "뉴데일리",
+          "date": "2026.12.07.(월) 16:02",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSEpUWi16WVhyU0lZLVZ3TFFRSWthM1NORm1CZ2djNnd0aE9xbXlheEpDdHhKYjdLVzg2Zi1zSVhBTEpHUWdMY25uaXFJd3Z0dGRKakR1V21tSi1LU1I0cDZKYmtLRmZjbkdLaTlOeWZxb0JtcFhSMEZxaHpNMGZYdtIBgAFBVV95cUxQSEpUWi16WVhyU0lZLVZ3TFFRSWthM1NORm1CZ2djNnd0aE9xbXlheEpDdHhKYjdLVzg2Zi1zSVhBTEpHUWdMY25uaXFJd3Z0dGRKakR1V21tSi1LU1I0cDZKYmtLRmZjbkdLaTlOeWZxb0JtcFhSMEZxaHpNMGZYdg?oc=5",
+          "region": "national"
+        },
+        {
+          "title": "순천제일대학교 소방방재과 학생 8명 국회의원ㆍ순천시장 표창",
+          "source": "FPN-소방방재신문",
+          "date": "2026.12.07.(월) 15:53",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1RNGdZek9ITUJSRWF6UFRUVmxlT2lmVnJzR0dKdE5MWEN1UzZsa3Fkd1Q0aTI0ME81VEQwTHJVd1pLS2hOdnc?oc=5",
+          "region": "national"
+        },
+        {
+          "title": "정선소방서, 4분기 직장교육훈련ㆍ시상식 개최",
+          "source": "FPN-소방방재신문",
+          "date": "2026.12.07.(월) 15:30",
+          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE51T2RMMm9SUU9GZXg2NkpPVXplbVUzWjY5Z3ZXS195YmVxTjROZ2hCSXh2NjB4a2ZPRGtnU1NubzlHVnNY?oc=5",
           "region": "national"
         },
         {
@@ -235,132 +381,6 @@
           "source": "연합뉴스",
           "date": "2026.12.07.(월) 15:15",
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBSbDB5VHN5NVVvalc4NmlCcmFFUkJHdTltQkxJbWx1VGVya3B6ajJpSGVsNi0wa051OWZJY1NsSHpEN01QcHVEMS1PaGh5aklKSzJ4R3J0YVdCbm_SAWBBVV95cUxPc0ZlWTZUeVdpR3NDM09ERHktSWIxaTYxZlRRUEplREpJQURFWXZCSTRndWRaUUw4WnN2NHNxdVVBVVpaN0FQWE1LRGk1eDNDRkpleF9rTkJ4SUFXd1EwTmQ?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "서울시, 영등포 쪽방촌 화재 예방 총력…인덕션 120대 교체·안전관리 강화",
-          "source": "세계환경신문",
-          "date": "2026.12.07.(월) 15:00",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9FUGpES3pmWDJYc2VRY3NtUFQ3Rlc2YXRjOGJBaVhvaVNWRVpxbVQ1OENGYmk3NG45WENqa2FpYTZ0bGlJWUdHWmkwSnpGaWZ2bjE4a0NpRVJ2TUJBNXBR?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "대한적십자사 혈액관리본부, ‘제4회 한국공공브랜드 대상’대상 수상",
-          "source": "제보왕",
-          "date": "2026.12.07.(월) 14:40",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBKT3p3dXZhRmdtb2g1QlZ3dHNKLVdKLVE4SFZDbUVZOVJJUUlEWEs4VkdGQzFfN2dJc2FiTTRlellMMkZJdDJHLWp4Xzl6X2lKTnNPSzBxU2Z3Z1N2MURFZkZFSFBKbHNtYVA00gFvQVVfeXFMT3ZyMXlfUzFGeTU3OWllSm15dnZJLUpRZUZDZ2VmcDY2WkpZZDhNNThmTkxFZURjdlhlU1JiZ1NQdk9TOTBwSWtabnJYbVNmQTE3VHIxT09lVmVIWVNYbWl6MDB0NThXLXdYR0FHVFQ0?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "서울시, 영등포 쪽방촌 가스버너 120대 인덕션 교체…2027년 화재안전 예산 1.3억 편성",
-          "source": "뉴시니어",
-          "date": "2026.12.07.(월) 13:29",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1yX2dNY0lUVHlNRWxsaEczM1lWdFlkOTFqcFRITTN3WWVKMVRBWm4tQjhZbi1WNk1RMjFlT3BUdVlNVlUzQldpMy1zVUpfYzVPSWsxUkpwWFJmc1FpREgwdEZaaw?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "서울시, 영등포 쪽방촌 인덕션 교체·소화기 설치",
-          "source": "이데일리",
-          "date": "2026.12.07.(월) 11:22",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOOXRzeURMS0lSZmN3THY0RGdOTjR3Y2cwQjM2WTNYQlhJU1NTakxfX0JUemJVcnM0STBYWk1iRmg4SWRpOGQyLXFpNkVVTDBaNHdES0NaVjlUbjJzRnpyaDItRXJKUGFNb3hfMmZpb05fc1hkYkJSN215ME5MMWxYaQ?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "서울시, 영등포 쪽방촌 화재 예방 나섰다...전기 인덕션 120대 교체",
-          "source": "BBS불교방송",
-          "date": "2026.12.07.(월) 11:15",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA4S2VLV2V3VDlrT1o0aW5abzB2TDJxUmZPQUhwS0hWcERWdnFYbE5lczQ2UjRFRTFzZEg5M0p2T1JCd3JiaExpZDFTdEMyN3hNSmlBQmNlUXdwU1cxSVV5TTFfdFEzTWRRTXpF?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "서울시, 영등포 쪽방촌 가스버너 120대→전기인덕션 교체",
-          "source": "뉴시스",
-          "date": "2026.12.07.(월) 11:15",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5vUjNZY2RGaG9FOUh0U2xERmNreDNOY3BoYWR3MjlFWWJQclpBX3BLUURtT1l0dmN6ZzNqUW5xRXk3VjhVOElCRHhiQ1luWWdEeFRSdW8td3RjaVppQnRnVA?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "건협 경남지부, 연말 맞아 ‘사랑의 헌혈캠페인’",
-          "source": "경남신문",
-          "date": "2026.12.07.(월) 10:07",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB3MDFIYzN4OVU3REpyN1BxMUpWRmY5a0hOVmpmdmR6WHU4VzFRMG5Eb3VYNXFER0c5R1dlRXc5RXJOcW05X1d1QW5EbVpSeTNFak1hYnY1QlVLdw?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "울산 대송고, 단체헌혈로 생명나눔 실천…학생·교직원 120명 참여",
-          "source": "울산종합일보",
-          "date": "2026.12.07.(월) 09:00",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBPRnFMV0ctR0ZiazBKaXJNQXNrZWRXc1I5UThZbnpVa1pKU1N1Tl9Pc005YzViZTM3RVhmQmNhWU1xcU82cTJ3eHh0LTdMcUktSXp3TG40cUhDX2pKYkhPdkN6UUVmUkJtSFVjY2hB?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "미연방지(未然防止), 겨울철 아파트 안전, 사고 예방",
-          "source": "한국아파트신문",
-          "date": "2026.12.07.(월) 08:18",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9IV20xLW15LWFpZXF3U0YxVzlTN3Z4Nzg2a2hVakNMVkFqNGNYcDVuZlROaURycExiT0FaYWNmdkhIdjA5cWtIeVlCOEtfbVMyNVZKMExVN2pUN242UlRiZDJyOUZUQWh1?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "2027년 설 연휴에는 2만 단위 이상의 혈액이 필요합니다.",
-          "source": "Vietnam.vn",
-          "date": "2026.12.07.(월) 02:06",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQYUJUam95M182dzVwU2pnb01xNXU3OVJSTU55dWxzcW9hcWJoRzVHdmZGZ25sRzVDbjhCZ2VUYjh0UTJKU2VhWnUxdlhXQmVUVEIzT0Z0YkZ5U3pNMnM0WU0ySS0xVlp0TW5xZlZLRUpibEd6YThPRnpNZUUzRTk2M1oyYzA?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "헥토그룹, 10번째 헌혈 캠페인…헌혈증 1장당 1만원 기부",
-          "source": "약업닷컴",
-          "date": "2026.12.07.(월) 01:41",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWWVfUkhLWjVnVWtCeDJ0b1diYm1sRjczaUJSaXhGb05WM0pzYXF3ZlE3dlg2UWVzeExNVUNYXzEzelJQVFZzbmFmSzU4a2V4MVZVWlRoak1fX19EaHpUZTIyZnEwR0pyYldfUFMtY3dXWkgzaHV5WHVnbzRWYnlrdzFNa0tONVR2LUg4WHVKSmRMTVRlNjd2YUctMHk3dw?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "배우 바오 탄과 MC 한푹이 자원봉사 심장의 날 행사에서 헌혈을 했다.",
-          "source": "Vietnam.vn",
-          "date": "2026.12.06.(일) 23:17",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSzltRTNuZDh0WVZiVm9VTjltczBLWFFWenJ3UTItVEVLbnBYVXoxdnFzUWlwX2ZSV3lNNE4zVE56Rk11QW5uTkRhUUVWRUZJbE5rZ1RfMHNQVVNvQWlKU0dvZVVueW11dlpQZHJxUlljQ2tjdnl1ZjNFTS1FV3RLRkVDMENleFNnNVptTlVOWXF6N2xjbm5UTkVNcjJ2NThwUDVsVEJRWQ?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "생명을 잇는 따뜻한 나눔 `구미시민 헌혈의 날` 행사 개최",
-          "source": "경북IT뉴스",
-          "date": "2026.12.06.(일) 23:16",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE54YXlfbk1wUG1vZGVXaGY3dFRHenBRYjhsSGNLeDdBUTdBNDl1aGUxd3RxbW0waUV6amNQd0J5Y1Nkd2ZsY29TUW9zQTg2VjdpSGFMMkJqZ1lROVlKc3Zvc25QanJUbmQxTExFS1dYN0xVcW5yamc3dEJRNA?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "대한적십자사 연말 헌혈 캠페인 ‘해피 홀리데이’ 진행",
-          "source": "www.culturegb.com",
-          "date": "2026.12.06.(일) 22:25",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8yVnpLZVpkeHgyblhsOVQyOExmNWNJMDFDbHd1RmpuLUdGRlcyV2VZZkdHSmxEZGNTanJPT0JzcnZFQ1JkZWNqUTljWU4tdUFpY3l3NFlDYmd4OXdW?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "구미시민 헌혈 릴레이 확산…지역사회 생명나눔 동참",
-          "source": "공뉴스",
-          "date": "2026.12.06.(일) 20:12",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBpczlHblowbEw2Rlc5RjIzVE5pZ3dmZnhCb2pEekpMbmtHVzFrSW5sVU5RS0xoVWRSZHRxcU1HcU0yWHhyVHUtQW9wVTU0d2NCejRzUmotZGd6Y1V1Ym9BZkZfOG1YNEpSbEJHZQ?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "대송고, 단체헌혈로 생명나눔 동참",
-          "source": "울산신문",
-          "date": "2026.12.06.(일) 20:10",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9jOGhzaFFHU0p3YlFlaXVJdUFTNjZQWExDdmxyeFdOMzBsam91N0c5TTVxYXNmM2l0VzM0MFBRYnA2VXQ2eDdsWWJfeExoOGl2UzF3TzRYVGhNRFZFdEZVZ2x1X01HbFF4RlE5clVn0gFyQVVfeXFMUDJuMmdjM1JPaTlyREZxaVZSbWJySTlCNWo2cDJKUTFYWTI1bGVTdGxrWVZGRVB4VGxFbWhGdW1XcGprT3ZkREc1M3hma3FYVGw2d2h1bWhpaVZaY2FpdUVfLWt6dWpjRWJZVU5qOUNPYnF3?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "새강병원 겨울철 헌혈 캠페인 펼쳐",
-          "source": "전북중앙",
-          "date": "2026.12.06.(일) 19:25",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5KVmRDb2dKSk9mbTFIVFJFcGNCT2FmbmlzVFZXZWxpWWhveTdBNFJxcjUxYm5WOTdNUHk3UWlJMUhCU0JrMEtmZnVDc3RJV3Y5R0tsT1oySC1Ydmp2OHotaVVNaUlMc2ZCaFl30gFrQVVfeXFMTkpWZENvZ0pKT2ZtMUhUUkVwY0JPYWZuaXNUVldlbGlZaG95N0E0UnFyNTFiblY5N01QeTdRaUkxSEJTQmswS2ZmdUNzdElXdjlHS2xPWjJILVh2anY4ei1pVU1pSUxzZkJoWXc?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "구미시, 헌혈로 생명 나누고 김장김치로 온기 전하고...아이들 미래까지 챙긴다",
-          "source": "프레시안",
-          "date": "2026.12.06.(일) 16:37",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5mSmU3V0doT0JUeDZ2NHBlWmJ6Y1pGUXVJNElkb1hGSWozdkliOXVrVXB0UmNHMUVmbHNwZlc1RjNzbDg3OHFEanpwZ0RsSTBPTXJESTNIZk4yUFB6U2Nfb2ZyRjNnQXR5LVJF?oc=5",
           "region": "national"
         }
       ],
