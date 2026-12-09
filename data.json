@@ -1,9 +1,16 @@
 {
-  "generatedAt": "2026-12-09T05:54:02.161026+00:00",
+  "generatedAt": "2026-12-09T21:17:34.838523+00:00",
   "categories": {
     "emergency_general": {
       "label": "응급의료 일반",
       "items": [
+        {
+          "title": "﻿인천 상급종병 촉각…순천향부천·인천성모 혈전",
+          "source": "데일리메디",
+          "date": "2026.12.09.(수) 16:33",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBMMkdqVWdMbEpwX3JKY0NGSHNwZzJnQVRabmpUVVcxZzhpV3FkS1JONkREeU1VX2swdHZ4blZPeEt5eVY4VXdqQl9BazlpUW15NnFrZWRObzBOWTRWYjA4ZnJrM3BBZVVv?oc=5",
+          "region": "national"
+        },
         {
           "title": "첫돌 맞은 수원덕산병원…수준 높은 서수원 의료거점, 치유의 공간 도약",
           "source": "경기일보",
@@ -61,6 +68,13 @@
           "region": "national"
         },
         {
+          "title": "안동병원, 경북대·포항세명기독병원과 심뇌혈관 센터 협력 논의",
+          "source": "한스경제",
+          "date": "2026.12.07.(월) 15:17",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5lVWYxOXJTVHZNUFROamszNVUtTzlncGZpOXlyX0lOcW9VYmY3VGVHWlBKM282LXBSUFJrWFR6dzlyTkVIanVVWjM3cnBrVWtHWnJzcGpzc1NxOGhJM3dub19tQjltek0yUlMycUtPc9IBb0FVX3lxTE5lVWYxOXJTVHZNUFROamszNVUtTzlncGZpOXlyX0lOcW9VYmY3VGVHWlBKM282LXBSUFJrWFR6dzlyTkVIanVVWjM3cnBrVWtHWnJzcGpzc1NxOGhJM3dub19tQjltek0yUlMycUtPcw?oc=5",
+          "region": "national"
+        },
+        {
           "title": "가천대 길병원, 인천지역 필수의료 협력체계 강화",
           "source": "신아일보",
           "date": "2026.12.07.(월) 15:02",
@@ -72,6 +86,20 @@
           "source": "뉴시스",
           "date": "2026.12.07.(월) 14:38",
           "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1pTEZ4elBhRW53Vm5PbnZoV19mZEVDcWdXQ2VsVlY5NGtSbUVQdU9xN2JhOXd5NmtCak5IeFJXMXlXLXY2dkQtck5JdnFCOVBZb0dkaUMwN1c0X0lpWG5JMNIBeEFVX3lxTFAtc09wU3FISHBYSkRkOWZ5S1pTUHZIQnd3UmtQa0hQd2pBd0pxdFBJYzZVSk1TVW56NVpOTjQ1Nmdhc1owMzlQaFFQOU5JTWFvNFZPRWdkRFlwUURYOG5rYjFSdl9fSVRDYWlqMmlYaG9ma29sd2g5Mw?oc=5",
+          "region": "national"
+        },
+        {
+          "title": "안동병원, 심뇌혈관질환 의료 협력체계 강화",
+          "source": "경북도민일보",
+          "date": "2026.12.07.(월) 14:15",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1OMlgxNzdtZUVrVGtJc3d0NVd4RHFLcWRfcHVFcGp2ZjlQUklMaWMyejVnYldFaXV0T3pmSmFMMDlWQS1XRUF6WlhLNTZSQ2N1Ukt4OS1UMXNrenNVMno2ZUFtU0toRjNEZmc?oc=5",
+          "region": "national"
+        },
+        {
+          "title": "안동병원, 경북 심뇌혈관질환 의료기관 협력 강화",
+          "source": "데일리한국",
+          "date": "2026.12.07.(월) 13:59",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1lTnRWdG5qandIRDlmUWNoN0pnQjAtTXdKbkdadmxwMmk2Zkt6M3F6ZmdXcEktcjc5V1VPNlhQa3plaGRacWtCdFFQTllGUy12RnVLc0pJU244MmU4RE5JQk4zM01YbENDN19FTTcwUdIBc0FVX3lxTFBZcm03U3AwakJFdk9nZ3M0cXpmVGViRjFyM01WdU5QRW02cG5fdk1FZS1HVkc2OTlqTWs1bTc0M0QxUGlTbGRPZjRZQnpqck80eldPeEdhR2tfN29Ja1huMTdseTBTTmpJeENvTHVodndYME0?oc=5",
           "region": "national"
         },
         {
@@ -113,6 +141,13 @@
     "disaster": {
       "label": "재난의료",
       "items": [
+        {
+          "title": "희망브리지, 강원권에 5억 원 투입… 장비 지원 넘어 ‘재난의료 체계’ 구성",
+          "source": "이코노미톡뉴스",
+          "date": "2026.12.09.(수) 15:32",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE90MnlNdzViMktva3FJeldMZ3ZxN3Bld0ZlUGE2ZWs3aTBiSlVkek5NWDdvUk4xeHlGSnlvWWMycFBpQVM1dU8zRy1tVVhXTk5lcEE5LUo1T1JKNkpwSVgxWjJMVGZJQWFrRVd0M1hn?oc=5",
+          "region": "national"
+        },
         {
           "title": "보건복지부, 중앙응급의료센터에서 주관한 제3회 2018 재난의료 종합훈련대회",
           "source": "내외방송",
@@ -168,13 +203,6 @@
           "date": "2026.12.08.(화) 09:32",
           "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1QaUZNSlUtemd5M3dLUjhTc1lPSXUtR3hsdTVLd1lObmVsMlllem1ObW5FN251a2p0c1ZmZXczWFVLeGVLeWVHSlBnaTY0UVF4cjZUMHhKVjhnLWZtWTJsd0lzRVpxZkVsaGJpME5wWW9fUQ?oc=5",
           "region": "national"
-        },
-        {
-          "title": "강원권 재난거점병원 3곳뿐…희망브리지·원주세브란스, 5억 투입해 대응력 보강",
-          "source": "열린뉴스통신",
-          "date": "2026.12.06.(일) 17:00",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9KWXRzelJvWXFGUWNTQkozQ1VrdVJWYWZONmpSSm1XRkYweGVDaWRaNks4NGZkdndsM2p0OEUzQlNhY21YT19TWXRwU3RjOEdEbE5YbF8zbzJ5RWs1UWJSelMtbHJpZw?oc=5",
-          "region": "national"
         }
       ],
       "error": null
@@ -188,10 +216,108 @@
       "label": "기타",
       "items": [
         {
-          "title": "제일약품, 혈액 보유량 5일분 미달 속 헌혈 나서.. 제약기업시민 책임 강조",
-          "source": "한국재난안전뉴스",
-          "date": "2026.12.09.(수) 14:05",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9VWDJKbGNFNXV0ek5Tclp3Q2dRMXdoYlFWS2M0aDByNS1WZi1OSFY2RHJZUkNKT2pZTUkwRGFkbXRMTnhZTkU5VTZFMTNRUTVGU1hpQktMUC1fb3lIbkE?oc=5",
+          "title": "횡성군, 사랑의 헌혈 캠페인으로 생명 나눔 문화 확산",
+          "source": "강원일보",
+          "date": "2026.12.10.(목) 00:05",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5oMnpXWDFXMFpGX29IaVRFV3lzbU5YcFdKX3psVEdEcXU0UlFyYUVMLUhzQ0tMVzhVY0cwM0wxU0dDX2VHaHprU0NJNnowa1NlRTdDazVwUGxwVlk?oc=5",
+          "region": "national"
+        },
+        {
+          "title": "제일약품, 사랑나눔 헌혈캠페인 실시 外",
+          "source": "의약뉴스",
+          "date": "2026.12.09.(수) 20:56",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9McXNnOVNaOENFV1o2TlFMaHRRd1d4U3ZReWt2UWtFb1JPRURUSFRJWklWakhDQmNrXzBVb1p4TzFPcllid1NrSGp1SFpTV2RwVGc4Mk51YnNyX29hRzJ1TV90MVpIVmN1?oc=5",
+          "region": "national"
+        },
+        {
+          "title": "횡성군, 4분기 '사랑의 헌혈 캠페인' 진행…주민·공직자 참여",
+          "source": "국제뉴스",
+          "date": "2026.12.09.(수) 20:29",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1OdXVSTDczTlktX1VUeVY5QXpxQjNlSHR5S3JnSmNjLUdkajhFU1laU25mN1NvdUxzbWhmZGwwQmZpMDk3NlFFRDR2N0htYUZDT3p2cGZxRWN6R296WFFxcURxbGR0aXhzWExSZHR3?oc=5",
+          "region": "national"
+        },
+        {
+          "title": "제일약품, ‘헌혈캠페인’ 실시…계열사 임직원 동참",
+          "source": "청년의사",
+          "date": "2026.12.09.(수) 17:09",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9kSVJUN3VXb0taVm5xMW9idGFXb08xcnRaM0JwbHlieERTRFBYUVRKSHVsa1VVMEt2YVhPZlphQUE2QjEzY1ViNHpZYWsxMzlIRXppMFd5WFhSdHZzQ1dzYUVUZlc1VGJUZmhRUWVMRkfSAXRBVV95cUxOaldaU1plLWV0LXF5NVlQNU05c19qT0VZb2liX3dtSnREZnpoMjFZZDFjZmxDX2hXeDhjVnoyaW9oTjg4MHJfUU5KdmJDV2lhYkt5eFdVY2JwRkdIbFhzWUE0LTMwUUhsWE9laTFpNlZlNkRuMA?oc=5",
+          "region": "national"
+        },
+        {
+          "title": "제일약품, 임직원 헌혈캠페인 재개…겨울철 혈액 수급 안정 지원",
+          "source": "핀포인트뉴스",
+          "date": "2026.12.09.(수) 16:25",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8zbHMxd0Z5bU5rUWh1X3Q2ZEVEVzZIdjk3Wjd0TWhTNmFzTHFjb0lnWHFWeFJsRE9JY0hmU2JvWWdKaFZVbVppYmNJVmg4QTB2RzBzQ0RBWC1fcDNqV3k5WXk5S3E0aUFpYVF2QWt4QjdCVVnSAXdBVV95cUxONlZ5M0RXMXdTZXJ5Y1NqSzBFcnpZb0dIU2U2d2hPUk90Y2JKZ0J2RW9GQjYxSzdMS3ZCaEtseVN3UHFSTkdodHJzbUVscnRsSjhFQkg2YUhKcmNJenRQS0hYUWxZUFJYUmtEY1k3SlVQX205RzZQcw?oc=5",
+          "region": "national"
+        },
+        {
+          "title": "제일약품, 계열사 임직원과 생명 나눔 실천…'헌혈 문화 확산' 앞장",
+          "source": "백세시대",
+          "date": "2026.12.09.(수) 16:01",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1rdFRsaVNsQVktLVpRWTl2M2otelRtdXpDRmtZSDRmU3dpLXREVjlMcFAxNkJrenRQYXZlejlYWmloQmk1cHVWSmNQc0FzVkRyemxMVl9lV1U0SUk5azlubjdST3hwR1FGcFc0?oc=5",
+          "region": "national"
+        },
+        {
+          "title": "경상원, 골목상권에 생명 지킴이 키운다…소상공인 심폐소생술 실습",
+          "source": "주간한국",
+          "date": "2026.12.09.(수) 15:57",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE45T1BJMGgwczIyZWpoN2hpNzNmTXlnZ25IRzdLM0p0N2lTTDVnRXhmSmtKM1UyVFRVRVBiYmVjcEFpVzZSWTNVeTQwcnc3NVhoRFNfZTJjMHlLb29NMHZxbXNsRHlLN2RZMl96cU5GY07SAXRBVV95cUxQdUZTRHJVTlJhc0d6dHMya2k4T2pqamU0dGt3RldRX0xhYjB6MkJSLUxOdXRteUwweDBaT0QxU3NJVEp4OHRhaVJOWjk0emVZMy13M19VZURKMk5xbnFJNnRTaWlMN3ZuOGZJQ2tSbU1TRGNDZQ?oc=5",
+          "region": "national"
+        },
+        {
+          "title": "경상원, 남양주소방서와 함께 북부권역 소상공인 대상 심폐소생교육 실시",
+          "source": "성남포커스",
+          "date": "2026.12.09.(수) 15:37",
+          "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1VSXQ2V1FCRG5GS1M5bV9Eem5QOG9ZckJkdjc2NHRWRFQxQlcyckZkeTZJN0dzVkxrRG50S0plMk5KNWs?oc=5",
+          "region": "national"
+        },
+        {
+          "title": "경기도시장상권진흥원, 북부권역 소상공인 대상 심폐소생술 교육 실시",
+          "source": "이코노뉴스",
+          "date": "2026.12.09.(수) 15:26",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9xX0JSZVJkMmN5T2hHdEdVVTZaLWRTeUVFcnplZUJlajlyNllCbmZva2ZHcFBpa3k1SUxaWEpvNTlqX0NsLUFYaDVzNGtVZkFHZHgtRGVHa0lvMi1XZDlibjNjcm5IRDJtZlhfV2Yxcw?oc=5",
+          "region": "national"
+        },
+        {
+          "title": "이상일 용인특례시장, 시민 생명 구한 중학생 표창",
+          "source": "뉴스후",
+          "date": "2026.12.09.(수) 15:25",
+          "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5hczFMdVNGakx3bTB3cVdRNFVBRGw4V1VvRFRsYVNReXFudDU5Yk9NSlk5WjhsUFlqTWR2UjU1NXp2T2s?oc=5",
+          "region": "national"
+        },
+        {
+          "title": "영천시보건소, 심폐소생술 등 응급처치 교육 실시",
+          "source": "환경일보",
+          "date": "2026.12.09.(수) 15:03",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5zY2c4Tms1M2UyUzZRX2RJYmF3MmthSEs1MG9WcnkxSkZFSmRUWE5oSEpTWXVUamxGRjFKenRPM182cUVZMzAybkQ3ZUVVWUczU2RLcmhrSDlyM0MtbXUzUnJ3dDRma2NP?oc=5",
+          "region": "national"
+        },
+        {
+          "title": "제일약품, 겨울철 혈액 수급 안정 위해 '사랑나눔 헌혈캠페인' 재개",
+          "source": "컨슈머타임스",
+          "date": "2026.12.09.(수) 14:41",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9pNjNDbWdaZGREU1B2ejFNRWlzWDYzc0M5V3VUU056eHVGWnNHeXZhLVBGOFFhYk9nRHF0Zm9QTUgtSVJVN2tpRV9ONmJRN3lPZEFzTFJDQVFXeDRYcnNvbjVMOF9qSkRMTHc?oc=5",
+          "region": "national"
+        },
+        {
+          "title": "횡성군, 4분기 생명 나눔 사랑의 헌혈 캠페인 성황리 진행",
+          "source": "뉴스줌",
+          "date": "2026.12.09.(수) 14:27",
+          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9ZNzNaNEhvU1BkRk5ZQnhXc2duSFZPb3ZzVmEtZmd2eGROMERsME1zbGlxbHdDa1dOeV9wVDZuTWhpWmpP?oc=5",
+          "region": "national"
+        },
+        {
+          "title": "철원군·소방서, 응급환자 이송 협력체계 맞손",
+          "source": "연합뉴스",
+          "date": "2026.12.09.(수) 14:26",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5tUXd6aXAtNE5LaG9ZanN2UkdQVElERW51WDRpY1BwbEJ6RHMzUm5fR0pZdXR4VkI4ZG9OcGVtMl9ORjZPUGR3VkpuS24tRjIzZDVod1BNMW8wdDjSAWBBVV95cUxOaHNqR1FlQ0lmdHpmUWRvZXY5RXFCYld5dXJxVm9mY0VSRmVXbzBqUDJaWkg4TF8ySHRSSWVKM3J2bmNWX29KZWZNa1BTTndoeld6RjlWcG96cHdjUC1vUG0?oc=5",
+          "region": "national"
+        },
+        {
+          "title": "이상일 시장, 지하철역 쓰러진 70대 살린 ‘중학생 영웅’ 학교 찾아 표창",
+          "source": "아시아경제",
+          "date": "2026.12.09.(수) 14:08",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBZanh1UVp3cVFDS1Q5c2ZsUmhxR1hWMXJybHZYRHJxX3ZMU1NCVmluVmFEMVk0eWRCcVZuX3pPQzhXY2xHQkFKaFFLVDk3MXNUUU1QNWdGNEwxLVhvMXY4Ng?oc=5",
           "region": "national"
         },
         {
@@ -220,48 +346,6 @@
           "source": "로이슈",
           "date": "2026.12.09.(수) 12:30",
           "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBRRDR3UkxKMlJleEJ2OENFZmJkdXFjdDA1alBhVDBrQlkzY1hTVkJ0NTg2NmF6QVNnb2stUlZEY3EwaFQ2VURnRkFLTTBNa0tLdndkOHI3aU40SEgxU042QUV6WFBvLXJJY085MXBZb3JwODdEeEt2Zkh3?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "[위클리오늘] 산업일반 소식_제일약품, 지씨씨엘(12.9)",
-          "source": "위클리오늘",
-          "date": "2026.12.09.(수) 11:47",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1UQWlMZzZNdWJTVkZqU0xuWjF3aEVJcHMtZk5aY1V6R2hobXJLcEIyXzZYaDJFQnhrb0h6X3pTNE84Qm5LS1MyZk1aVDRuQXUxTFUyUUM2cHMwYmc1RWl4RUV6akh2RmFxSDNfNlBB?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "제일약품 '사랑나눔 헌혈캠페인'",
-          "source": "메디칼트리뷴",
-          "date": "2026.12.09.(수) 11:42",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5oeHQwREFOdjhWYkR1YUFHRXB4RnFiSmpkY2ZSUkltZzBzVDhKX0FXLVRIeTB2RHJKdXpBdFRNaXY1OE5obHlqamlBWXdGMWQwYXhIVkY5UUo1dFRzN0hlcXhKUjU1OWI3ZnpFV1M0a25mRVJ2YWc?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "철원군-철원소방서, ‘군민 생명 지키는’ 응급의료 협력",
-          "source": "경남포스트",
-          "date": "2026.12.09.(수) 10:40",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4xaHlrcUdPTnE2YmJyazFWNzFCSUU5ZXdRR1pFNmlvVEIzOXFpYTM5VkxWNDhVdlhaMmpiaHJSYWg2QnBuTkdPODRUV0J3NzRu?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "제일약품, 사랑나눔 헌혈캠페인 진행",
-          "source": "데일리한국",
-          "date": "2026.12.09.(수) 10:34",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5seDU3YUszZ1BsYlhOSEx6X2dlbFpHd0MzYk5VVzhFQnREZGdubzBsU0t5cUR1MTVmajVUMmpCSHlRcDlDdnM0Z2oxY2IwaGdyQm5kLUotVldVWFZFV1ZJalBjR25nTXRZRzNWaF9yVdIBc0FVX3lxTE9EX1pnd1czU1hOM3hsMjI4RUQ1TlFwR0dwNkJPeXFZU3NOY3JDZGpFbmZzN1RkRDRvbHVSTFp2bVA4bnU0bGxJUDBEUGRaUmpXVURnZjE4ZVE3R1pwWjVwN3A3SnF3cjNCZ29VSFl5eFRHVlk?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "제일약품, 계열사 임직원과 사랑나눔 헌혈캠페인 재개",
-          "source": "헬스이슈앤뉴스",
-          "date": "2026.12.09.(수) 10:26",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBHRGV6RkpBM2Z3ZUhmMXpIN24tTVZrbWZsbXhWcTZjN1RtVllWSGJGbm1pYVVEVWVqbE50MkFUTWVDYW5qY3NWUEY4WVlTdFFoSVlMTjlybUtJRGZ6T0tnYXJDUURNTFMw?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "제일약품, 겨울철 혈액 수급 지원...계열사 임직원 헌혈 동참",
-          "source": "이코노미사이언스",
-          "date": "2026.12.09.(수) 10:17",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1wbmpfay10cGpYWktvSU9iWXJuWVVaYjBld3hKTWhuUHlQX3ZJYnFvV0dOZ3NPTGhzcHNVdjZIVkF6eGlmMHFRdFRwWGoyckpQNm9IbW5RekVLZzNJbDJSRVUwRFdFcEVoamFPVnFEWQ?oc=5",
           "region": "national"
         },
         {
@@ -303,7 +387,7 @@
           "title": "제일약품, 임직원 참여 '사랑나눔 헌혈캠페인' 실시",
           "source": "메디칼타임즈",
           "date": "2026.12.09.(수) 09:55",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE93UmJjTERxQTNhV00zVWphYzdBeVl2dkFzOG0zYVhLbTVHcjJwRDAxbjdPYW9XS0tVTGZ0Qmg2OHA1NmNWdG5PR2k0cEkyRVUtUE9uTnJxVzZrNVllQnZiRkxqelI5dXNFOHp6NkxSbDBRaFU?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB6SlBERFRrXy1UeTFSQUhaZTZidktPYTNocGU2WmRodzJGOUVzOElQQTdfdWpkZmlQMHZiTHB5MU41TlVKQzNCZTNTMXh4bjV6OERsU2ZUazZoLTdneDRGLVM5RUFBZHBlcXdtR2dmMmU?oc=5",
           "region": "national"
         },
         {
@@ -321,6 +405,13 @@
           "region": "national"
         },
         {
+          "title": "제일약품, 본사와 공장에서 ‘사랑나눔 헌혈캠페인’ 실시",
+          "source": "메드월드뉴스",
+          "date": "2026.12.09.(수) 09:36",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9WSmN5OTR6d29jY3Z4MzF0QXd6bzJSN0VJNXpiYXpjT05sNFJoYjhYS2pJMDlGc1dIejRTT0FzWXZKRVQxekllOVo3V1c4VGVNQ21DM3dTSjNHNWxCam9GMFFtanpHRUhtMWVJXw?oc=5",
+          "region": "national"
+        },
+        {
           "title": "중랑소방서, 신현초 119청소년단과 안전체험 한마당 열어",
           "source": "FPN-소방방재신문",
           "date": "2026.12.09.(수) 09:34",
@@ -328,73 +419,10 @@
           "region": "national"
         },
         {
-          "title": "제일약품, 겨울철 혈액난에 헌혈캠페인 재개",
-          "source": "문화저널21",
-          "date": "2026.12.09.(수) 09:21",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ySEpqZG8wamRJZG02UW95X2FsN3psdWFybXJiRDdMOHpsN1FoT09Va0d5VVZINXk0Mjh6dmlEZzluU2FHRlNUUjIwVVhYbmRDSDZ0RGc5S3pkaWE2SG9QNVhsNC11ckE?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "건설기술교육원, 인천혈액원과 함께 헌혈 캠페인 실시",
-          "source": "대한경제",
-          "date": "2026.12.09.(수) 09:20",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBUQk5JTjlCTlF1T0FtLTluOHBENUtHekZWUFZMYlNXLTVLT0JtNExIV2o2NlViX2F4UE5wUjNFZ0pNdElCaV9MeUs4Y0k3QVFzN3ZuLTFHX21DeTJiOTVvWkZJLWFqakZWeFhKeGdTc2FySDA?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "제일약품, 겨울철 혈액 수급 지원 헌혈캠페인 실시",
-          "source": "e-의료정보",
-          "date": "2026.12.09.(수) 09:03",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE94ekpSMEdMWGIwZ2ZLMHhaYmREQUYwa2xwNWo4dHA5TXBOVUlrd3dPM3hSWVpybnZSaE9MckF6cFhua3VnRjFiTkpQdkVwc2Q2b3JJOF9MOEQxRTVtN1FzWU1NOG9zcnJwSnFab9IBb0FVX3lxTFBpOTVHcE93OHJ4X0JLMUNHbjRCcmJHZ05IOFRhZGJFeE4wTVNkN3hGS1lBR0Nfam43ck5Pdm1WaEVTa3hjdkxiX0g5djVKZWdjc1I4RVJPR0tybDlrcEJnZENjQWRfWW5nTGFTQmk1cw?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "제일약품, 계열사 임직원과 '사랑나눔 헌혈캠페인' 실시",
-          "source": "뉴스핌",
-          "date": "2026.12.09.(수) 08:52",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBFOGEwZmxZYnhtMEQ5MXdUaDdUVFdNN1lqQUV3WGhOVEpwVmtXUUlVUDNiZHp4UzlkOXM1Y0dzUWh4V3VEYWd6RjNNdWdxLVJSNU95aUtiZFR1Qllf?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "제일약품, 연말 혈액 수급 안정 돕는다…계열사 임직원 헌혈 동참",
-          "source": "서울경제",
-          "date": "2026.12.09.(수) 08:48",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1UNDB3aFN0X1RDZWM3SWE3d3QzQmwyc1JqR0trWEdzM19wWl80dVZIekl4SFlqem5aSThOX2JZekIycWl3UWk0X180Vkp0ZGQxOUHSAVNBVV95cUxQR1hsUU05QXV5Z3pscFlQWmowc2tHOUYzSkJpMFo1d2ZuRWpQNmZOY1FqWkFQT3BJLWpnalJXZzZGSGtUTUhydlpuSUhUNmliZW9WQQ?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "제일약품, 헌혈캠페인 재개…계열사와 혈액 수급 안정 동참",
-          "source": "PRESS9",
-          "date": "2026.12.09.(수) 08:41",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5NbzQ5QjBvd2ZHYXY5enNnSjdxTnRlUk84dlNwWWM2OUlkRUVIVEoyejZtRlByNUQ2QzhzWVJrUWtpSXlpbjVENDhYak55c1F4OUZPcFJKZGVLbkRqQS1FZ21MYk8tQQ?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "제일약품, 서울 본사ㆍ용인 공장서 임직원 헌혈캠페인",
-          "source": "메디소비자뉴스",
-          "date": "2026.12.09.(수) 08:39",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5xMDdmcHpJYWZ5SXhBcTBDaWZHOXFpRmtPdHpqUldZejlBM3pSc3BZczk0Rm9wV2VONmhXVTRFZW1jWGFhR2J2czdjYUZ0aTlMV2kwd0xEOEtvU0tETDhjMHhyYmVnb3pCckJadUxFVjlvN3PSAXZBVV95cUxOU1VuUHNYVHM3bXlPdm1oNDdLUncwNlJULVAtdW5DNTdkcnUwa01Zb2l5UE5TZkZybnQzdkVLYjExVjl6MWctRkpCVzFhaGF0WHoxU3pKel9KLTV4M01BQlVrRkVyNWdtbkt2YmlWQ0J1bXgtUW1R?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "경기도, 겨울철 산림휴양시설 87곳 안전점검…20곳 개선 조치",
-          "source": "와이뉴스",
-          "date": "2026.12.09.(수) 08:10",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA3RC01ZDFWNDdOS2xHckc3ZDdBNGx4cFFkOWJPbGxIcHJkeEdrSWlNemNwTGNzWXItMDBtMDd2ejd3WlB2OFE5WTNnZWM2S1VCQmZLclJUYjRsY0xONkhMeHVIQQ?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "영천시보건소, 시민 대상 심폐소생술·응급처치 교육",
-          "source": "한국NGO신문",
-          "date": "2026.12.08.(화) 21:48",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE01U3R6N0VaZ3ZIRHRYdmNiODNWczI4aXZSYTB2U2FpZ3lVUFM4cnk1aFdpakpmNF80aC05SDM0QTh0anA1bVY3NEZJVThfaDhmRl9UVkxQVVI0MTBJRTBZT29ZdGFlM3dy?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "영천시보건소 하반기 심폐소생술 교육…자동심장충격기 사용법 익혀",
-          "source": "국제뉴스",
-          "date": "2026.12.08.(화) 21:24",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8zS3NRWV9ieGszVjl1cEFOaDJVMVFEUUhlaDRkNzBwMnBSTmd6RlRGNUN6NkhvRGFaRTRVWkdIeDJLOGx0ZTZiVFhYVy1panpud3JqZ0RiRFg3Qml5OXJBQU9jWVlWRGprYmNhVktR?oc=5",
+          "title": "제일약품, 혈액 보유량 5일분 미달 속 헌혈 나서.. 제약기업시민 책임 강조",
+          "source": "한국재난안전뉴스",
+          "date": "2026.12.09.(수) 09:04",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9VWDJKbGNFNXV0ek5Tclp3Q2dRMXdoYlFWS2M0aDByNS1WZi1OSFY2RHJZUkNKT2pZTUkwRGFkbXRMTnhZTkU5VTZFMTNRUTVGU1hpQktMUC1fb3lIbkE?oc=5",
           "region": "national"
         }
       ],
