@@ -1,21 +1,56 @@
 {
-  "generatedAt": "2026-12-12T18:29:24.116450+00:00",
+  "generatedAt": "2026-12-13T09:08:59.796367+00:00",
   "categories": {
     "emergency_general": {
       "label": "응급의료 일반",
       "items": [
         {
-          "title": "고대안암병원, 응급의료기관 평가 최고등급 'A' 획득",
-          "source": "보건신문",
-          "date": "2026.12.12.(토) 17:29",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBhVnQxdV9XNUVER0VhZzI4NzBua0o0N3BrNXhWTWY0RWtscUdOYVMzeENyQ3g5YUpGQmJ2dEVKTlRrUlNVU0V1dVpqM0VfcFFKdkNuVFZJYWE2aUZmdk1Lb2p2cjM?oc=5",
+          "title": "충북 응급의료기관 2곳 'C등급'",
+          "source": "충청매일",
+          "date": "2026.12.13.(일) 16:55",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBBOEZZQm9pOFJocnFSSU9kUFkxNklBQzV6N0lYNmtVbW1RZ0lBLUZnWXByYUFRZ3RJdmM1YlgySEhrS1BJT2JPNTg3R3ZnSlluVmdEaDdpSmJHOUtvMElfWUY2TG5fMHN6dXc?oc=5",
           "region": "national"
         },
         {
-          "title": "창원경상국립대병원 응급의료기관 'A등급'",
-          "source": "머니투데이",
-          "date": "2026.12.12.(토) 14:20",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5GOURSSi02di1mdl9ZcDRWUTViT1FJOUN5d3hPRFh2UTc5MGJUa3M1Q1o2cWVSNGgxc3ZTWFItdU5fRTVrNjJFVFhKOTNjVDhETlRBWkNuWk5NdG9HeG42WjBhRGRfU2VnV0HSAW9BVV95cUxOU1dBb1lRQlpzamc2MlpTNkJwM0dJSXlJRW0xRlFCeV9ZZ0ZZbkFwTFJVa0Y3VzU5LVF2elNtdXlhSHExcWpSeDVOVm9QT1dkZnFKSUhaTTlTdmFjeHNtWHhLRVgyMHNJSUYyMXpQd3M?oc=5",
+          "title": "“소수 의사 의존 아닌 이송 시스템 구축 필요”…강원도 응급의료포럼",
+          "source": "강원도민일보",
+          "date": "2026.12.13.(일) 16:30",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8wLUhRV0tFOUhFMmpkYXdlRGhVQlBmaU9ja3hWVEFOdWpvZ2NPU3pJQkxwdzZLVF9pNUdMb0pWZi1FUzB4akJFcFl5czJDalF1U293UTUtS0xhWmFzQUk1eWpWcFR4VUcx?oc=5",
+          "region": "national"
+        },
+        {
+          "title": "복지부 ‘2026년 응급의료기관 평가’…최우수 권역응급의료센터 3곳 중 1곳은 경기지역",
+          "source": "중부일보",
+          "date": "2026.12.13.(일) 15:05",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1KaFJQZnl1V3JJd2lVTUFpS3FXcGttcGV3NkJhU0ctTlZ4RUtlcnpWY0I2bm1ubURJZTMwLU41NEpkQnJlOTk2V0Zrb3RKVjV0b0pSNG45Nk9HQW1maWRQbkdaSkV6ekxkWkI3b0ZB?oc=5",
+          "region": "national"
+        },
+        {
+          "title": "서울 권역응급의료센터 7곳 중 고려대 안암·구로병원만 A등급",
+          "source": "더글로벌기빙뉴스",
+          "date": "2026.12.13.(일) 14:42",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBQaE9pQmRlM01YUVY3TUtDRnJZSEZ3Q0poMmJ0dkNIUVJKUmRlczU4a2lfZmxhbVREWEpjS3QxcldmeGVxbVYwSFBTWWRrODVRMU9pVA?oc=5",
+          "region": "national"
+        },
+        {
+          "title": "창원경상국립대학교병원, 2026년 응급의료기관 평가 A등급",
+          "source": "뉴스경남",
+          "date": "2026.12.13.(일) 11:50",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBTckhhVkhMNUUxM0Y3SzRHZzFRbk1jNUQ5cmtpS3drdkZJX2tILWpqUk5yRjN6VXhCWEhPdFR0WlpPd0kwTlVFWU90NmVkQnpFUEc1YmQtYjRIaDU1V2tBVHpNQWdKeU5v?oc=5",
+          "region": "national"
+        },
+        {
+          "title": "창원경상국립대병원, 2026년 응급의료기관 평가에 99.1점으로 “A등급”",
+          "source": "코메디닷컴",
+          "date": "2026.12.13.(일) 09:56",
+          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBLSW8yUWlUYU1ka3o1SlhYS200bk55a2NoSlZzVWZEaWJ2b09oMTM0Y3IwZnNsdWNhVWVMbUNGd1FrUQ?oc=5",
+          "region": "national"
+        },
+        {
+          "title": "고대안암병원, 응급의료기관 평가 최고등급 'A' 획득",
+          "source": "보건신문",
+          "date": "2026.12.12.(토) 17:29",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1DSHlPWDNiT0lVa1Q5VkFSREpBMWY5Z1VMb0Vjb0M1Y2w0cVlvME1Yd3NxUkEwNkJnN1dnTE5XZGRuM21lVU53OUQ4RTVYdmx3bzNtdURFVXJWOThaT1VlOFo2dw?oc=5",
           "region": "national"
         },
         {
@@ -33,20 +68,6 @@
           "region": "national"
         },
         {
-          "title": "이대목동병원 “상급종합병원 평가, 응급의료 지표 적용 기준 불공정”",
-          "source": "후생신보",
-          "date": "2026.12.12.(토) 07:50",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1nQ1loaFl1WVlTMmdvU2gwekoyOGJHNDQ5VFNVRWUycXhNWFZaem9Yd3IxUGhMT2ZMbDN1ZVZlVmZPbGlfTVE?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "전국 응급의료기관 필수 지정기준 충족률 88.5%, 최종치료제공률 91.5%",
-          "source": "한국의약통신",
-          "date": "2026.12.12.(토) 07:15",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9VZWxGbTV2bkp4OGNBVEZKc0k2RXNFZE9Nam9TbnVYbkswUUNaaHBuS0ZOejNlRHJoSkVmVjQ3Z05XcFJ2Nnk5UkRKb3pYNHpIOTBqZ3VvMXdNaDlBTU1qMEhDc2dsS3psQmFB?oc=5",
-          "region": "national"
-        },
-        {
           "title": "취약지 지역응급의료기관, 의사인력 확보가 과제",
           "source": "메드월드뉴스",
           "date": "2026.12.12.(토) 00:32",
@@ -54,24 +75,17 @@
           "region": "national"
         },
         {
+          "title": "중증환자 더 받고 치료도 빨라진 응급실... 취약지는 '의사 구인난' 심해져",
+          "source": "한국일보",
+          "date": "2026.12.11.(금) 17:49",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5WdGtmY0FRbnpvMWxoSFZtN3c0QlN2ZFp1ZklTUVNkZ0RHbk1sT2FzRTVkU0czV3NHcVVtR2xRRC1QSzlnOEliM1NIRmE4QmZVM1N3ckFCcVhLOFJxcjZ4WTdmTXFNVWFVaVJ5Q2hR0gFzQVVfeXFMTkhncWI3NGl2bnhRU01zMms1NjBGNWp0UndIM2g3QVRyR1g5ZG5LLTAyZjc3SVF3UDRfa3Y1MWp2bDZXbXotaVNBY3k5S01RU1ZNWjRVa2xFREhsWDBTdm9rLVZrMlNtWDdnYjR3Uy1tdTlpbw?oc=5",
+          "region": "national"
+        },
+        {
           "title": "고대안암·구로병원, 응급의료기관 평가 A등급 획득",
           "source": "의학신문",
           "date": "2026.12.11.(금) 17:06",
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE14VFFuVmkwRHJTcTh2RHJvVVV6Y0Nfa1g4dEtFbV81aDVNUVpwanZPek9wdERxS1YtVmxnYkQ1YTd1akVRcGhyamE0QjM3bHhxdW9qSERUMU5LNWo4emhVakhtcTcxVGRCMUE?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "고대구로병원, '2026년 응급의료기관 평가' A등급 획득",
-          "source": "메디파나뉴스",
-          "date": "2026.12.11.(금) 17:03",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBiSDU0eUxqQVhWbUpQWjU1N2tZVFFOLXdMYllKV1otbTZjNHhFaFY4MkZXTXVEcDdtVlpYZWg5Qlk1X3JlVzMyd3BFUUZOWm5VbFVuTDBfN09RUThGVEMwTnZwN0hoQXhlVi1R?oc=5",
-          "region": "daegu"
-        },
-        {
-          "title": "대전 권역응급의료센터 2곳 B등급…충청권 A등급 천안 1곳",
-          "source": "충청투데이",
-          "date": "2026.12.11.(금) 15:28",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE52bllPbkJ3WFJ3cFl1S3UzTXAzUk5ndXBKWExGMkI5LTFzRkNveUhQYk94RkxCTkp6ajhXdjQxS3JZMmhlZDFCeTU3X0RqUkxZT25qYkpFa0VjS1FaaFM2MjFlRHJ6STVuVk5yYl9R?oc=5",
           "region": "national"
         },
         {
@@ -96,25 +110,11 @@
           "region": "national"
         },
         {
-          "title": "의사 인력난에 흔들리는 취약지 응급의료, 4곳 중 1곳 법정기준 미달",
-          "source": "의사신문",
-          "date": "2026.12.11.(금) 13:50",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBYWUhLTmdqSUJTRDVIdU5WZkFFVldrS3VvUkFzVEk3ZEp3bXFqOVNwRDNYRklqV05pekxxWFFyR2hoNExwY1NwMDNTQkZ1T3UyMzdEQjRvX0k4T1gwdFctcElZd0I5Y0FGeUFJbHNYYw?oc=5",
-          "region": "national"
-        },
-        {
           "title": "고대안암·고대구로·아주대병원 등 응급의료기관 평가 A등급",
           "source": "의학신문",
           "date": "2026.12.11.(금) 13:45",
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5OWUMzbk81enhmM2NMdDZEeDlzSG9yNkRxamotTXFFM2lzcTJNZTJfejZSMVNTTUxubjBZMUZmMm5FVDBJenNrSUZKN2pPLW9MdXJyZXBreWlMNmpwcVlTaEFtMHFHeGZwN2c?oc=5",
           "region": "daegu"
-        },
-        {
-          "title": "권역·지역응급센터는 개선…취약지 응급실은 인력난 악화",
-          "source": "코리아헬스로그",
-          "date": "2026.12.11.(금) 12:49",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ZOVU5WG90S3dvR2pqMHRQakJnTXhsd2pMMUVOcnZteUhfUXZsNHYycVZObi1NOFV4UG5sWkhFMEI2TnpkbzZOYUliU3ZVT2VpV21CZF94RU1EczBIZkVldndMLVZCc2tydXlpQ2trMUE1d9IBdkFVX3lxTFBidG1PaldTbjBHZHQ2YU9IVy1FM2tfaUFOR1ZnV3FrNW96bHBvYUE2VmIwb3FKdS1PdnVPSE9iSzg1VUdoaDVOZ3F3am9RdVZyNUZIY2F6cWs1ckE5REJEa0xSYnZYeVhEYnA5Mzc2emEyaUdWcFE?oc=5",
-          "region": "national"
         },
         {
           "title": "응급의료기관 128곳 A등급 획득···최종치료제공 92%",
@@ -127,14 +127,14 @@
           "title": "응급센터 진료지표 개선…취약지 응급기관은 인력 확보 ‘난항’",
           "source": "MEDI:GATE NEWS",
           "date": "2026.12.11.(금) 12:11",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBnSXpuYlRSTjRjblZmbllPc3VlUVN6R2xFVVhJRHlPdGNFYW9XaEU0NVV0YlA3aTctNU5DbHR2RFUtN2Jyd2o3Y0wxN2Rib181Snk3MQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1LWi1BN0FGTXVBT1lrMGpud1ExWTg0b1N3VmhOaEhHSXBOSDREZlN2czlrR2REcE9GSnB3bnE1QTlZMTlGVkdtdHlndHRiV0VLd19jRTJ4SQ?oc=5",
           "region": "national"
         },
         {
           "title": "응급실 양극화 심화…대형센터 '웃고' 취약지 '의사 가뭄'",
           "source": "메디칼타임즈",
           "date": "2026.12.11.(금) 11:55",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE55d05OUURHNk9NeHFZbUdKekROMTN3WEx1SndEaTdSeTFWLVhveVBxU2wzbHhEa3BXV1ZTUzVXamtFcUwxd0N4QW90YS1TNHNOWkxZWWhReDY2Vjc2ZDd4YVFoX0VBTnlEcmt6aVB6Mm4?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9jcXNON0NNTU9qY1lkR29IUy1PLVlkRnUxN3dHUnI1cEV2b0ZSUHFnRFp4V1BOUjZiUWthN2dRdGtsQWw1ZEVSZ3lFYmRZVkpOVDU3SVNnRFRybkY5VkM0c3YydkNaQmJJT1FKVE5JbnNscFE?oc=5",
           "region": "national"
         },
         {
@@ -160,6 +160,13 @@
           "source": "https://www.didimkorea.net/",
           "date": "2026.12.12.(토) 04:26",
           "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE41MndJSVVqeHN4Ukd6OXh0RlYzUE5iQndlcUhzUUp4aEtwY0tBZHdpSEZvYTV5UFRaTGNobFRxbWFIWkx0Qm04d3ZtV3FJYlk?oc=5",
+          "region": "national"
+        },
+        {
+          "title": "고려대 안암병원, 응급의료기관 평가서 최고등급 A 획득",
+          "source": "로이슈",
+          "date": "2026.12.11.(금) 16:03",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5zS3dEMm0xS1lxcW0xSlFZczdzWVlFRGxEOW9yemlfRm1sX1VCYmlrNi03RHk1Snp2VkNrX2Vla21BYmE5UFNFWUxHR3BaSE9wT0haU21KSVZXMlFma1owU1dzdmw4aEg4Q2R3bndqeVBROVItRWI2VnlR?oc=5",
           "region": "national"
         },
         {
@@ -216,6 +223,41 @@
       "label": "기타",
       "items": [
         {
+          "title": "대전시, 사랑의 단체헌혈…공직자·시민 생명나눔 동참",
+          "source": "충청도민일보",
+          "date": "2026.12.13.(일) 13:16",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1zMzdkTUN1VEdHUlRTeXBfaExDUUt0bHE5R1JRODlHanFOZS0zTDhlcEk2Z2dSbTBKU3Rla2tpOVdMT1Bmbm5mSVJPdXFmSHh0amtvRGNaejdmdlpvODNJS1U4UTlpQ284OV9rcg?oc=5",
+          "region": "national"
+        },
+        {
+          "title": "제주농협, 44억 원 넘는 나눔의 결실…지역사회공헌 최고등급 ‘S등급’ 획득",
+          "source": "뉴스N제주",
+          "date": "2026.12.13.(일) 10:32",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1MdXdGcFU3bTcxQjNzQzJ5UHZKaUVVWThibFJNaFNJd2dQLUFCdzI0MmI3dWxvSm1Sb2J2Q0JqNlhxR3Fad2YteDd4WGlycndZQ24yeUJaVWd0MndKNWphSjBBYWVzWUE?oc=5",
+          "region": "national"
+        },
+        {
+          "title": "[생활 속 안전] 캠핑·차박 사고—낭만 뒤에 숨은 질식과 화재",
+          "source": "한국재난안전뉴스",
+          "date": "2026.12.13.(일) 10:28",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Md2hyX3lsakUzdHlVQzJXclZFSVFCaUtzZlhLV3NRN2QxbmZfOU9nV3VSbjRJaHgtYzVwb2pnNm9nY3lILTc4dXpBR2VuNC1QT21hMnFmQllleGpZVHc?oc=5",
+          "region": "national"
+        },
+        {
+          "title": "제주농협 지역사회공헌 인정제 최고등급 획득",
+          "source": "제민일보",
+          "date": "2026.12.13.(일) 09:17",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB1STA5UnVWckh3bXBMVDAyZWhmODBUZXpabGpvVU90WjNpR1UtLUxITklxU1BSZ3ZGZExZcEs4XzFUcjhCdDQ0eF9kZFI2WnZBbElENEh5cU1qdXpud0NsX2JLMWgyZlU?oc=5",
+          "region": "national"
+        },
+        {
+          "title": "서울에프엔비, 원주 이어 횡성공장서 단체헌혈…혈액 수급 안정 동참",
+          "source": "신아일보",
+          "date": "2026.12.13.(일) 08:27",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Sb2lqUFl3NlYwMFBTaDI5UmpHTm1CUlJFbFFMM2N5VXBIZmNyaXZ6b2V2RjI0VVR1Rk1QOW1iUHdzOHAzNFFRWWhwN3RhT2wtdHhzS1BJYmx0V0g3V3R3aFFmZW1yVmVKWTQ3TzR5V0s?oc=5",
+          "region": "national"
+        },
+        {
           "title": "전력 산업에 숭고한 선행을 전파합니다.",
           "source": "Vietnam.vn",
           "date": "2026.12.12.(토) 18:14",
@@ -233,7 +275,7 @@
           "title": "제일약품, 겨울철 혈액 수급에 '힘'…임직원 헌혈 캠페인 펼쳐",
           "source": "비즈월드",
           "date": "2026.12.12.(토) 13:33",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAtN0hLU1R6dlF2SHlZYTA0b3RfbGpXNWJrNWttb2t0QUU0cmpiaGhITi1TS0FBc0FScjY2cmpLUzdhYTRORHdnYlg2TjQ5Z0d4SmIxRmtoWjdvU3BYYU8tM0JTc3pHd1FsOWc?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5kVlA1QVg1VTkwRHdEbkRscWRnTW1uOXZvQ1R2cGtHTjM1d1IwVV9ZSlYyU2J2Y19uaWVUNnhwYlRRbEV0aVJKdGlHcnh4bXc5M1A1YlVNWWdRaTdzckFxMjJDak1sbE5UOXJ3?oc=5",
           "region": "national"
         },
         {
@@ -307,13 +349,6 @@
           "region": "national"
         },
         {
-          "title": "전남광주통합특별시 북구시설관리공단, 임직원 심폐소생술 등 응급처치 교육 실시",
-          "source": "저널25방송",
-          "date": "2026.12.11.(금) 16:25",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9BRzVnV0JfLXdRYlhuUlBfbGpHNVV1bkk5bDZlWDRydE9TT2VJRFYxUlo3b2RYUXI2d2tCVzZYNW9seEJBZVk1UkVqQUFQY0RxQUZvaWVJMExrZ2Fab2xuRjJIWkthNGhmR0tlYw?oc=5",
-          "region": "national"
-        },
-        {
           "title": "대전시 공무원들, 사랑의 단체헌혈 동참…지역 생명나눔 이어가",
           "source": "프레시안",
           "date": "2026.12.11.(금) 16:21",
@@ -349,10 +384,17 @@
           "region": "national"
         },
         {
-          "title": "김재원 기획행정위원장, 소상공인 안전장비·심장충격기 지원 재원 확보 주문",
-          "source": "자치의정브리핑",
-          "date": "2026.12.11.(금) 14:09",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9nd0stNUgtQnFYN2ZmRlFJUzdrZEdQem40RnB0bmhQUW9tNlJ3ZWVaRnZ6a3pWVGtyZkE4d2pOVmgtMjNNWVNaSlEyX1hzY1VOa25uNUxNSU9NemZwU3dr?oc=5",
+          "title": "부천시, 어린이 안전도시 입증…대통령상 수상",
+          "source": "데일리안",
+          "date": "2026.12.11.(금) 15:12",
+          "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNLXdWTzkwTDFIdnJMOW9qVEtnNG1NZ0thbDMzSlpFcExELTk4cUtJbS1Ec1RTTWxjeHpJNmF3Z24wWmRyVU5SMy1FcVQ5Sk5mQTBoWTFDVExjZG1IM2NvaFUxRDBnZmNRdDI5NmxaOS01Q2doaGdIMmZYZGpNZERNSU5TY2l1VDJseEJlWFl5c3BEZjYzR1FtQUo2R01HSi1tdzZmVHdvSGZvVnUyOXd1SjVuNlZVdXZ2WlVNTUdTejdEeExLLVdtMkNWN2wyWmgzc1RyZDZqNk5tWVRNaFpBbEVFMzV4TG56VEE4QkdGSWtWSHdiTkxRWmFYZU1ValphekhRU3M2VUExMmRuQ1RrQkxvS1h1eUhRcXhMNUxSNktBeFE?oc=5",
+          "region": "national"
+        },
+        {
+          "title": "'울산 수난사고' 3년간 757건…여름철에 절반 이상 집중",
+          "source": "뉴시스",
+          "date": "2026.12.11.(금) 14:28",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB0cWw1NFJ1OGx0WTF4RXRDMXZmQTZxbzZ0RmFWVGYtWG02RVZJVlJXRTUwNDdoMDJEWUtBa0VLRFozcGhTMHE4cXNmME1BMzM0Sjc4LWJBT1Q0eVVjOHY5UEdWcnFTbkJIaEU1SVdmbE9KSnJTeWJERNIBeEFVX3lxTFB0cWw1NFJ1OGx0WTF4RXRDMXZmQTZxbzZ0RmFWVGYtWG02RVZJVlJXRTUwNDdoMDJEWUtBa0VLRFozcGhTMHE4cXNmME1BMzM0Sjc4LWJBT1Q0eVVjOHY5UEdWcnFTbkJIaEU1SVdmbE9KSnJTeWJERA?oc=5",
           "region": "national"
         },
         {
@@ -370,6 +412,13 @@
           "region": "national"
         },
         {
+          "title": "강화군시설관리공단, 분기별 정기 헌혈 추진…인천혈액원과 생명나눔 협약",
+          "source": "자치의정브리핑",
+          "date": "2026.12.11.(금) 13:13",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBXZW9HanFQVEIyMWExWHdVbk5vUXBDd0Z4MlJrSnlsbnp3MlJMb0FvV3FNZml5MVFkbHdaSW0tNC1XQm8wTXpwRW41NlI1Znk5VEdaUVNqdHJfdXZSQnBr?oc=5",
+          "region": "national"
+        },
+        {
           "title": "동두천시 공직자, '사랑의 헌혈 운동' 참여 이웃 사랑 실천",
           "source": "뉴스후플러스",
           "date": "2026.12.11.(금) 13:10",
@@ -381,48 +430,6 @@
           "source": "뉴스인뉴스",
           "date": "2026.12.11.(금) 12:40",
           "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE05dFo2YVZhV2tVWWtyU0w2c3FFSVhodzREX2JXTnVwYVFvd19hMy03RG0wQW1NdTA3WC1uTWpMVkdGakFkQ1RERVV3c0lHd1BTSGgzUFZNQlJIVnhOSEIyZXMzQVh5cFE?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "수원시 팔달구, SOS팔달안전봉사단 대상 심폐소생술 교육",
-          "source": "비전21뉴스",
-          "date": "2026.12.11.(금) 12:10",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBFTUNSNGF5cnpuM3hqNFJUd2txMWdnODJ2ckxHWXV3bDVKTldHWVZra3dnX2tJWkYwa1RCZnJTZlpleHg3M0RWQkQyZHpVeHlWanVYTU5SaHNkeElIY0o4ZQ?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "연수구, 헌혈 유공 구민·기관 표창",
-          "source": "인천자치신문",
-          "date": "2026.12.11.(금) 10:53",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5INThTMW84VE9TZ2NqWG5xUUZ1MUZWc0hlaG5PUTlWY1dZX244X01nOWRtT0ZFc1M2UllTNkcyQmlFZXdYU2VXZ0MwZ1dZb3JlVWVMaVE3YWt3SjVXdkk2RW1adnZfdU0?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "쿠팡로지스틱스서비스, 배송기사 혹한기 건강관리 강화···전국 캠프에 난방시스템 가동",
-          "source": "스마트비즈",
-          "date": "2026.12.11.(금) 10:32",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9VNmZmS2hXSWhkTGNmV29vdk94Wm8yOHZRSHlObWw4bkZKVjZabndfVTh3ZF9SNVpTRVVnY0V2cFRMM3VhSUlQN0YyRjl4VnpTTnRKOG9RdlNuN2lucE9LckEtUUFHUEpXZG02Yw?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "울산시설공단, 생명나눔 단체헌혈 동참",
-          "source": "울산종합일보",
-          "date": "2026.12.11.(금) 10:10",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBhWGRhemp5ZGlic2pUaXMtRVR3U0pjNmVmWUJaaXgzSElHS0l2Y0JoN1lrWHlYNVFPQ2dVS2FhLThlamVnQlVVa0YyNENnTGdGU1d4R2N0LXJhTEhFaDhlekhob0txSXpBTFZXZ1ZB?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "영천 중앙동, 통장 대상 생활밀착형 안전교육",
-          "source": "LG헬로비전",
-          "date": "2026.12.11.(금) 10:02",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5GQmo4TUI2cWdaZVhFNWdJZHdRdFhhc2t1clRWdFU4WHNlQmxYdXk1Q3BXUTU4c2oyUzJkVjhmREZsa2sxcERlazJWeW5TZnRrbnBYbVpLMTFjVXhCOHV1VXRxRnVCRTNBS19vR2NGWk5YdHhuSnfSAXZBVV95cUxORkJqOE1CNnFnWmVYRTVnSWR3UXRYYXNrdXJUVnRVOFhzZUJsWHV5NUNwV1E1OHNqMlMyZFY4ZkRGbGtrMXBEZWsyVnluU2Z0a25wWG1aSzExY1V4Qjh1dVV0cUZ1QkUzQUtfb0djRlpOWHR4bkp3?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "[용인시 소식] 용인중앙시장 '인공지능 전자 광고판' 운영·2026년 공동주택 '모범·상생관리 단지' 2곳 선정·수지레스피아 일원서 지진 대피 훈련",
-          "source": "뉴스웍스",
-          "date": "2026.12.11.(금) 09:45",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ESFB4RFlXX2xtajEtaFdqSEs0N012V1BuZWFCbXpjLS1PazNTbU50dUV2eDJiWE5CalNFTXl5NmxsTnNncnNjWS1mbFZlZ256dnQwdUFOTmktQ3VBb3pHc2lFcWpjVmpsUW9tUXVtQdIBc0FVX3lxTFB2WWtPOHRucmx2cmJ5WHNaYXZ0TU41a0R3S1ZaZ1ZNdFFFT3VfYldHQU4tblhWUVhUS3RjYzVINkJFb3g1WU1qVUVINUdXdzYtWEVRMlFHR1pacnNSMWNTOUFKbllxVlQ5NU81STc1RUIwb00?oc=5",
           "region": "national"
         }
       ],
