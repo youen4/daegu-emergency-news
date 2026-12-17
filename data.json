@@ -1,9 +1,16 @@
 {
-  "generatedAt": "2026-12-17T17:57:02.256124+00:00",
+  "generatedAt": "2026-12-17T22:13:36.904309+00:00",
   "categories": {
     "emergency_general": {
       "label": "응급의료 일반",
       "items": [
+        {
+          "title": "한일병원, 2026년 응급의료기관 평가 A등급 획득",
+          "source": "헬스포커스뉴스",
+          "date": "2026.12.18.(금) 00:00",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5iT050em9Vc1FQX2h3M3JISDlIWVFqZlp2VHM2NVhCT3JlVnlMeEViU2xfenN1a05oSUpIWWtNaGZiTkJiTm1iNENHR3UyaDk0VFNYVW5pZ0hIZEpLRmQzRGVtaXkyR2VFeU9GR0tISEE0Zw?oc=5",
+          "region": "national"
+        },
         {
           "title": "인하대병원 어린이공공전문진료센터 복지부 장관상… 응급의료평가도 최고 등급",
           "source": "보건신문",
@@ -75,13 +82,6 @@
           "region": "national"
         },
         {
-          "title": "구미차병원, '제20회 응급의료 전진대회'서 보건복지부장관 표창",
-          "source": "매일일보",
-          "date": "2026.12.17.(목) 08:48",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE14VVZKZE1iRERqMEhsTTcybjZsQVB1LTV6YW9WaXJGLVpTSFN4OWNqZHRxdUJUekhFWm5aSWZnVGlJejdUaW0xNFBBMEJ3WnJ0UEw3T0F3UWdpVVFscVVsNnBxcy0?oc=5",
-          "region": "national"
-        },
-        {
           "title": "부민병원그룹, 부산·해운대부민병원 응급의료기관 평가 A등급",
           "source": "MEDI:GATE NEWS",
           "date": "2026.12.17.(목) 03:58",
@@ -96,17 +96,17 @@
           "region": "national"
         },
         {
-          "title": "청주한국병원 지역응급의료센터, 2026년 응급의료기관평가 충북 1위",
-          "source": "세종경제뉴스",
-          "date": "2026.12.16.(수) 15:12",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE90aDJlTzROdDFiVmJXckk0OEJ2eDJmMkpvcDNFOE0yb0trWllnOHBrandnbDgzNElUZGRXUTZmVlRFTE9melNwWnlGRzhTN2ktUEI0SmN1c2pPTGtIWlBGRkttdng4bEQ0ZjRwc9IBcEFVX3lxTE85cTRzd3JDbHBnR0pjU3pPMHF2Mm50NjQzZVRaUnAwUjRnWlVhMFhFSEFNT2JKVk9hVUdzYTNxckVuQ0N5OUVCSERWNWpFX3pFdk1ONHNEVVZWQ21ybTVzSWVuQnRaamhJaEUzZ21RTTA?oc=5",
-          "region": "national"
-        },
-        {
           "title": "원주세브란스기독병원 권역응급의료센터, 응급의료기관 평가 A등급",
           "source": "헬스포커스뉴스",
           "date": "2026.12.16.(수) 14:22",
           "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5CMUJ6Mmp4bFlSZGgzb0hSS2RWTkZqQnk0NHFfNmlpNVppOGRhTExudVRqOXdMYVltdHZLcDhMUWp0Y21HZ1gyOEZSaEU4d2c2OEdFY3B0Tkh6bzZTYnBqanU5NHR6Q1dMZE9FRGw0RVI0Zw?oc=5",
+          "region": "national"
+        },
+        {
+          "title": "'이송부터 최종치료까지 책임진다'…부산 응급의료 체계 대전환",
+          "source": "연합뉴스",
+          "date": "2026.12.16.(수) 08:05",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBEVUF5Tmlzc3Y0RnJzR0FZcEVzN2NEeXVzVk9Nc1RXLTBjdEJmV0lZY1U3NFF5aW9iNHhYb3dKLUNMUExLU0hUY1ZIdmc2eFNmUmdpcnZRZDJFclHSAWBBVV95cUxNZjJ0X1NpaDBYOFliNFk0N1RENU9Ja0ktbklKN0M4Qzh1elNjaVAtZWpSMHJWMGM0VVJlVDNjaDUySnNXZ3ZrRTZEaTZXbmxWbW8yMk5zS2l5bW5rbUNsV1I?oc=5",
           "region": "national"
         },
         {
@@ -226,13 +226,6 @@
           "region": "national"
         },
         {
-          "title": "고흥군, 2027년도 예산 1조 445억 원 확정",
-          "source": "톡톡뉴스",
-          "date": "2026.12.17.(목) 10:08",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9aaEhMV0VMZDFzRXZycHcwRHFteUc2RTYtQTRQWm5YaXc3Q3R5eDJkUzBWUjNaZ1JfRjdYRU00Z3FUZHV0ZGhPOHZuSmhHYUlMbzczRlV6Rk1JQWpIR3pHQXRXUQ?oc=5",
-          "region": "national"
-        },
-        {
           "title": "AI로 지역 의료수요 예측…재난 시 환자 이송 지원",
           "source": "메디칼타임즈",
           "date": "2026.12.17.(목) 03:48",
@@ -261,14 +254,14 @@
           "title": "국립금오공과대학교, 제1회 헌혈 챌린지 캠페인 시상식 개최",
           "source": "구미일보",
           "date": "2026.12.17.(목) 23:59",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5oZmY0cTAwLXFBMDlXb1d5cktnUnQxOWtuT281aHFxb3JnOWFqNXlVMDNNU0UtUkVvemRXRHRPT3NlSEsxZDBpNTBPS3YtTzM2UGY3bDc3MDc4Z1dZ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1yVGxkTGJ5dHNIeklvNV9mVWQ5OWZMZW9UV1BIRXlfdVpVbjFTR0ZNbjJ1NkdxbVpicEtyc3NSamFTcWxHcWxqT3ViZWFmMmdlYS1sRzgxY2N4TlUydkE?oc=5",
           "region": "national"
         },
         {
           "title": "여수소방서, 오천산업단지 방문해 겨울철 화재안전 현장점검 실시",
-          "source": "시사일보",
-          "date": "2026.12.17.(목) 19:38",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5jU0tBdG5ueURqbllrRnY2ZXVZRmVaVlV2OGpIcV9NRFVrb0hqV0JkX29FODJHb0lPV2c1U1d4Z2dwMDZPTXZkaGdiM2E?oc=5",
+          "source": "정도일보",
+          "date": "2026.12.17.(목) 20:10",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBOdVlONnR1RXVLS3hmelFjTTdSR2xrNGJLVmY1WHVrYUpyQVhwOWp5U2xPa3N2QkgtNnUyN3AxMGhRMnVnektaSU5BWXR0QnYxbDU5Ti1BY2NHWXRIZno3QkNTeEM?oc=5",
           "region": "national"
         },
         {
@@ -283,6 +276,13 @@
           "source": "Vietnam.vn",
           "date": "2026.12.17.(목) 18:56",
           "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPYlhJdkh5MjZzMnc1Uzg2M0RMVUZrZlMxWkktRUJCSnhCWXc3TUJ3R2V4T0V3SkpRRmtYQ1pQZUZvTWFHTGNZTUVtY3hHenhxeGhuc29fVWFHZ05sZnVVa1h1bzFlNk1FVERub19JY3hjVHl5NVJ0NHROUFhIbXBicGFLcksxdlRJZUtZUXlaOV91Z08tY1JJaVBlU0R3VkJjbUFQY09WRkg5Tk5PVGRlbzZWQUU0djBvNHlfVkZXenZIblk0TUFnRnZmZmRkVFJ5NXZNdGpHeE5NbFB1YktLd3NtZXF1SEp5aG9lcHN6V0JLOUEyem9hVlJwZw?oc=5",
+          "region": "national"
+        },
+        {
+          "title": "EVNHCMC 직원 360명 이상이 자발적 헌혈 캠페인에 참여했습니다.",
+          "source": "Vietnam.vn",
+          "date": "2026.12.17.(목) 18:09",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOY3V6VTB0c3lZOTVNSlZaVmkwNzNSTUVKVzR5Zk80NUI5aENiNV84WDV6UnhnNGxaaVZjWENnQjlIWmxLQlRsVmlMSVpvc09pbG9JRXU2bVlmMTdxMWJibTFGR1luV29mWkRuUVFkdXZFb0phX3pkaTRfcGlYNVl2XzFGbTdWbnlxckt3cFJQNzg?oc=5",
           "region": "national"
         },
         {
@@ -423,13 +423,6 @@
           "source": "한국대학신문",
           "date": "2026.12.16.(수) 10:51",
           "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBuN3RLd2dVZWpFSkF3Tm1uZzhxY1FmOWRTQzRGVVk5TGJ3WFBaMHpjeWI2WDBTN0U4WkZaM3M5eWVZVUZ5TkhKQWE5dzVCdGI0V3Z0QkVhVWhFcHg2a3JYb2RSYmFvUQ?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "경북신용보증재단, 12월 '생명나눔 사랑의 헌혈 캠페인' 실시",
-          "source": "경남포스트",
-          "date": "2026.12.16.(수) 10:02",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1fRkxVRW5zTVRXS3R4d0FydG9pNmxrQkx4bVRVZzNCWXo5Xy1PRDRST09hd1lTRmtsQzZHQUlreEdUUlZEWlFyUE9jUUR2UzQ3?oc=5",
           "region": "national"
         },
         {
