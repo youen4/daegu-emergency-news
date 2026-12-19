@@ -1,14 +1,35 @@
 {
-  "generatedAt": "2026-12-18T19:49:17.621562+00:00",
+  "generatedAt": "2026-12-19T00:38:36.736380+00:00",
   "categories": {
     "emergency_general": {
       "label": "응급의료 일반",
       "items": [
         {
+          "title": "칠곡경북대병원, 응급의료기관 평가 최고 등급 ‘A’",
+          "source": "간호사신문",
+          "date": "2026.12.19.(토) 08:40",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBjSlRremhBcmFZd2dPdzVSRnlDN0ljaHVmUEF5c3VRLWZqS1lraFM0aUZWZk5Vb2RRbXMzM1lkRDlxNnFKWWIzTWxsYk5HU3NRbTN2MWI2RkNlaG1BckdHb05xNG5seWVaYjh2SnVR?oc=5",
+          "region": "daegu"
+        },
+        {
           "title": "울진군의료원, 보건복지부 주관 ‘응급의료기관 평가’ A등급 획득",
           "source": "울진투데이",
           "date": "2026.12.19.(토) 00:06",
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1QVjVueDRpU3EwZ1hVZG9DdVVGVUlQcHF1VzBUVHN1YVhsWUhOaXZJZ3FyaEV6NUpIZUVxU3dUSGpRUVJVU2ZVaDE1a2MtQklIVGhTZHZQRGxkN1JWM29OSEt2ZWhLZzJScjln?oc=5",
+          "region": "national"
+        },
+        {
+          "title": "2023년 제1차 중앙응급의료위원회 개최(3.2)",
+          "source": "서울Pn",
+          "date": "2026.12.18.(금) 21:36",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE80anRKeHB5SGt5Z25GbzdwSmRtZVBUNUhkUzBNSGdDbE1FX29TWDFVMGQ5SkRIdi1pcTJHcUs5Z05GWVFWRlI0aF9JNjNaemZlYU5lbzZQbXV3ZUNZcmRUNEh3eVV4NEJ3Q0Y2MFVmM2V5bTVHb25EcEFBbw?oc=5",
+          "region": "national"
+        },
+        {
+          "title": "응급의료체계 개선 현장간담회 개최",
+          "source": "서울Pn",
+          "date": "2026.12.18.(금) 18:11",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5Ca09EZ2pJZUgzcV9GejBTOF9FZGp0clZEbGFaOGhsazRxOFJMTTltQU9BdXpEMkNrbFUyMWJRNmQ4RDJ6c2RheFRtUEhCbGI1TDRYZkNRSU1kck5ZcTdMNzRUQW5yeVNVZGhUNGVqem1idXp5bmtLUWJISQ?oc=5",
           "region": "national"
         },
         {
@@ -40,17 +61,17 @@
           "region": "national"
         },
         {
-          "title": "「2026년 응급의료기관 평가」 결과 발표",
-          "source": "서울Pn",
-          "date": "2026.12.18.(금) 15:32",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ZRC1mVG5KT3Z0MDVUMGY3MUlTZnRJV2duTUtNS21hcjJNVnRodU1tVzItMjRJZTZkVDdrNXVLMGxFY3Y3bjJ1eWZkZzNIRjJ3aXd1QTBqWTdiNFdUbURtQ2R3?oc=5",
-          "region": "national"
-        },
-        {
           "title": "울진군의료원, 응급의료기관 평가 최고 A등급 획득",
           "source": "경북신문",
           "date": "2026.12.18.(금) 15:24",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE51ZzVOb3pDV1BEaHdUZHhkS1BZMjhDZDUxT1lOTlMzaWpkYTB5cWtZZkh6bnR5M2dXZ0xwMHQ5MHhWMEpveUotb0FsNDk2UDlLaUZudlZvdVM?oc=5",
+          "region": "national"
+        },
+        {
+          "title": "[보도자료] 김민석 국무총리, 권역응급의료센터 현장점검",
+          "source": "서울Pn",
+          "date": "2026.12.18.(금) 14:49",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWkh1ZV9tdUFuNUlGNDZQT1pMNEQ2U3A5MUVNbXE1blVHdFlxSzdxbmNHQVhvdWZwa0Y2dUpPZkVLWEpZWUE3TVVaRlRvY3NYci1tSkEyMkNiVkZud2hIS1VHb2ptd0o1SjJtUzQwS3JGb194U1dVYzRDT1ZiXzlfU2RKVHktLV9JRFE1Uw?oc=5",
           "region": "national"
         },
         {
@@ -79,13 +100,6 @@
           "source": "헬스포커스뉴스",
           "date": "2026.12.17.(목) 14:07",
           "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBsRUY0TGV4TGl2cXZRc1hJbGEwWjdJa0xxQzJLRUppazVxOHZkbXY4bXliTXlsdWYxUDZXdEJBNjQyUmQ1N0h6dC1CNlZ6VDRuamhiU3ZDelIxaW1XVHBOSER4ekpxRjh4UGVXdDd4THVwQQ?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "청주한국병원 지역응급의료센터, 기관평가 5회 연속 최우수 A등급",
-          "source": "충북메이커스",
-          "date": "2026.12.17.(목) 12:51",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBxNkdPVUpHcTNCS3JfYjN1aTl4YXV5bnN3elVMSTRta0F3NG5BdThJbUVhNjBIS002UDA5NGdLX3JIZ180bWwxLXZnOVM3OXZNX1Ffa19TY3pRTU5tV2JiVC1KY3JVUlpSdXlF0gFvQVVfeXFMUEpkMEF1SVFtUEJVUzkxM0ZVMWNWSVZqbVdQQUpnMEhmOVhDcjhHaFhhb3ZkN25SNm1nd3lBcVR3X1Z5X0hZQlBXT0Y2WEZEdlFzU0JYd3RfdUlWSEZJV0VFWWFDakpqN3pWRzA2S0Zz?oc=5",
           "region": "national"
         },
         {
@@ -129,37 +143,31 @@
           "date": "2026.12.17.(목) 09:19",
           "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5uREpPNjY1VlFnMFFvR2xzYS1TQlhCOC1kbmRaRHpqMEhWMVVEQnY1bWFNbWZpaTZFY3EyT0JlNmJSdWRm?oc=5",
           "region": "national"
-        },
-        {
-          "title": "부민병원그룹, 부산·해운대부민병원 응급의료기관 평가 A등급",
-          "source": "MEDI:GATE NEWS",
-          "date": "2026.12.17.(목) 03:58",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5LNTE1dGZiOXRTZFYzYm1KRlJ3VVB6MnFQeUZqdVloOG1NRmo3YWFvVVgwTUV5NlRRWjBkeE1nTW5WMDhNOUVEQWNndG1jeWs0ekpFNXllNA?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "순천 성가롤로병원, 중증응급환자 골든타임 지킨다…전남광주 유일 A등급",
-          "source": "매일일보",
-          "date": "2026.12.16.(수) 21:31",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5XdkRtYnB2dG5uSm5yaWRaUEpaTTM4OF9NRDg5cEZmdC10OXJWX3pDTWJhVG9lVWIzVU1UNUNVTXRGYUE0TkUyTllfX1hPX0VTSURzN0dxWmVSV1hxaXVnNlpzemE?oc=5",
-          "region": "national"
         }
       ],
       "error": null
     },
     "er_runaround": {
       "label": "응급실 뺑뺑이",
-      "items": [],
+      "items": [
+        {
+          "title": "응급의료서비스의 재도약으로 전국 어디서나 최종치료까지 책임지겠습니다",
+          "source": "서울Pn",
+          "date": "2026.12.18.(금) 14:22",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE10WDBBZzV5SjdzS240NVpsQmg2dmNMeGNvTDdEYlNuRXZDOGJnTV8tbHlQUjBzNlh5MWhYaW4yRjJ3VnBYMXlYejlGZFdJZUtlcHAxMWlxOUFJNzFHTm5UVTlIZURJaU5JTVdIUkR3TE9CS1RUOUQ1c29xaw?oc=5",
+          "region": "national"
+        }
+      ],
       "error": null
     },
     "disaster": {
       "label": "재난의료",
       "items": [
         {
-          "title": "보건복지부, 명지병원 및 중앙응급의료센터의 재난 대비 및 대응 업무 수행 관련 업무검사 실시",
-          "source": "서울Pn",
-          "date": "2026.12.18.(금) 21:11",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1GZGIxZjV5dzBLTk9PRldoaENiOC13VDdqMGVxVC12LS01X3VEcTN0MnFCVGFNWmtxUjBqQ0hvamFPR1ByU2FIVTlFNktYZ1VGMkhkRjlkSW51OEVxR0pkNTdLY0Y3VDNlWXoxb3dLdjVjNE9pUTlkdWh3NA?oc=5",
+          "title": "[데일리 사회 진단] (12월 18일) 기술을 막는 장치보다 사람을 지키는 제도, 공정과 회복의 빈틈을 묻다",
+          "source": "미디어피아",
+          "date": "2026.12.18.(금) 17:23",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1MTjdYbFlZejVVSkhIc1JnS2x1RlJCWFVRNFRPOTU4OEU1NnFkVXMyQWNBY29UVWRsbHNWQWpBYkdqZUJuUmNWTlh4VVh5Y2xFM0VRNGNCVHpPeUZzUU52eTAtRjIxZ2poRjV1VXlB?oc=5",
           "region": "national"
         },
         {
@@ -170,6 +178,13 @@
           "region": "national"
         },
         {
+          "title": "응급의료서비스의 재도약으로 전국 어디서나 최종치료까지 책임지겠습니다",
+          "source": "서울Pn",
+          "date": "2026.12.18.(금) 14:22",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE10WDBBZzV5SjdzS240NVpsQmg2dmNMeGNvTDdEYlNuRXZDOGJnTV8tbHlQUjBzNlh5MWhYaW4yRjJ3VnBYMXlYejlGZFdJZUtlcHAxMWlxOUFJNzFHTm5UVTlIZURJaU5JTVdIUkR3TE9CS1RUOUQ1c29xaw?oc=5",
+          "region": "national"
+        },
+        {
           "title": "담양군, 재난응급대응훈련 유공 기관 표창",
           "source": "담양자치신문",
           "date": "2026.12.18.(금) 13:02",
@@ -177,10 +192,10 @@
           "region": "national"
         },
         {
-          "title": "담양군, 재난응급대응훈련 유공 전남광주통합특별시장 표창",
-          "source": "현장뉴스",
-          "date": "2026.12.18.(금) 10:29",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1DX3EyQnJwOUxtbFJQRWhhdndwdWZIZk1mTnIwRGtBR1htWVo3VU5qX2ZOTG82TmdFM0ZMYXpTUUJWU3VoMldHMWFFSW5JRXBxNWVoVEtmeW9WLUZIOVljMkpKWjRmNERLVEN2UGlhY9IBc0FVX3lxTE1xaWJha1dGZlZ6S2tPLU5tSXp6dlNZUFdhYTRnUTJ3aDN5aHJMWjVCU3B5bXpHZU43RDJRcFBreGZKRGV3a2E1N2JJeWZudExSQ2hteElYbHlMY3NzZ1dnLVdCR1JxdGxRaWJjS2RoTTlQeVk?oc=5",
+          "title": "부천시, 신종 감염병 위기 선제 대응…민관 협력 강화",
+          "source": "파이낸셜경제",
+          "date": "2026.12.18.(금) 11:20",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBKVkdmb3hSWHo4YkZkUjVjSV9XS1QteE5rWFFMR0RXM0JaMGJsVHpMMkVHT05JcVZpWW5xRGlYYmVlT3c1TUdoeFdMRmVTTUlfRU0wRTFqeVItZUNTbTdMTWVhRzluLUoyNzFobQ?oc=5",
           "region": "national"
         },
         {
@@ -195,6 +210,27 @@
           "source": "https://www.theleader.co.kr/",
           "date": "2026.12.18.(금) 07:51",
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBkLUw4M2N3VFNwclhmZTBlNkk1YnBWd1pSbXdjWUFUQTZQcmJzb0FSQjFmQkltSUVwT2ZHbl94RXVFNFViSmw1dTA1Qk10Y196SXhDRFVtbEdNMXVFSVFseDZ0b2hyNmNDd0ljZ3VB?oc=5",
+          "region": "national"
+        },
+        {
+          "title": "담양군, 재난응급대응훈련 유공 전남광주통합특별시장 표창 !!",
+          "source": "NGTV",
+          "date": "2026.12.18.(금) 02:49",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBDRF9ra2hVcFdOWWZ5RmNRZWFWVkljS0c1NEhSQUE3amMzR180MnFMYlBBMzQ2UEc1RHpxUGtfVEduSi1uOFlFaTlsWHNnSTQxbWtNb0otQ2RTMVpIUkY5ZWhlSQ?oc=5",
+          "region": "national"
+        },
+        {
+          "title": "(보도자료) 함께 가는 안전한 길, 제3회 119EMS 학술대회(컨퍼런스) 개최",
+          "source": "서울Pn",
+          "date": "2026.12.18.(금) 01:32",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1zQ183QW5aNkh0R2RxUVR5dkVncUpmUTgxRm1VNWdBSlQ0ODB2TnRjLXVUSUNZa3hYN3A3WE9ESjVILTd6OGNnTVM2LUJPeWZIZjIxbWF0ZVBYdWpfMS1YRmxLZksyOFpkZnlVSTYwS2ZfVWdmTWxTYWhJaw?oc=5",
+          "region": "national"
+        },
+        {
+          "title": "보성군, 마을방송이 안방까지 … 군민 안전 지키는 ‘생활 속 소통망’ 구축 > 뉴스",
+          "source": "더코리아",
+          "date": "2026.12.17.(목) 18:55",
+          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1jdXBkbHZKVUJMQXp3V2Ywck0wbFExVkZkclFUZ0dXVVUyVC1oRGRhQ2JRTGlrMlJHdHVjYkFuUmV2NzlF?oc=5",
           "region": "national"
         },
         {
@@ -247,6 +283,13 @@
           "region": "national"
         },
         {
+          "title": "고흥군, 2027년도 예산 1조 445억 원 확정",
+          "source": "톡톡뉴스",
+          "date": "2026.12.17.(목) 10:08",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9aaEhMV0VMZDFzRXZycHcwRHFteUc2RTYtQTRQWm5YaXc3Q3R5eDJkUzBWUjNaZ1JfRjdYRU00Z3FUZHV0ZGhPOHZuSmhHYUlMbzczRlV6Rk1JQWpIR3pHQXRXUQ?oc=5",
+          "region": "national"
+        },
+        {
           "title": "AI로 지역 의료수요 예측…재난 시 환자 이송 지원",
           "source": "메디칼타임즈",
           "date": "2026.12.17.(목) 03:48",
@@ -273,10 +316,24 @@
       "label": "기타",
       "items": [
         {
+          "title": "겨울방학 헌혈 공백, 개인 참여와 릴레이로 보완",
+          "source": "비건뉴스",
+          "date": "2026.12.19.(토) 04:38",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9jZm1hcEhPTEtkX0dFdG1YV0tpbXlGal9IMDJYMjIxbXV2OTAxQUZ0MkFHRHRqQ0t2U1NBdEo0akZhZUNkMmtSc1BSQmR4YVVqNnFCNFo0cEpIdU50SGVGUi0xUHBXUQ?oc=5",
+          "region": "national"
+        },
+        {
           "title": "도민이 함께 지키는 제주…안전신고 31.7% 늘고 생활안전사고 줄었다",
           "source": "뉴스N제주",
           "date": "2026.12.19.(토) 02:21",
           "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE55V3JqcU1zdWZXTXpsLVVEZGE2VG1velFmYTNXNEFUMmdNOVQtOS1rb2JBLUJicFdnWlBzQUJPOHpObXlnWkl3XzNpbDdnbmFjQm50WVZucFdVRGRpU2JsZTA1MGp1Mmc?oc=5",
+          "region": "national"
+        },
+        {
+          "title": "2022년 해양사고는 소폭 증가, 인명피해는 감소",
+          "source": "서울Pn",
+          "date": "2026.12.18.(금) 22:31",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5lN0dQamNLenZRRElqS0ZLbXhlYUxQMDBVRld0N25NTUo1cWMxS3NDeU1wX3ptTzU1d0Y2M2E4VGg1VmxUaGhubkhvWk52c0V6cFY5bDRKVG5LWWdrVElvWWVGaGZjcVhKU0UyREdDY3dCaFRrY05aNnEtSQ?oc=5",
           "region": "national"
         },
         {
@@ -291,6 +348,13 @@
           "source": "의령인터넷뉴스",
           "date": "2026.12.18.(금) 19:52",
           "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE51WF9jZGl5TmdIWTNmRlRVc0QzRkY4Zm02Q010QWZHWkR0MGotRkQzbERENC11Sk9EcGFnWEhJMFkzZ3dDYVg3SjczdWdUWENzeXRyNXNXVDlieG9KMnF0X1g2VzJkbE0?oc=5",
+          "region": "national"
+        },
+        {
+          "title": "[양주 소식] 양주시, ‘제2회 경기 보훈헌혈축제’ 성료···민·관·군 ‘생명 나눔 실천’ 외",
+          "source": "이뉴스투데이",
+          "date": "2026.12.18.(금) 19:27",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1aaVd2R1BvNXFmaG01REJtZlJnaWdEZDdUdHpyWDAweTZ4M2I0QzBhNW1rY1RGZFpJR3lfNWItWmRJekFrRkZqZ2d2U3NmSFBJNjZKWmJUbW95LUZwUmRIMFhEYWF4Y2F2OEEwekNoZkLSAXRBVV95cUxNeXlsbkQzbElwRlFyZ1Rlc2Iwd05VTm5lZ3c0M282U0JUc3drY3JLMzRobGlWMm5XaU9zaFk5bUM1YVZDWEFHUWsxajV3bmtYSWJZLXhhRzUzalpfUk1hQndwY2U0UGtfcWF1aDlqNWV3NU5mbQ?oc=5",
           "region": "national"
         },
         {
@@ -371,10 +435,24 @@
           "region": "national"
         },
         {
+          "title": "조달청 건설 현장 안전사고 예방···빠르고 편리하게",
+          "source": "서울Pn",
+          "date": "2026.12.18.(금) 16:30",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBQczA0RjdZU1FqYm5PbFVNTTEzZWtqZE01ZkRGNERRd1Q3U0hHYjhVYVdTUkxPSF9QSF9CX3MwSFB5cGRFclZDOFBQQ1BwSllWMEU2cnc2bW9OSXI0MHFCQWpvdzB0TzJEMU5VNFZEZEJyNTVpQU1FcmdEMA?oc=5",
+          "region": "national"
+        },
+        {
           "title": "신협, 백혈병·소아암 환우에 헌혈증서 1500매·후원금 전달",
           "source": "데일리한국",
           "date": "2026.12.18.(금) 16:29",
           "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE95UzRXQzcyQ3o3QXpubS1iV25OZWE2YWxNUW1pZkVvaTNGVVh6bXFxS0F0VlF2UVRGUzRaY0dxZjdqZHlXTXhuaWZSSnRRaWpDbktmZkpoQmJ2V1dEN3I0cENISTNOZ2FSY3FjVDZrWdIBc0FVX3lxTE52VjF6d0hMc3lDU3M4OVQ3WS1iNFFabjdvNVF3OFg1OUhHZjZwRFp4LUxPN21rS2Z1N1FCM1BHS3ZUbnpLTDJMRTdwS0llQkRfU0VERVdiOTJJVkEzTnFNZXJIMG96SkRHZmFmZi1icmMxcjA?oc=5",
+          "region": "national"
+        },
+        {
+          "title": "여름철 호우·폭염대비 철저한 사전교육으로 농작업 안전사고 및 온열질환 예방",
+          "source": "서울Pn",
+          "date": "2026.12.18.(금) 16:17",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1aekhGTFBDaDZyNEpGV3BZazdXdUlTZlBRWld3LXVKRTctMmtTeUNrQ0g1dXpFcFpuc2ZPVHRKRDg4b084V1dUa0RDWVBKTUhHUkxvS0RveDB4WFF5WmVTbjRPZmdiZUVTMjRLYjVLQnU2ODBDWm5ZLXlTOA?oc=5",
           "region": "national"
         },
         {
@@ -399,17 +477,17 @@
           "region": "national"
         },
         {
+          "title": "부산항 등 48개 항만건설공사 현장의 근로자 안전사고 예방을 위한 집중 점검 추진",
+          "source": "서울Pn",
+          "date": "2026.12.18.(금) 15:19",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE56M25vMUFlNjNoYU40TTI1YnlEc1h1dWJob3RObE5ubWZZV2hJNWxvQWpaOGRtUWFlX3JCWDB1Ym5acG5RNmxKNHR0WFNVcEZNTkF5UHFxU2h4RURSWUF5VDd6dVo3U25YMWZIQWdyYXBnc0hvajRfUWtxVQ?oc=5",
+          "region": "national"
+        },
+        {
           "title": "용산구, 2026 창의행정 우수부서 6곳 선정",
           "source": "한국미디어뉴스",
           "date": "2026.12.18.(금) 14:30",
           "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE16QVgxdGZ0M1JoeE1JeU5tNGxTRFFBMlB3QmxjWm96ZXhVQ1hPUVpvUnJqQUpsclJHTDNYaFI3UDFBdU9aQnRZME5CeWR1cFdyODBzLXNYNXN0bHBEUGpRSV9GeXFjdw?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "배경훈 장관, 기록적 폭염에 따른 안전사고 예방을 위한 영등포우체국 현장점검",
-          "source": "서울Pn",
-          "date": "2026.12.18.(금) 14:19",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBBM3o4UG9wTFJJdHlwMTZVUkRndEJHOWZUZGJyQ0hXNWgtUHZZRGVWZXQtWXNZNmZIT0RsYXBmeUlSc0UwTzNtWDN6ZEFRVG9oS2xBRVUzWXA3aXdFanUyMVJsYWlfRVRsS2ZBZUFNenpDUE90djN3enBlMA?oc=5",
           "region": "national"
         },
         {
@@ -420,6 +498,13 @@
           "region": "national"
         },
         {
+          "title": "여름철 산림사업 안전사고 예방교육 추진",
+          "source": "서울Pn",
+          "date": "2026.12.18.(금) 14:05",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5fbHllMFlfNVNHUEhZYm51a2ptVDNuN3dycXNfbk5BaTdCRmI3UGN0S2dPMGtERzdXaExrRFIyTFZna3lObE1QbVp5NzBodFFJaHpPSy1ORG9abmNMVVdXc1p2b0t2UVE4ZFhxb0lpVUh2NjhHdXlrNzA3cw?oc=5",
+          "region": "national"
+        },
+        {
           "title": "제주 안전활동 참여 늘고 생활안전사고 구급 감소",
           "source": "제민일보",
           "date": "2026.12.18.(금) 14:00",
@@ -427,59 +512,17 @@
           "region": "national"
         },
         {
+          "title": "10월에는 어떤 재난안전사고를 주의해야 할까요",
+          "source": "서울Pn",
+          "date": "2026.12.18.(금) 13:52",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQak5PNW1HLVFlS2RHc3FTZ05EQjE0V21KN3FlV0RfOTFDLUh1X3JtTTh3SE5iSHRyMTh0LW00XzRYbjhvQmFjT1EyaF9odGpLRjRYR3ZRdDg1Sk1KVnY5Y0JHMlF3ajdqTW00WFRfUFJSSklSb0twbFd0T1UxazY2VXNPcw?oc=5",
+          "region": "national"
+        },
+        {
           "title": "경상국립대, 중학생 85명 대상 간호 전공 체험 프로그램 운영",
           "source": "경남포스트",
           "date": "2026.12.18.(금) 13:20",
           "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE90UENXVERfZzFCUEp6QXk1eDB1Wkk0dHl1OFJHdzhEMnpvdHhTT0oxRnMzZS1GQTFIYmNnY3UzaUlGd0xrb3pBNTlwbkJUbjl4?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "홍천군, 맞춤형 규제혁신 아이디어 2건 선정",
-          "source": "더뉴스24",
-          "date": "2026.12.18.(금) 13:01",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBJSTVFR1FOU29ET19tLU5OQW9qbm9PUnNBbmhYUEJRZjJrVXFFbXFYcFZmRDZIUzRBcGZTZElzaTdlYmxWTEVWVzZ6N3VtM09PaDYxTjdXUDhBTTFCazU2SGZXbEFrWC1wSndreDRLSdIBckFVX3lxTFBvMmVXc09ZOWREXzduLVNlWnpBQkdmSGpYWFhTY09PQkM0NTlzc2ZTS3h5SjZhOWoxNWlNWFNBYk14SVYwSWxPcXpYNE1oNTdYTTFub2xUNlMxR1cxZEppTlpSUVM3LU5PNHVQeHpvdWNxZw?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "식약처, 아시아-태평양 지역 식품안전 사고 대응 역량 강화를 위한 협력 주도",
-          "source": "서울Pn",
-          "date": "2026.12.18.(금) 12:55",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRm82eENMbTZmWmVhY0pIb3puR0IzWlBoQ0hHNkxPenV4a2JXTVZ6NDJqYk1JbmN0QllPeGFXSklyZTRXRGJjLVhLeDJXUC0xVjFDRUNUSWhTMzRrZFV1Y096WVM5c1o1UjliVEdNUnNkaUtHeGpQdEhpXzI3SFpGS2V2eWM?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "신협, 백혈병·소아암 환자의 치료 돕는다…14년째 이어온 헌혈 문화",
-          "source": "이코노미사이언스",
-          "date": "2026.12.18.(금) 12:25",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBBanR3eXlTcXZTZy1leFc2QkEyOUJkSEttc1Q2elhOMG1wQVdETEltVTF6ek1fcHVoTTM5Q0NBOXNmakJ2eERqNUpMU2hsdUFud0pobTBPVUg3UEZYQmtmU0ZzUmRudVNUQzR1WTFJTQ?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "여름철 산림사업 안전사고 예방교육 추진",
-          "source": "서울Pn",
-          "date": "2026.12.18.(금) 11:16",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE41S1A2OVd5TkhpYW9DSVBVeS1RT2lxbUo3QUw5RTJXcU80T2g5a3A1WjV0alpxa2RQVUZCWmQ1NnpuX3cwalo1ZnB0OExvZHFZOHROR0QwbFJkT2tsQ3pYX1NKQ2M1dC1NdUNjanNhN1dnaUtscW83Ui1Ncw?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "신협 헌혈 캠페인 14년, 헌혈증서 23,700매 쌓였다…올해 기부분은 누적의 6.3%",
-          "source": "창업일보",
-          "date": "2026.12.18.(금) 11:08",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE42aTN6Wmdqc2RXaTdUQUhud29LZ051VHdyeVlZUnhrOU1SOFN6YWU5SGFma09GakstMUlMTFJHQzFOaUM3QmN6dGlEaVJjQ3pFZnY0SWhER0oxdm9KbldNbzQxT3ZiRXJq?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "해양경찰, 성수기 수상레저 안전사고 예방 총력",
-          "source": "서울Pn",
-          "date": "2026.12.18.(금) 10:42",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9PbzA5Y2F5aExKV0d6N0NnVnBKRXZuZVlldjN0OGNycGVzX1hLLW9ycjRkUXR6NXJsQ1R0cmhvX3V3V0Z3dURKdF8xTFhvdDU0ekg2S2JsN0p1ZmtWWmFXSW9WUElKczZTaDJOMGRMb243WlZXSktHemgySQ?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "한국영유아보육교육진흥원, 숙명여대 대학원생 대상 심폐소생술·응급처치 교육",
-          "source": "베이비뉴스",
-          "date": "2026.12.18.(금) 10:38",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1zZHpoVUpUS3VLR2xrVzB4bVZ1MkoxNnNEOGdmVGpjekZwUC1LSzRXa3ZOemdaM29Za1dhbFlhV1JTYXdHYU1PM2VfLVlfcGtHeFg3dVFpSE1RUzMyUHlOa1NSeGotUk8yb0RnZg?oc=5",
           "region": "national"
         }
       ],
