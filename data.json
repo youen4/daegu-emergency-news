@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T12:34:13.196909+00:00",
+  "generatedAt": "2026-12-20T19:23:13.690479+00:00",
   "categories": {
     "emergency_general": {
       "label": "응급의료 일반",
@@ -24,6 +24,13 @@
           "date": "2026.12.20.(일) 17:30",
           "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBIc0hhMm01RGVhMEZqVzJMWW9JSHBsR3lMZWs0VURVblJCZ3MzQmhkN3NhLTd1U05XY0pDWFVWaTlEUG5UaWlsUnVLRXRMdEZpd0hnOUtlQTd5SU9vaTRBQUJiVzRndWhvR1Z3Um5XMA?oc=5",
           "region": "daegu"
+        },
+        {
+          "title": "울진군의료원, 응급의료기관 평가 최고 A등급 획득",
+          "source": "서울일보",
+          "date": "2026.12.20.(일) 15:04",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAyY21mZEQ2dXNQY3prLTdwTU9YV1Z3VlFJcUVaSm5JT01nVlhaQm1hTDA1QUpZOFd4MzZXUTBiQklTU1pEUVFsM0hjanhhOWZLUmluUTlIaWxoblU3R25xRmdPZ01panJSWFJv0gFvQVVfeXFMTzJjZDFWd1IzYTN2Qmw4c3QzTmdKeG1EajlLa0dTQkp6QzV2bXBGa3BUMzRpVlNvbW5UTXJFWkpQT3NiQnZnWVZkZWJOeWJrWjB0RFFjWXoyTVhIckl4dThBci1tOFdNbVNxcXdDTVFF?oc=5",
+          "region": "national"
         },
         {
           "title": "울진 의료원, ‘응급의료기관 평가’ 최우수 A등급",
@@ -82,20 +89,6 @@
           "region": "national"
         },
         {
-          "title": "울진군의료원, 2026년 응급의료기관 평가 최우수 A등급 획득",
-          "source": "www.hidomin.com",
-          "date": "2026.12.18.(금) 15:15",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1JUEZBeDlTM3FDMzIyaUpsWDlSTEF4T1B1Y1dOcHVtbU1lcFA3QkZqOEo2bHdQa2pidDJyMkd6WlJIZnFwWlQ1VzAwNnRlYWgtazF6LUtWbG0wVUJNQUVPRDhjU1lQcVZGN1E?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "울진군의료원, 응급의료기관 평가 최고 A등급 획득",
-          "source": "스포츠동아",
-          "date": "2026.12.18.(금) 15:03",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE01Rkk5ZFFPLXNjV2FTbjVHTGRsQzJveUZ5cHNBS3NCTjVPMHE1NV9lNzJ5LU1UNE4yejY1Z1hqNUh0MGdHa0gwMElPMUNvUjBHVWNrLXpmd0tLbkZNRzFtMU5sUGwxRDRITVZSRE1ESlFPUQ?oc=5",
-          "region": "national"
-        },
-        {
           "title": "[보도자료] 김민석 국무총리, 권역응급의료센터 현장점검",
           "source": "서울Pn",
           "date": "2026.12.18.(금) 14:49",
@@ -115,13 +108,6 @@
           "date": "2026.12.18.(금) 12:46",
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4ycHNnSWE3ajNtTU1IZnUtNTNrdFQxRFdQdzA5aTFobXFGUWktcVdmU3U4bDlLMi0xVFBrejNDZXJEUlhjaEdtdGJkbVM5NmdnTXBESVJXakE5UjhCZVZ0Qy1yZmlZSlUybmJZ0gFvQVVfeXFMT3lVWEhvNzItcHFTaFdaSFlnZG1jM1B2Y2p4NXo2Q0Jvb2tITlJDQ2xHOTdNeksxVFBoZklEeDRDTEtSTWFEck52SUpLcTBOYjRGcFZ5Tl9GMVh4UHdkSGkxTHQtc3ZDUTlTV1pUZ1d3?oc=5",
           "region": "national"
-        },
-        {
-          "title": "한일병원, 2026년 응급의료기관 평가 A등급 획득",
-          "source": "헬스포커스뉴스",
-          "date": "2026.12.18.(금) 00:00",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5iT050em9Vc1FQX2h3M3JISDlIWVFqZlp2VHM2NVhCT3JlVnlMeEViU2xfenN1a05oSUpIWWtNaGZiTkJiTm1iNENHR3UyaDk0VFNYVW5pZ0hIZEpLRmQzRGVtaXkyR2VFeU9GR0tISEE0Zw?oc=5",
-          "region": "national"
         }
       ],
       "error": null
@@ -129,6 +115,13 @@
     "er_runaround": {
       "label": "응급실 뺑뺑이",
       "items": [
+        {
+          "title": "대구서 또 응급실 뺑뺑이…28주 쌍둥이 1명 숨지고 1명 뇌손상",
+          "source": "KBS 뉴스",
+          "date": "2026.12.20.(일) 00:24",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBnWEtaR1U2enBLWWVMWEZES0hLVks1VDlranJRaDBqelJYNGhhTHd2a0p5YlZqVW45dm9SUmluSnpKaWtHcUZEYkVnZnBKMmZvcEJNZzZFZ1gzUFB2U1VteVhWVldTU0tWODc3Vl83cWtJeEU?oc=5",
+          "region": "daegu"
+        },
         {
           "title": "응급의료서비스의 재도약으로 전국 어디서나 최종치료까지 책임지겠습니다",
           "source": "서울Pn",
@@ -144,9 +137,9 @@
       "items": [
         {
           "title": "용인 처인구보건소, 경기도 재난의료대응 '우수기관'…전국 경연 도상훈련 우수상도",
-          "source": "한국IT산업뉴스",
-          "date": "2026.12.20.(일) 20:20",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE52T2RNRDJhLUtNb2JLVDhyaDhMTUxMMEtHcXN5b09xSGMwUkZZaW9YWmtXd1B4ekVMZDMyWUlYYk54enNOcXlJckRTSGNmUQ?oc=5",
+          "source": "한국공공정책신문",
+          "date": "2026.12.20.(일) 20:29",
+          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE55S09XbXF5REw1MFZ4YnlYNjVUNVBvQUVoWFJNdTlDbVhDMldxTWRRTFRNM2pXYndJRDd0a2paQXJZdmY0?oc=5",
           "region": "national"
         },
         {
@@ -182,13 +175,6 @@
           "source": "www.skedaily.com",
           "date": "2026.12.20.(일) 08:10",
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5JRHdja3FMVGF0bVJjRG9Md3BxSEhUWE04WjJZOWdCMklNYjVaNm81VENCdXVuWVc5WGxCUlZzUFQ5S2dNbnFwSmROWVVwNHZ1RC1jX3NURGh5TEhERWNZU0xWOUFRbmFuMGc?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "용인특례시 처인구보건소, 재난의료 대응 '경기도 최고' 인정",
-          "source": "경기타임스 e",
-          "date": "2026.12.20.(일) 07:22",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Vc01vZHpjODk5SVdYN28wX0FmUUNZUFkxUWlmSnl4WDl4YkJKYlJqajc4M0kydDNWTHVaQkctX0VPalk4bzJWNGl4Sktpc0Y4RE5iWnRCZnUyUWpFZGZJNXRlSktwaldPaGxwNA?oc=5",
           "region": "national"
         },
         {
@@ -232,13 +218,6 @@
           "date": "2026.12.18.(금) 07:51",
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBkLUw4M2N3VFNwclhmZTBlNkk1YnBWd1pSbXdjWUFUQTZQcmJzb0FSQjFmQkltSUVwT2ZHbl94RXVFNFViSmw1dTA1Qk10Y196SXhDRFVtbEdNMXVFSVFseDZ0b2hyNmNDd0ljZ3VB?oc=5",
           "region": "national"
-        },
-        {
-          "title": "담양군, 재난응급대응훈련 유공 전남광주통합특별시장 표창 !!",
-          "source": "NGTV",
-          "date": "2026.12.18.(금) 02:49",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBDRF9ra2hVcFdOWWZ5RmNRZWFWVkljS0c1NEhSQUE3amMzR180MnFMYlBBMzQ2UEc1RHpxUGtfVEduSi1uOFlFaTlsWHNnSTQxbWtNb0otQ2RTMVpIUkY5ZWhlSQ?oc=5",
-          "region": "national"
         }
       ],
       "error": null
@@ -267,6 +246,13 @@
           "region": "national"
         },
         {
+          "title": "지방의회법 조속 제정 촉구 건의안 채택",
+          "source": "울산신문",
+          "date": "2026.12.20.(일) 20:10",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE14aDNJQjdZMWVhdlJ3azR1NmFJWnZIZUw3bm1jd2xaSGVEMXViS2ZXVjNlVmt5LWxPaFp1SWV0N3VNdlpjVUNuUklkaWZTYnE2VTg5dEZhZzdUMW8tMFFBNzVkbXI0RzVQclUtZHNB0gFyQVVfeXFMTjhlSnNGQVo1S3I2emZwSWdTZWlXQ1Z0VUVQUFRNMnF1WHJTWFE3eXNROThWc09xSmZsckRGVkw4aTFyQWNGdm5YUzJLU3VreVhTWlNuTmtWNHRlU19QNENfcUJ2NXVSSzNrR0JDbHBjQWdB?oc=5",
+          "region": "national"
+        },
+        {
           "title": "신협, 백혈병소아암협회에 헌혈증서 1500매·후원금 500만 원 전달",
           "source": "국제뉴스",
           "date": "2026.12.20.(일) 19:05",
@@ -288,17 +274,17 @@
           "region": "national"
         },
         {
+          "title": "서구새마을회 ‘생명 나눔 사랑의 헌혈’ 실시",
+          "source": "대구광역일보",
+          "date": "2026.12.20.(일) 15:19",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1jazN4YUlmbkRHM0poV3dKMk9HaEpPWFJ2X0ZmaFJHRHFQQ1dZdVFDTjdrYU1zOWJCRDBJRjVHVkktb2pDb0x3R3QtRGNGSXVjUXlMTTBYSmc?oc=5",
+          "region": "national"
+        },
+        {
           "title": "제주도민 안전활동 참여 증가·생활안전사고 구급 감소",
           "source": "삼다일보",
           "date": "2026.12.20.(일) 14:42",
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBLcGtwX3BjT204SlB4dXQ4ZUZQblBqeExiX05LNUdVMVlsLUpNUnlyNU9rOTJVU29pQkVDd0UyeHBfalZUYmIzZlhCZkhOZUNZdHJDN19mNVZ5ZnhXQ3V5UGtVazNNRkxTajRBcNIBcEFVX3lxTE5hdXcyMHUzYTJwbTJ3UEtGLVVRVFVLWUhrWE1zU1lUbVF0aGJjakdhcTAxMy04NDZtbmFQSW15RmNNM0paQ0dUMXdleU4tang2ZmJVQUxzQmU0QnhRdnpJRnZzd1lsNVV3U3RIUlpFdW0?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "시흥시 군자동, 주민과 함께 심폐소생술·화재 안전 교육 실시",
-          "source": "비전21뉴스",
-          "date": "2026.12.20.(일) 14:30",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBwMTVIVThNTUhraGUwZml1Y250d1VrSmNFY2NzQlU1ekFBbnhJQWlnTnpvVWNyTThncGFkaVdzZ2llUXotVDBqNEZPZk9oVmlHRk56dVJYaW1HVzZxaXhEcQ?oc=5",
           "region": "national"
         },
         {
@@ -432,13 +418,6 @@
           "source": "문화매일신문",
           "date": "2026.12.18.(금) 17:48",
           "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBFTWpobTc1SVlqcmpXUmJLalF2dzJ4OUZ5ZUVoRzN6NGptbWtFelEtTG9MVXFXcFgtQlZFT3ZsTGN1RWxrbWFEQVl3?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "남구의회 제282회 제2차 정례회 폐회...올해 의사일정 마무리",
-          "source": "문화매일신문",
-          "date": "2026.12.18.(금) 17:46",
-          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBEVjd0VmRKdXBncU56dnN3R0hwTlBWWU1teVdQX20wNTB4LVBCeV9xWkU2T3ZxZWRFci04ZXRKc3gyZVhYUDVEQXVB?oc=5",
           "region": "national"
         },
         {
