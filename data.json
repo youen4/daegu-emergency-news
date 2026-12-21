@@ -1,9 +1,16 @@
 {
-  "generatedAt": "2026-12-20T19:23:13.690479+00:00",
+  "generatedAt": "2026-12-21T00:28:38.925249+00:00",
   "categories": {
     "emergency_general": {
       "label": "응급의료 일반",
       "items": [
+        {
+          "title": "분당제생병원, 3년 연속 응급의료기관평가 A등급",
+          "source": "메드월드뉴스",
+          "date": "2026.12.21.(월) 08:56",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1YMEIxcFotbDNtYWRKZVJFZElVNTVTa3dvXzZxVFpLbkdUZ0NLN245UXo1SWdaN0F1ai0xVHYtcExUX0FSY2JrdzBZOVlrYm9tenlXSTNsQnJqTXhud2xuMmd3alZQaW02TnQxMA?oc=5",
+          "region": "national"
+        },
         {
           "title": "울진군의료원, 응급의료기관 평가 최우수 A등급",
           "source": "경북매일",
@@ -211,28 +218,13 @@
           "date": "2026.12.18.(금) 10:08",
           "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE95ZGsyMjk1aXYyRFAweXZYX2lTU0VVMF9qMW5HUDgxZzZLZ1RIdW5mRUk1NTdfZ3ZyUmZkOGFqeHhBcXEzNnRFZnl3QUtPV0UxcWlqMjhKd01DYVh0TlQyMGtsOWJJOVhyeUYzNTFXZlZhQQ?oc=5",
           "region": "national"
-        },
-        {
-          "title": "담양군, 재난응급대응훈련 유공 기관 표창 수상",
-          "source": "https://www.theleader.co.kr/",
-          "date": "2026.12.18.(금) 07:51",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBkLUw4M2N3VFNwclhmZTBlNkk1YnBWd1pSbXdjWUFUQTZQcmJzb0FSQjFmQkltSUVwT2ZHbl94RXVFNFViSmw1dTA1Qk10Y196SXhDRFVtbEdNMXVFSVFseDZ0b2hyNmNDd0ljZ3VB?oc=5",
-          "region": "national"
         }
       ],
       "error": null
     },
     "pediatric": {
       "label": "소아응급의료",
-      "items": [
-        {
-          "title": "[이슈 타임라인] 소아응급실 압수수색 한 달…\"아이들 갈 곳이 없습니다\"",
-          "source": "MEDI:GATE NEWS",
-          "date": "2026.12.18.(금) 06:09",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8tVkdQQWw0VkhfTHhPYXByNHcwVDdiTWExNGxMbGd6eXJxLUY1NmlfY3dFem1ldDdmSHFWMmxQSnN5Z1BicThYckc1OFQwaWhsNGZ3Y3lsUWpJRlZ0T2J3ZUZjVQ?oc=5",
-          "region": "national"
-        }
-      ],
+      "items": [],
       "error": null
     },
     "etc_misc": {
@@ -271,13 +263,6 @@
           "source": "경남일보",
           "date": "2026.12.20.(일) 15:52",
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA5MGZFYVp5OFktdXhOR19jWkRQb3RLRjltcXFSSlZIa3dkMm85dDBiUDdRaWNweVZUMHBCMDZXbHdYOVpybFJRR3c3cUVfMEE1UjVXZnhnbUhmOUFXMzN0d1FpQnpqYm5iek9V?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "서구새마을회 ‘생명 나눔 사랑의 헌혈’ 실시",
-          "source": "대구광역일보",
-          "date": "2026.12.20.(일) 15:19",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1jazN4YUlmbkRHM0poV3dKMk9HaEpPWFJ2X0ZmaFJHRHFQQ1dZdVFDTjdrYU1zOWJCRDBJRjVHVkktb2pDb0x3R3QtRGNGSXVjUXlMTTBYSmc?oc=5",
           "region": "national"
         },
         {
@@ -411,6 +396,13 @@
           "source": "인천일보",
           "date": "2026.12.18.(금) 17:50",
           "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE96ajktMVZxUTEtdkpiaVRUS210ei1SRUIycFY2cGVCWFRyNXlYNG1XZWpsd0ZFaUYtai1tZHJMRXJZUVBlQ09BZkJORWkzbnpDV2VDSXExVy1jM3gwUHhVSzNTQXhhNEJZcEwySHBjZFk?oc=5",
+          "region": "national"
+        },
+        {
+          "title": "신협, 백혈병·소아암 환우 치료 지원…14년간 헌혈증서 2만3700매 기부",
+          "source": "시사캐스트",
+          "date": "2026.12.18.(금) 17:49",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1jem5YMHRVbDBDbXNMN0REWERnUy1sY2J1YWlrSlJ6M3lQcE5BWndhYmhYcVItX2NnTkp3UzYzVmFsN1VaY1NVeDVFOTBwekxDUmVrZnZBa1FvLUpsUlVybElhNmJRZVJw?oc=5",
           "region": "national"
         },
         {
