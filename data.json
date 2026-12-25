@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T10:45:20.635212+00:00",
+  "generatedAt": "2026-12-25T18:48:08.337247+00:00",
   "categories": {
     "emergency_general": {
       "label": "응급의료 일반",
@@ -15,7 +15,7 @@
           "title": "오재훈 교수, 서울특별시장 표창…응급의료 발전 기여",
           "source": "병원신문",
           "date": "2026.12.25.(금) 04:47",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBvazREeTJnbVVUUl91YVdJaGFEeklwM0NGSmV3OTJKZEZKOGZvSVdaTWhmUnZNdGRaWWZLMTVpNHR4UTAxU0liZ0ViYUtCYlpWNkJ0MWR0OF9LZ0t4TDRLYWN5VzM2c2Vw?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ESlBSQXc4UUhtWUwtc2JwRlBpdFRjNFlJNVpEUzJPaEVZdE1yTEluSmIwM21iSzQ2YmNuYVl2aWpvYjUzOXRCdzhHVmg4d0Z6Q1BuUWptcFhtVU9fdEpSM1pNaS1qTE5kR2c?oc=5",
           "region": "national"
         },
         {
@@ -156,6 +156,13 @@
       "label": "재난의료",
       "items": [
         {
+          "title": "오재훈 교수, 서울특별시장 표창…응급의료 발전 기여",
+          "source": "병원신문",
+          "date": "2026.12.25.(금) 04:47",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBvazREeTJnbVVUUl91YVdJaGFEeklwM0NGSmV3OTJKZEZKOGZvSVdaTWhmUnZNdGRaWWZLMTVpNHR4UTAxU0liZ0ViYUtCYlpWNkJ0MWR0OF9LZ0t4TDRLYWN5VzM2c2Vw?oc=5",
+          "region": "national"
+        },
+        {
           "title": "스포츠닥터스, 네팔 피해지역 의료지원 긴급 모금",
           "source": "약업닷컴",
           "date": "2026.12.25.(금) 00:13",
@@ -177,13 +184,6 @@
           "region": "national"
         },
         {
-          "title": "한양대병원 오재훈 교수, 서울특별시장 표창 수상",
-          "source": "메드월드뉴스",
-          "date": "2026.12.24.(목) 11:43",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5IMlIyMWFNaGgzRXRta3ljZkVWZW9qNjYyeVE3dGJTMG5JNXFrRGw5aXM4Y084X1FyaEpKWE1hV3ZXOTM2U3NTd0tMSUpYaDhBaldHbVlxNFhMZ0xXbS1DM21ycTI5NTMwaHpOdQ?oc=5",
-          "region": "national"
-        },
-        {
           "title": "서울시, '曺탄핵규탄' 대학생 총궐기에 서강대교 안전 점검",
           "source": "뉴시스",
           "date": "2026.12.23.(수) 19:36",
@@ -195,13 +195,6 @@
           "source": "연합뉴스",
           "date": "2026.12.23.(수) 18:12",
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9BQ3FibC1ubEp0VTlNZnl0SWdENVYwNjExTENRYUVRT1hNRnlVOTRpLW5Kd0xzc2ZGVnhqbUpfOVdCWGZac3lzY0NrSU55WmhMc3A2clNwU0VFTjTSAWBBVV95cUxNR3ZrR2FLTDl3dFF4S2tiaEpQWHQtenlyREdrMElab2YtT0NCTmNDOG55MEZhcjFHRTYyb0Z2YWl6SzBUUld5NkwtUDItczRSQW9HWThMc2FQd2VvLTVXZTQ?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "영광보건소, 2026년 보건의료 분야 기관표창 5개 휩쓸어",
-          "source": "https://www.theleader.co.kr/",
-          "date": "2026.12.22.(화) 20:14",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5HYkRXeGJ6a2ltZ0JXcWc5SE1aZXRYRlUtQ3RnZ2Y0dWVEaGdrUDVUY3ZLaUs1bW1TTmtWLWdPY1p5eHM5YTVBcS1XMnNzWGFKcVdzUHRnLXhlYnY2R2pGZE1XYkNFekt0bDV1UHJ3?oc=5",
           "region": "national"
         }
       ],
@@ -237,6 +230,20 @@
     "etc_misc": {
       "label": "기타",
       "items": [
+        {
+          "title": "테크컴 보험은 생명을 구하기 위한 수천 건의 헌혈을 '지원'합니다.",
+          "source": "Vietnam.vn",
+          "date": "2026.12.25.(금) 20:45",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNc212Nm1tSTZDdlNmeGpFR2w5UkZLeUk1b2N4ZzlEbHZrTzJtVXphc1c3N19WS0RKQnd6TmROYWlCUW9RVmhxcEdZX3p6OUgxZEdadi1lQ3UwYTdrd3BURHpWWXlzcGZVVGlEUVFXaVRmVGVtRlNTRHRhcnA3ZUZndmZGTFotN2V4a2V2eWZOMFEyUQ?oc=5",
+          "region": "national"
+        },
+        {
+          "title": "\"이보다 더 큰 성탄절 선물은 없다\"…쓰러진 버스기사 살린 남성 정체",
+          "source": "위키트리",
+          "date": "2026.12.25.(금) 20:19",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE04M3FlZkdoY190SFJESTJ4V3FiWDBrelluYlhhNTZIZmhKQmNJSWRVLXFrV2lONGtPZk40d3ZkcG5TdWQxMzRXUF9Zb3FSVmN6UkJUY3dB?oc=5",
+          "region": "national"
+        },
         {
           "title": "약 37만 단위의 혈액이 기증되었고, 이러한 선행이 수도에서 아름다운 문화적 전통으로 변모하는 여정이 펼쳐졌습니다.",
           "source": "Vietnam.vn",
@@ -280,17 +287,17 @@
           "region": "national"
         },
         {
+          "title": "충남소방본부 119종합상황실, 영상통화로 심정지 환자 응급처치 지도",
+          "source": "뉴스미터",
+          "date": "2026.12.24.(목) 19:09",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA0WEJOaDV0cnlZdzg1SVEwM0U0WWxGT0Q3WmNqbWN1RzZkd0FTTnI2NWRUZVFibVVlTzd2VEE4X2c0b0hMOGlDY2JZV2NIR2l2?oc=5",
+          "region": "national"
+        },
+        {
           "title": "\"성탄절 안전사고 없도록\", 현장 안전관리 총력",
           "source": "서울Pn",
           "date": "2026.12.24.(목) 18:04",
           "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE83NVlCS3hualctTnB6dGx0ZE5MREdsWWdkOUVoYV94TFFXbmxPRXpuaTk5US1iUkRfdjFyLWdCRXpNVXpuLWtRXzJyQzhzVFBEa3gxVkx6UlM3NHc2U3NITzln?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "“헌혈로 이어진 장학금 1,900만 원”…충북교육청, 연말에도 생명 나눴다",
-          "source": "한국인터넷뉴스",
-          "date": "2026.12.24.(목) 17:16",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9lTklKb19ZSGFwMGJCcnBxMlJNLWZ3Z0ZqTVJ4T1E1T0dyWXVvZWpGMDZVTWpqa1pBa2pGZW9vdlVOX0FvRVVhYVBKQ24tdDdoNEdvUF9pOU1LaUdRNWphQk9mWjNjNmtvdXfSAW5BVV95cUxNQ3NQTy02LTNWM2pxVzVEbW01cGFOUVRRb19wanBEWGJmQy10NEc2ei1KNndfUnI0ZXFfYko5aGJ4bWN4aDJkR2FVcEo0SDBHOHQtM20yZWh0RFZYak9yNTh5bk9hVS1zbnEtWTR1QQ?oc=5",
           "region": "national"
         },
         {
@@ -319,6 +326,13 @@
           "source": "Vietnam.vn",
           "date": "2026.12.24.(목) 15:23",
           "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQT3lMX2dtQi03bWRlM21oTFVUWHJpQy11bnFHbFgySmZDeWN0TXg1Sm5qZjhCZThtcXFnMk9ud3l2S3ZGT05ncFhxYjlPQ1hfSnpQRjBiNVdmUEUycFdDaFpIUTJnakhsb2VWaHlyam8xN2tRdEZVYzZVTUJBQkhrRTRKWWMwQQ?oc=5",
+          "region": "national"
+        },
+        {
+          "title": "충북교육청, 연말 '사랑의 헌혈' 생명나눔 동참",
+          "source": "BBS불교방송",
+          "date": "2026.12.24.(목) 15:21",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAyd3NrdlZtbkVZYXgxM0FtekR2NU13WUFpWEhSZngwV010ckZsUklhMEx4aHJ6c0xwVlJpejFmUGFJN1loNjQ4QXlLZWdad1pLZnd5V1BtM25LR1BBWU5VVzFmcVhPTlpheGdB?oc=5",
           "region": "national"
         },
         {
@@ -392,13 +406,6 @@
           "region": "national"
         },
         {
-          "title": "횡성소방서, 스키장으로 찾아가는 심폐소생술 교육",
-          "source": "세이프투데이",
-          "date": "2026.12.24.(목) 10:58",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5FR3R5bmxqZHd1dkJrNDU4LXJDRU9BNlZ0d1pWS3BBY0R3ajVsdTVTVXctRUlaUWwxck90NmZXc3BKQUp4dWFybnpLLVZVS0RHSlZtV3p4bjhGaHN6ZWhDVzRZdXloR296WlHSAW5BVV95cUxNS0hCQS1ZcXlJVUltU3ZFTWh4UDFKcjVmci1CWjV1azNVV0JyM0dJcERGQ040MXlXY2w5UzlXRm9aLTlxTjRLZUU0X2xKZmZYUTM3dHExREFQMDRhMlo2SGZuemVHMF82cmZERV8xUQ?oc=5",
-          "region": "national"
-        },
-        {
           "title": "충북교육청, 사랑의 헌혈 행사",
           "source": "충북메이커스",
           "date": "2026.12.24.(목) 10:31",
@@ -427,24 +434,10 @@
           "region": "national"
         },
         {
-          "title": "헌혈증서 150장 기증, 태권도진흥재단 사랑 실천",
-          "source": "WTN 월드태권도뉴스",
-          "date": "2026.12.24.(목) 09:18",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8zUHpnSUg5elBvc1NwRG5ua1BMSEVxRkZjaWhFdlJ6aU4zUHJZWVJGd0xGQnB4U1VCZzMxN2RKWE1lampsSGNJSm1SOHV3NV9QNXdxUDd3VnhhY3c5R0hnLW50QVVJck9qbXp1UtIBcEFVX3lxTE82UFlKR2VlczdFdWRoOW83T3NUem1pU2oyNFdLUVp2Q3lMUVIzc2ZzMGZNYUhzVk8yc2xSaTZTb2RtQ2RnUkFzTnh4RHJVLUQ2eTlqQnBWcTR6YjJqR0VFNHlSSDZpVHF2TEZIelBMWE4?oc=5",
-          "region": "national"
-        },
-        {
           "title": "119 영상통화로 심폐소생술…쓰러진 배달기사 심장 다시 뛰었다",
           "source": "연합뉴스",
           "date": "2026.12.24.(목) 09:03",
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE02REppbVV2RU5oRVBqemV3SnYzUjJPaUZnbnJkLW1vNW81QTl0dkRtbVExN2NJOTdZSjVPSlI3cE1GV1A4Rkxpd0lwaDB2cGFob2VYR2dnZ3NvemPSAWBBVV95cUxQZDdDdThTdC1TMjlBd19xTVZXeS00YnVUUjU5aEJ4c2V3dktGYjcyMUxrNGFtMnlYT2lXUl9NWmxDNlRTUGlmMldIOEduOXhQcHlRSDVicVp0UDZFVUY4TFI?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "강서구, '기부 키오스크' 본격 가동… 일상 속 소액기부 문화 확산 시동",
-          "source": "피디언뉴스",
-          "date": "2026.12.24.(목) 08:10",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1LVW9ZV25xYlRETlBQN3lFNy1zMENWMDc2cTNIZHRTdmNMREpaYk5QbTE1Q0dzdWFibEpmMDJLY2Ywa2pqSHU1ai1TUW16NlB4djZ0WlBEdG5neVNy?oc=5",
           "region": "national"
         }
       ],
