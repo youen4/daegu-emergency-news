@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T17:43:40.429365+00:00",
+  "generatedAt": "2026-12-26T21:59:55.561550+00:00",
   "categories": {
     "emergency_general": {
       "label": "응급의료 일반",
@@ -40,25 +40,11 @@
           "region": "national"
         },
         {
-          "title": "평택 종합병원 PMC박병원 응급의료기관 ‘A등급’",
-          "source": "약업닷컴",
-          "date": "2026.12.24.(목) 19:16",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQR1F6TXIta0lJcWhmZ2VJeHFpdEVjZkJUWkVTZ21ZR3JicVRoOWVVU3hWRk5Td2VkbnBCbk42d0xJakdXLUd4SU51c25kbjNXRnYyLWw2X2dhOEx5TF9CbmVLLVZKOUZGRE5nYXVPQk5BU3dBanBGXzQyN25pa281NG1TN3o5V3pWeWdReENVdDh2eTFvZVIySjFEZGoxVE85STFBYWNRZU5NdFlZVTNaWGpPZzJhc240dmdLQw?oc=5",
-          "region": "national"
-        },
-        {
           "title": "대구 권역응급의료센터, 3곳으로 확대",
           "source": "KBS 뉴스",
           "date": "2026.12.24.(목) 19:13",
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA2Vl9QdEVHSWFZS1YzSTZWcC1ab3ZodHNmaTdxYjF6QW1RUl9YQ1cxaTRGUnRiLVBxNHhtYnhvTzk2R25ySUYwTGZDUVdiT0FfczJHb1lLb1FHVGZ6N2xPUGNLcndSRkMxejFOYU9B?oc=5",
           "region": "daegu"
-        },
-        {
-          "title": "단국대의과대학부속병원, 권역정신응급의료센터 지정‥전국 총 14개소",
-          "source": "에이블뉴스",
-          "date": "2026.12.24.(목) 17:44",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5RcS1sQkNXU3cwRnNmT0xEcGprVWV5cUhCbGNlTTdtUF9vMk84YmZWM0NBbk5taUFIOTBidFNHbzMyT0F6dDNCMUFzd1lDNWZFSEc3UGJnS016ZTRNcktROXBKQ3hpNXRacVA1NWN30gFyQVVfeXFMTU5XZXJ0YmEzZm1xYWNKNUtZM3RIT292Y0xxVGlzZFdISDJpMXJ0bXNoeFBUVEtldnlsYlpEOEllWmVLMGtSR25qd0tHQ1ZOV25USVZ2ZnRBMmlXR1Z0dHYtXzdEOF9EZkpFeHVvM1hOTTRR?oc=5",
-          "region": "national"
         },
         {
           "title": "일반경제신문 국민매일",
@@ -110,10 +96,17 @@
           "region": "national"
         },
         {
+          "title": "전북소방, 내년 1월 전국 시·도 소방본부 최초 119구급과 신설",
+          "source": "세이프투데이",
+          "date": "2026.12.24.(목) 13:02",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1nYmowem1uQnJzRzRncEloRmFMeVlGUVdzbGNiY3JoSHFnX0s0SEZTYWxyb19VaHZTZDhIUl9hLVdqOW9pa2ZDeG0zQTFES3RteHpVNExjN1JFY1MyMTZKWTAyTnoyLTRpdzln0gFuQVVfeXFMTlJjMWstYUphbUxMN3B1MnNoQ3UyRG5kNDJCOWd5aTRjblIwV2VjNG51VmFldWQ0TEVKYk1HNE1CM1FCY2VTOWJVOHhlVWs1dUVWSmNIVW9IZmNMandoNm4tNDZCbXo4WkpHRVZHb1E?oc=5",
+          "region": "national"
+        },
+        {
           "title": "한양대병원 오재훈 교수, 서울특별시장 표창 수상",
           "source": "메드월드뉴스",
           "date": "2026.12.24.(목) 11:43",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5xVkM5dmpkVkljQzY1X2EwdExveE9rcFpsRUN6cnFkUE1lVDB3YkhPUzBzZG9rRWFWLXZGLVEtRHBmS0J3X09HWUNlbWxqNjdIbnN0ZnpCekJKRFZVZnlWakl4SDVXYU5HVXhfbU5B?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBubVJ4MTBvazEtamtadXpGcTN3LVZWTmh2Rjl4Q0RlYlJqNVQyUGhXenROQjQyU2NtaTYyeWl4MlFlbW1jM2ltQ3dpTW02Y3hpMWJPT25pdlVvbjR2S0ticXBDLWYzeFk?oc=5",
           "region": "national"
         },
         {
@@ -142,6 +135,13 @@
           "source": "연합뉴스",
           "date": "2026.12.24.(목) 10:09",
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9seUZSSXJEWVlpSFJQSVdvbGJJZk11UENBOThBTDBvTkZ6YnNnemJWYzV1dTJZMEYwX0JpSHp4cHNQcEZXRzVIUUVxMGNRRUpZZXU4NUVCenZIa3fSAWBBVV95cUxNTmpvVXNVaXFQMXhIRy10Q09ZcG9xcERUS0dIRkthTDZZU245RFNzbHV0cTRKTDlmQTFsYUp6SHByRjhmV2FYSFhVQnNrMUVacE04dDV6ckRYRldiRHR6TGg?oc=5",
+          "region": "national"
+        },
+        {
+          "title": "서남병원, 응급의료기관 평가 3회 연속 A등급",
+          "source": "후생신보",
+          "date": "2026.12.24.(목) 09:31",
+          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE50dG1HX05adUhWdzRadksyS1pHUjhiN1Jsd0Fyamt4OXFjRmg3N3FpYm9KSTVVNDhTWkpRcE00cFFJblYy?oc=5",
           "region": "national"
         }
       ],
@@ -199,9 +199,9 @@
         },
         {
           "title": "한양대병원 오재훈 교수, 서울특별시장 표창 수상",
-          "source": "메드월드뉴스",
-          "date": "2026.12.24.(목) 11:43",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5IMlIyMWFNaGgzRXRta3ljZkVWZW9qNjYyeVE3dGJTMG5JNXFrRGw5aXM4Y084X1FyaEpKWE1hV3ZXOTM2U3NTd0tMSUpYaDhBaldHbVlxNFhMZ0xXbS1DM21ycTI5NTMwaHpOdQ?oc=5",
+          "source": "안티에이징뉴스",
+          "date": "2026.12.24.(목) 13:07",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE93cHkxRk42X1pubmp3ZUpGR1lxTEJuQlpXR2lWc094cnhTRmFMakZQZC13YWF6Q3dnazBvSFBPQVpvOG1TZFhNLW9fR09TWXEtMjQ4QVJXQ24?oc=5",
           "region": "national"
         }
       ],
@@ -289,7 +289,7 @@
           "title": "나눔적십자봉사회, 생명을 살리는 ‘사랑의 헌혈 캠페인’ 전개",
           "source": "뉴스N제주",
           "date": "2026.12.26.(토) 10:09",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ZaU84QXktek9MZ0kwb003WWVaZkVKVTJkbXVfallETGRDMUtFbzIzT1MtSkJ1SzN1bDNINE1sOWRJQzczZWdBUW9hRmlSZTFFNjYzQVlVMVFGSEpxem5Ya0pjQXRJUEhyRFhDbw?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBBWkdwTGduWk5yLVUwZERwZnNPUHJmUzhVNmpxTzRQUVVCRnFpcWtxSzVNR3QtQ3EtemhOOE9VQWZfU1JwVmdKa3N2ZHdycktBNERoczFGdXh5OE0tXzhjcFFxbk9neTA?oc=5",
           "region": "national"
         },
         {
