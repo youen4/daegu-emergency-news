@@ -1,9 +1,16 @@
 {
-  "generatedAt": "2026-12-25T18:48:08.337247+00:00",
+  "generatedAt": "2026-12-26T01:17:29.049960+00:00",
   "categories": {
     "emergency_general": {
       "label": "응급의료 일반",
       "items": [
+        {
+          "title": "[수상] 오재훈 교수, ‘응급의료’ 발전 ‘서울특별시장 표창’ 수상",
+          "source": "재활뉴스",
+          "date": "2026.12.26.(토) 05:30",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5kTjlKQnhqZ0h2aUQzNDN5U01oYUxWX1UzNnNrRVBycDl6QTFmUHFNZmtvUkpEYVcyaUt4VHN0MUtmMVBEbWpNcUdsd3B4RTJRQ3AxdUoxZC1ITTB0TkJCMk9nTjQ5dUh0MnF3?oc=5",
+          "region": "national"
+        },
         {
           "title": "분당제생병원, 3년 연속 응급의료기관평가 A등급 받아",
           "source": "분당신문",
@@ -26,6 +33,13 @@
           "region": "national"
         },
         {
+          "title": "서울시립 서남병원, 응급의료기관 평가 최우수 ‘A등급’ 획득",
+          "source": "병원신문",
+          "date": "2026.12.24.(목) 20:47",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE82bEdyMWMyLXpjZUhvZkt4WmRhMlM0NVJLZmJocFBSYzV5UlpDa1VMNFN1azVuTmVpa01SektnLWZQTEFfWHpDRGVBWndBVUxuazE0MlRKZ0Q5TkRvbDktV2pXOE9LdW1vN1E?oc=5",
+          "region": "national"
+        },
+        {
           "title": "서남병원, 응급의료 평가 3년 연속 A등급…내년 지역응급의료센터 도전",
           "source": "헬스경향",
           "date": "2026.12.24.(목) 20:15",
@@ -37,6 +51,13 @@
           "source": "KBS 뉴스",
           "date": "2026.12.24.(목) 19:13",
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA2Vl9QdEVHSWFZS1YzSTZWcC1ab3ZodHNmaTdxYjF6QW1RUl9YQ1cxaTRGUnRiLVBxNHhtYnhvTzk2R25ySUYwTGZDUVdiT0FfczJHb1lLb1FHVGZ6N2xPUGNLcndSRkMxejFOYU9B?oc=5",
+          "region": "daegu"
+        },
+        {
+          "title": "대구가톨릭대병원, 6회 연속 상급종합병원 지정",
+          "source": "메디포뉴스",
+          "date": "2026.12.24.(목) 17:01",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE40YjQ2b0o4UTVyOF9TeUk0WTItS3pmeExWRTVjckdNQ2VoLUFqV253THFyRUZxTEhrUV93M3RoQmxzU3FweG1kNG53Mnl1NUp5a3otTndPcWI5WG1DemtDTTVVSlg?oc=5",
           "region": "daegu"
         },
         {
@@ -82,6 +103,13 @@
           "region": "national"
         },
         {
+          "title": "단국대병원, 상급종합병원 6회 연속 지정",
+          "source": "메디포뉴스",
+          "date": "2026.12.24.(목) 10:12",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE91VExDaEY0OE50dmY4UEZBR3Npd1ZzSm52STFzcmRpNWhKS1FoUkZBc0lmcFRvX1lpdGpXQjd2UlBHejQ3UUFsQkxRMXRxRTZjQmZhUHV3TFRUWFZJV2hiaFQ0a2Y?oc=5",
+          "region": "national"
+        },
+        {
           "title": "단국대병원, 상급종합병원 6회 연속 지정…충남 유일",
           "source": "연합뉴스",
           "date": "2026.12.24.(목) 10:09",
@@ -115,34 +143,6 @@
           "date": "2026.12.23.(수) 14:41",
           "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ZMi1kNmVyWUdFYzg2Y1k3M01QdGVMOVpxY2ZtckFzN0R4UGszcGd5TURtTUM2WlVZOGRsczVIY0RfODZrSkFVdkpvanY3Y1plazlJV0xsSW9SNllDd19PQ0IzLWVuaXlqSThMX2RWNC3SAXRBVV95cUxORWZ0Y2lJN2laUHl3Yi15b2xQV1d3aVhLWl80c0xmS2IxVS1QRU5CeXVhcFo3RXV0c0J3emVla1J6czJVOTNYRU51c2xvSTVEbXVpcFgtczVka1J3bnVPbWdaVUdqY3B4aTJPTTl2SXg3NHBHeA?oc=5",
           "region": "national"
-        },
-        {
-          "title": "건국대병원, 응급의료기관 평가서 3회 연속 최고 등급",
-          "source": "간호사신문",
-          "date": "2026.12.23.(수) 14:22",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBuR3piUGNNeV94U0FrS1p5Z0FHQUE1d3huajZxZnZwZnhnRjFQT055UDZkSEx0MnV3X2h3TkY4LXA0YV9wcjFrdnJVdFhpbXV6VzlBbUtvQ09hNUNic3YwVng3OEk0aFktb1RaZnZn?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "건국대병원, 응급의료기관 평가 최고 등급 A 획득",
-          "source": "라포르시안",
-          "date": "2026.12.23.(수) 13:55",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBHaGxEV1NjbWJIcW1Gc18tUG1oQ0JyYks4OTRsb3UtbTZnd1VzSVE5RkhxVlloamVNSUNMTzVMSkRNWVd6QW5zRFNVQmRYV2pObVBOMnU2WmhKaklMU0Juc0h0dmF4NHdhOEtpckxn?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "건국대병원, 응급의료 평가 ‘최고 A등급’ 획득",
-          "source": "헬스이슈앤뉴스",
-          "date": "2026.12.23.(수) 11:20",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBZeDUtcl9MN05sSndTdm9vamtrMTJ0c0tLMzVEUm1zSjJzRmRqSVFTZm8zY29mdmQ5YTY3d0hneEd0QlBNTkVIWXlOZXdsV2FTR3FGbXk0b29jbDFTN2dqWGxnUTNjY2N0?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "경기북부 권역외상센터, 보건복지부 장관 표창",
-          "source": "의협신문",
-          "date": "2026.12.23.(수) 10:21",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1uNzYxMi04eGs4UG44LW1UbVZ1anBudDc2RmpPZVlDZnNsZ1Q5dlNrNWFuOEtRV2UzTmZfQVhaRzN3MUh3Y0JEMVFHRXZTa09Vck1jS2xJQ3duTGE2U05YcTdoUUwzaWVkNUhyUXlIOXF6dw?oc=5",
-          "region": "national"
         }
       ],
       "error": null
@@ -156,10 +156,17 @@
       "label": "재난의료",
       "items": [
         {
+          "title": "[수상] 오재훈 교수, ‘응급의료’ 발전 ‘서울특별시장 표창’ 수상",
+          "source": "재활뉴스",
+          "date": "2026.12.26.(토) 05:30",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5kTjlKQnhqZ0h2aUQzNDN5U01oYUxWX1UzNnNrRVBycDl6QTFmUHFNZmtvUkpEYVcyaUt4VHN0MUtmMVBEbWpNcUdsd3B4RTJRQ3AxdUoxZC1ITTB0TkJCMk9nTjQ5dUh0MnF3?oc=5",
+          "region": "national"
+        },
+        {
           "title": "오재훈 교수, 서울특별시장 표창…응급의료 발전 기여",
           "source": "병원신문",
           "date": "2026.12.25.(금) 04:47",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBvazREeTJnbVVUUl91YVdJaGFEeklwM0NGSmV3OTJKZEZKOGZvSVdaTWhmUnZNdGRaWWZLMTVpNHR4UTAxU0liZ0ViYUtCYlpWNkJ0MWR0OF9LZ0t4TDRLYWN5VzM2c2Vw?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ESlBSQXc4UUhtWUwtc2JwRlBpdFRjNFlJNVpEUzJPaEVZdE1yTEluSmIwM21iSzQ2YmNuYVl2aWpvYjUzOXRCdzhHVmg4d0Z6Q1BuUWptcFhtVU9fdEpSM1pNaS1qTE5kR2c?oc=5",
           "region": "national"
         },
         {
@@ -174,13 +181,6 @@
           "source": "신아일보",
           "date": "2026.12.24.(목) 15:05",
           "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1IS1J0ZGw2ZFZxRVpqLS1oS0Y1dlhsbEJzdUFmSUlNWVU0Qy0wNWtrTGJHd0NEZVZxMHpxZWNUMzNYSF8zY2NqV2ZucFh0S3ZXOEU3U1RXRGxyMjFybWNoSXFpSEZvUS1XRjg0eHI3Wm0?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "한양대병원 오재훈 교수, ‘서울특별시장 표창’ 수상",
-          "source": "사이언스엠디뉴스",
-          "date": "2026.12.24.(목) 13:56",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE56bjV3UXVFR0ZRWDQ5WWRodzMyUHJqREhoS2RlR090bmxoVXNUSGF1NzNuX09raEd0LW9EdXY1ZTM1WWFSU0hUTmJDdVVTR2tQRUZISm5fdVNSdGc?oc=5",
           "region": "national"
         },
         {
@@ -231,6 +231,20 @@
       "label": "기타",
       "items": [
         {
+          "title": "나눔적십자봉사회, 생명을 살리는 ‘사랑의 헌혈 캠페인’ 전개",
+          "source": "뉴스N제주",
+          "date": "2026.12.26.(토) 10:09",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ZaU84QXktek9MZ0kwb003WWVaZkVKVTJkbXVfallETGRDMUtFbzIzT1MtSkJ1SzN1bDNINE1sOWRJQzczZWdBUW9hRmlSZTFFNjYzQVlVMVFGSEpxem5Ya0pjQXRJUEhyRFhDbw?oc=5",
+          "region": "national"
+        },
+        {
+          "title": "사람 살리는 심폐소생, 즐거운 놀이로 바뀌다",
+          "source": "캠페인 인사이트",
+          "date": "2026.12.26.(토) 08:00",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE92UWdlaml6UEpWZ09NQlAtMWtBS0x5LWptVDg4ZzV5WW5iel9qZms0QWRJMk85X1g2WHRfRzMtWnNnWk5ZbmpBa2JDX3Q0dDN4Z1pjMFVEdkdXeXZRYlFjYzdSLW5qWDFadjFSVzdReGtXSEZL?oc=5",
+          "region": "national"
+        },
+        {
           "title": "테크컴 보험은 생명을 구하기 위한 수천 건의 헌혈을 '지원'합니다.",
           "source": "Vietnam.vn",
           "date": "2026.12.25.(금) 20:45",
@@ -256,13 +270,6 @@
           "source": "연합뉴스",
           "date": "2026.12.25.(금) 17:01",
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBQZUJrRlRKVW42MklvQm13a3BMUy1VWjY3aXJ0X0R2TGpTNGtWSkxFaEtaRC1ObFlZaGhpcUloOFpVZDhVLTNLTHpyTFlQSkVBTGRCaVUwaThYQ0nSAWBBVV95cUxNMUtaMXpBRXpsWGFmd1BickhWTU1BTUFaWHpqLU1ncjlKRHNMTC1LTVJnMWFQVEJRQXZqWHhnalMzcEdlRmpSYjZaRWhWX1BRaWNzSl9pV3dhMHVEb0ZUb0Q?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "충북교육청, 겨울철 사랑의 헌혈로 생명나눔 실천",
-          "source": "경충일보",
-          "date": "2026.12.25.(금) 11:44",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5SYlViS1loN0h3SXJMaHZVclMzRlhrNHp0VUFlNk9TUkFrOG90aHFhZ3JnRVRGVnF4UkI5NGlfNmNreHZNN1MzWTU3amVBNzYwZDI1UHUtZUM?oc=5",
           "region": "national"
         },
         {
@@ -298,6 +305,13 @@
           "source": "서울Pn",
           "date": "2026.12.24.(목) 18:04",
           "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE83NVlCS3hualctTnB6dGx0ZE5MREdsWWdkOUVoYV94TFFXbmxPRXpuaTk5US1iUkRfdjFyLWdCRXpNVXpuLWtRXzJyQzhzVFBEa3gxVkx6UlM3NHc2U3NITzln?oc=5",
+          "region": "national"
+        },
+        {
+          "title": "“헌혈로 이어진 장학금 1,900만 원”…충북교육청, 연말에도 생명 나눴다",
+          "source": "한국인터넷뉴스",
+          "date": "2026.12.24.(목) 17:16",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9lTklKb19ZSGFwMGJCcnBxMlJNLWZ3Z0ZqTVJ4T1E1T0dyWXVvZWpGMDZVTWpqa1pBa2pGZW9vdlVOX0FvRVVhYVBKQ24tdDdoNEdvUF9pOU1LaUdRNWphQk9mWjNjNmtvdXfSAW5BVV95cUxNQ3NQTy02LTNWM2pxVzVEbW01cGFOUVRRb19wanBEWGJmQy10NEc2ei1KNndfUnI0ZXFfYko5aGJ4bWN4aDJkR2FVcEo0SDBHOHQtM20yZWh0RFZYak9yNTh5bk9hVS1zbnEtWTR1QQ?oc=5",
           "region": "national"
         },
         {
@@ -424,20 +438,6 @@
           "source": "소방방재신문",
           "date": "2026.12.24.(목) 10:00",
           "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9UN3lFLWFvclo0MmV3a0JDV1ZDU1V3c25VRkJzOU1vRElPcnN5M3VNSDlrSU9qaG5NM3dkRG04MDFIVnhjWGc?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "새벽 배송 중 심정지로 쓰러진 배달기사… 119 영상통화가 살렸다",
-          "source": "Chosunbiz",
-          "date": "2026.12.24.(목) 09:40",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbVpTU0laRVhWVjk3alprQ1N3SXJyUEQ2SmRiZHBORzZlM0xnSnRmdXhibnhCcHZqeW56ZWlFbDBMeFNnX1NoTFEtaFMteDVYamlCNDlvc1R5b0RfVDFwNEhPcG96LXVYU3hnVzJYU3pSQUlEUlc5NG8yMWwwSElkQVBjbkVtS1pvTVHSAZ4BQVVfeXFMTjBESHk4dktaMXhOUlVHU2FVRHhURUthNzl0cHBtNUg1NFBZWHRlWUFDak9pVHMxWmI3bDd4MkRjMEUxdWhFcExJSzNjZG01OXc3SXZiU3NnWk1xa1FjTmRvc3NsMVhUdUZNbjgxc1dld282WVpVZXJEUHZoMDF6MzdhanBxZlR1V1huOFVBbjhObVdjUFFhbFNNWW90Znc?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "119 영상통화로 심폐소생술…쓰러진 배달기사 심장 다시 뛰었다",
-          "source": "연합뉴스",
-          "date": "2026.12.24.(목) 09:03",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE02REppbVV2RU5oRVBqemV3SnYzUjJPaUZnbnJkLW1vNW81QTl0dkRtbVExN2NJOTdZSjVPSlI3cE1GV1A4Rkxpd0lwaDB2cGFob2VYR2dnZ3NvemPSAWBBVV95cUxQZDdDdThTdC1TMjlBd19xTVZXeS00YnVUUjU5aEJ4c2V3dktGYjcyMUxrNGFtMnlYT2lXUl9NWmxDNlRTUGlmMldIOEduOXhQcHlRSDVicVp0UDZFVUY4TFI?oc=5",
           "region": "national"
         }
       ],
