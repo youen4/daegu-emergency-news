@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T17:06:55.043551+00:00",
+  "generatedAt": "2026-12-30T23:44:12.277445+00:00",
   "categories": {
     "emergency_general": {
       "label": "응급의료 일반",
@@ -302,10 +302,10 @@
       "label": "소아응급의료",
       "items": [
         {
-          "title": "[의료계 10대뉴스③] 아주대병원 소아응급실 압수수색 논란",
-          "source": "청년의사",
-          "date": "2026.12.28.(월) 06:31",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9PZkxhZm02Z0hIT3VfVDdoWllmbzJNSmRGaVdIOXVpSGRyTlpwWHM1YXF1VzRxaXVoM2JUYjNvMjlPNkJIVDNodmtfZVAtajdtMDlaYWZ2Y2RlQm54bkQ1T1Uyemhxa0t2emo3QUxvSmPSAXRBVV95cUxPWkFWc0VyM1M5VGhlZ1FpRE1TZlhTQzBJRENidlg5NWpiMXdqZG1TX0JjVm9nOXgzUEUwc2ZVMXIwTzVDaDNfWDg5QTRiS2FweEZOSFFfd3RZdmxXeWlRX0VwTDdkSWJ5MTNjVUY4Wkp0a0ZYeQ?oc=5",
+          "title": "분만 53.7%·신생아 입원 35.9% 증가… 원광대병원 \"지역 필수의료 지원 절실\"",
+          "source": "전북금강일보",
+          "date": "2026.12.30.(수) 17:51",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSF9vNzd1UzlGX3BqbHRMVEpwZm5MZDRFUjFYY1p6Z2hybS1ieTJiWWh3VG5GV2J2bWdubHgxaUdEb2hsTjljU255ajlzYkRqb0NWb00ydl9QeHZOMFNIMy1WaFhCazFZZ0hCLUdHN1RPSXo1aWJ6LXBhbi1pZWRacnhBc28yZ3hmOWF5Q3RFdXYwZDJsQ055WWhaNlBSZ19oeU1JRkNneHpfY2tEd3lNUWNXVUpnbmxZNjJUREQzSy1pdw?oc=5",
           "region": "national"
         }
       ],
@@ -329,10 +329,31 @@
           "region": "national"
         },
         {
+          "title": "엔하이픈 성훈, 통일부장관상 수상...‘스포츠 홍보·헌혈 캠페인’ 공로",
+          "source": "EPN엔피나우",
+          "date": "2026.12.30.(수) 22:21",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAtQklnZFM0YUZnVmM1RDN2WnM3b0t3WE1RUjdZbVc0bS1aQU5iOFZpcDZGZmZSLXNpSE5aaUJqek9OQlJkQW9GYlE2VDlBSG9SaTRJYkpsUmR0bEV0QnNaNkk1b3A1dEhv0gFsQVVfeXFMT1d3aWNJTzlwcUgybnlORzNHSERFaUJsU05UWlFiUU9iX0c2dUxnbWp2b29ma01xWTJ2dHVTazR3Ukk5YXBjU08wVEdaMGoyd19OOXBiNEZrcTlRdGRmUi1UM2xwMVFDSm1LdE1O?oc=5",
+          "region": "national"
+        },
+        {
+          "title": "람동성은 2027년까지 자발적 헌혈 3만 1천 단위를 확보하는 것을 목표로 하고 있습니다.",
+          "source": "Vietnam.vn",
+          "date": "2026.12.30.(수) 20:31",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWlRmSXlIMTB6S3dKdTVwMmdBUW5ZTTRjU0JqUzlTdmE3ZmloTVdRSE8xNHhPSGtaT0JCSG4tZlN4U01VZVFNZXlNaFhVNUs2aTFQWnVvWFlTejE1U2M1MG10WGxVaExucDhnVFB5MzZBMV9Bblc0M1E5UUdkQm82LWFSdHp6UEVEOGpkRUxCNXFvdnB0Sk1GM2FXYkJLajg?oc=5",
+          "region": "national"
+        },
+        {
           "title": "엔하이픈 성훈, 통일부장관상 수상…스포츠·헌혈 캠페인 공로 인정",
           "source": "https://www.ppss.kr/",
           "date": "2026.12.30.(수) 19:00",
           "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAxQWdfT2Q2WXBIQm5pYUFBTmRXam1tem16YzU0eUMyQzMyZ0RaUXJ5ZzRxNl9GWU9zMThmbXcyNGZ3WmJQMkJlaTN1YURSQzBuZWV0cl9IYUFmSFFnd3RIWDhBcS0?oc=5",
+          "region": "national"
+        },
+        {
+          "title": "울진군, 1월 8일 새해 첫 단체헌혈",
+          "source": "울진21",
+          "date": "2026.12.30.(수) 18:32",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1GYTd3anYzLWt3ejVoaUdOX0I5WHhBQlBYcnVYbUt0RVRKYUVnY0ZGdXJmcGNkMmROZnY5RzRjTWU0QmwzWUFzT2lNN2NiMU5jTTFQbHZYVTFNZ0pWT3BJLUZ2NkI5RTMt?oc=5",
           "region": "national"
         },
         {
@@ -343,10 +364,10 @@
           "region": "national"
         },
         {
-          "title": "엔하이픈 성훈, '대한민국사회공헌대상' 통일부 장관상",
+          "title": "[제보] 갑자기 쓰러진 승객 살린 버스기사…침착한 응급처치 빛났다",
           "source": "연합뉴스",
-          "date": "2026.12.30.(수) 17:48",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9pWHJIRFNIalYtZTFacTRJRU53Sll3V1R4ZXV0MEpPRUdKazRfV3JHcmsxRkxxVkJKdUFqZERNWFpxTU5ESG5fYjJZcnZUWjhkUjdZVmpKMHdPMFHSAWBBVV95cUxOSGE3bUVENG84d1RUZ0ZDSFJVbWNRdHhvZFo2OTB5b0FYRUlVMDJxYm9OTzYzeHBRWjAxVUs1bFdocmRTbUJ6TDY1emhONTFvUkVRZ29VQ01MTkRHYks4eno?oc=5",
+          "date": "2026.12.30.(수) 17:30",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1VVExjaXVGbnBSQXJxZDBtTXlFRGpsbVk3QVBQU1pBVVFEdzBvekQxdG43X0w2V1ZTYk5UY0NYdVNnTUNRMTBiQmQ1NkVxMzdqdDQwT290RE12WjTSAWBBVV95cUxPWVRLLURzelMxVjQ1T215bzhhbWJjSncxd3pGaHhValBCNm5tYXpFaEJCZDdqNTBjSGljQms4c205SlR2Q2ltV0lVMzhFZ3p4blpyYkpsbmUwN2JPZEVPQ2g?oc=5",
           "region": "national"
         },
         {
@@ -357,17 +378,17 @@
           "region": "national"
         },
         {
+          "title": "엔하이픈 성훈, 통일부장관상 수상…K팝 스타의 선한 영향력",
+          "source": "매일경제",
+          "date": "2026.12.30.(수) 17:11",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE40aEVHWXpjRnl0Z3lZd1RnalZaZHFqWGFpcTZBQnJjTUNmTGtWdEE2TjNXRkUxc0I5UmxfcWtoelJGQ2tkd3c?oc=5",
+          "region": "national"
+        },
+        {
           "title": "엔하이픈 성훈, 통일부장관상 수상…스포츠·헌혈 캠페인으로 선한 영향력",
           "source": "뉴스핌",
           "date": "2026.12.30.(수) 17:07",
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9TSWtNTXNocnluNUpMZzRfUlpZVTJ5Q3Qwak1JRVUyMTZDV2g4d1pUVnZGdUd0RzRFdnRKYW1aSWpHOUxRNDNjMWktVThoZDdNTTJ4Y2ZkeDdaVTdE?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "다이호앙 면의 경찰관들은 지역사회를 위해 자발적인 헌혈에 적극적으로 참여하고 있습니다.",
-          "source": "Vietnam.vn",
-          "date": "2026.12.30.(수) 16:36",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcThEai1jVjBybmJ1eVVRNmR5SEtnVUpvelZEcVQ2SmtfTzUzNU1DdHNOaFFrdnlXZXBhVDdYRThTY3gxMjlmWUZXeHA3VldpX3pHU01aQzFpcVg2amROd0o1U2xPSzYweEs0VWhQVUwyOG83eEJCeEhLYURWTkIzRGY0YTNVdFhjUkMtT0dEN0lzcGQzX3FiVnIxWlFackE?oc=5",
           "region": "national"
         },
         {
@@ -413,6 +434,13 @@
           "region": "national"
         },
         {
+          "title": "집에서도 안심 못하는 안전사고…중증외상 환자 2019년 이후 최다",
+          "source": "데일리안",
+          "date": "2026.12.30.(수) 12:00",
+          "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQN21tNUIyeDcwZnZOZnJTZWZfUW1KTm82NkJWbFUtWUVzRHlUd3J6LXZJUGt2WWVwbmxWd21CcWk4SDlUYkUwYnFwTlBKa05iMmJZTDYzMk40bGtkYWY3RUk0cGlhWDZhTlVBZHBRUGdBbThzb3BtdXcxck1vdldtUHp1Q2dPbS1uLURPVi1zZ3F5azNyLTQ4UmlmdW5iTlZtckVob3JFZnZkay1kbFdJanVaWUlZaHhEZ2FrVWJVU3R1eDAtRzl2dXdvTGRvTWt4c3VmZ3NNRV95cmhJcndlQlA2TUNkVm9vWWNUMW1BNmlZTkxuSEhpakZNbU9KWUhsN2JPUlk4SnRKNWlOQ1ZHUFpIYW5jT2JpVlF4aTNjbFJRQkptd1RBaGJNcENCUQ?oc=5",
+          "region": "national"
+        },
+        {
           "title": "영하 출근길에 쓰러진 승객, 심폐소생술로 구한 서울 버스기사",
           "source": "연합뉴스",
           "date": "2026.12.30.(수) 11:02",
@@ -434,13 +462,6 @@
           "region": "national"
         },
         {
-          "title": "2026년 하이퐁 자발적 헌혈의 날을 맞아 자비로운 행동을 확산하고 모범을 보이는 책임을 다하고자 합니다.",
-          "source": "Vietnam.vn",
-          "date": "2026.12.30.(수) 10:36",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNOHE4Y003VXNOb09XQkZyZUJhWVNoWVlpazhnOWtfN3dja1RpZ1gwLWpYcXhPTUEtamJ6eU41XzkxMlhaN0V4VFd1Q3VIY0RYRWpRRHZEcEgtbHRkTWt4SDFtTUJ1RTVwRjlFVFBVUElsME5Jc25BZ2JReWRNUnJuSWI1SGRZWmFUd1p0SzB4QWdWai1sb3NxdWZ2OHFMTHpiQmtvc195MmRnUkVkeWppVTAxWWFwZTFRVmhMV3ZTS3RVZkEzTEhxRjdYd1VEblptZXc?oc=5",
-          "region": "national"
-        },
-        {
           "title": "[건설업계 동향] 한화 건설부문ㆍ부영그룹ㆍLH (12.30)",
           "source": "위클리오늘",
           "date": "2026.12.30.(수) 10:22",
@@ -452,13 +473,6 @@
           "source": "서울일보",
           "date": "2026.12.30.(수) 09:51",
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4ycTMwQmRRbWFTQ2pPMnNJclA1bnk4TGNvVHVDSmxyaHJmaHBBTklEMUk2TTNtRmRKczZMcGFQNjZFdDFsN3pVc3dKV3JwSTFEenhCc1Y4b3R0b1d0STFmWjk5OTBuTE03SmYw0gFvQVVfeXFMTVZYUGhxREtrU01uM0RJSmhNMVp3M2VoQURJZDZNaXA0QU02Vm55d0NCdnk0cWxBUXlvc2xoMmNqb1JyM19jMEJYVm1MZlZiTkFFc0YxYnZJQk0zRlp6bDdscUVjMXVENlEycVdzN3Z3?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "어린이 안전사고 관련 소비자 안전주의보 발령",
-          "source": "서울Pn",
-          "date": "2026.12.29.(화) 22:23",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5sRGZISVYxdnJjTjhHeW5Xd21NOWlfSTdGYUtYbWs4dTlSR0dsZzBxY3BOUTcyQUt0VXNzdk1OMFRSUG4welRvdW5aUXpqd2d3Rmw1c1dTcWZaMEpvRzg2aXlhRlpTZTAwVk1LOTlhcXlRTW5KeWNvZXdHZw?oc=5",
           "region": "national"
         },
         {
@@ -490,13 +504,6 @@
           "region": "national"
         },
         {
-          "title": "마포소방서, 지역아동센터 대상 찾아가는 소방안전교육 운영",
-          "source": "소방신문",
-          "date": "2026.12.29.(화) 17:41",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1aN0laT1FsSS1MdUdIcTBIdVRmcHAzbUVPdHZvY2d3cThhcHlvalpNMXo5M21xWXlPc2V2WVFxei1RblJRczZrZW5PSjZ4WVFWcjBucUpjSmlhbDczcGN6TTZLMy10X2F1Z0pJ?oc=5",
-          "region": "national"
-        },
-        {
           "title": "금천소방서, 시민 유공자에 하트 세이버 인증서 수여",
           "source": "소방방재신문",
           "date": "2026.12.29.(화) 16:41",
@@ -511,17 +518,10 @@
           "region": "national"
         },
         {
-          "title": "히엡탄 마을에서 열린 자발적 헌혈의 날 행사에서 숭고한 선행을 전파하고 있습니다.",
-          "source": "Vietnam.vn",
-          "date": "2026.12.29.(화) 15:44",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNa2Zlak0xNTFvbnA2RDZyb01KYXBwcWVienFVenNZTU0tSDNLdmUtMzl5dmx2UkRxUG5FN1VwZUdSUld1dDNwT0huV1VoOVJNQllLM1BPZExCQmF6UGVyelBwY3dsZktBdjVQX3NuWUlPQnFSSHFORHVsZm93dkNuazBYWGxaUngwcHRCWGt0Sk0tWVdIdF94ZjhvVVR2MGs?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "종로소방서, 서울관광재단 직원 대상 심폐소생술 교육 실시",
-          "source": "소방신문",
-          "date": "2026.12.29.(화) 15:21",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1XZVFFVXI4aWpFLW16bnB0d21XV0VISDhrSEJwWl9rSmlZZ28xV0xNNVRsS1RzNUJEZFVyWFZPWDNkSHlpN1VtMmRORmpYaFNES2RSRWJrRGNRY2RIM3BYMGtZay12cjRaMXJ3?oc=5",
+          "title": "마포소방서, 지역아동센터 대상 찾아가는 소방안전교육 운영",
+          "source": "소방방재신문",
+          "date": "2026.12.29.(화) 16:30",
+          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1aQ2hRV0hqVFZoRk9MSzFWQnY4N3RMVVlzTjhKYnlXN2s5N0p0NF9tTk1zVkN3RWxadkRFdDd3Rks5elJ6?oc=5",
           "region": "national"
         }
       ],
