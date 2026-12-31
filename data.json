@@ -1,9 +1,23 @@
 {
-  "generatedAt": "2026-12-30T23:44:12.277445+00:00",
+  "generatedAt": "2026-12-31T06:44:28.083213+00:00",
   "categories": {
     "emergency_general": {
       "label": "응급의료 일반",
       "items": [
+        {
+          "title": "대한의료법인연합회, ‘응급콜AI’ 공동구매 협약 체결",
+          "source": "병원신문",
+          "date": "2026.12.31.(목) 11:43",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE40bDhUek11aUxzRXRHVWZCckhJbTY5S3Jtdjhabl9yb01hekVBY25UOTJYa0dhUVJad1FaMV9lT1lvNTZoMVRwUmFtb09xTUVvX0xQN19TNFlUZk9EazVpNXo2bmVJSmg5emc?oc=5",
+          "region": "national"
+        },
+        {
+          "title": "의정부을지대병원, 응급의학과 교수 2명 영입…중증환자 진료 강화",
+          "source": "간호사신문",
+          "date": "2026.12.31.(목) 11:02",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAwSFQ5Q0pRZHcxYnhXY2U1eDVFU0lXdW9QZ2tCQ2N3V0ZreGRZdlNqUzFfdWsxTkxyRnV5cEU5WXR1TEFOalFZMWFJS1cwbzByU2ZkUF96MnBad2t6alNRTE9oN3BRZ3dyU1N1NjNn?oc=5",
+          "region": "national"
+        },
         {
           "title": "취약지 응급실 5곳 중 1곳 법정기준 미달…19곳 중 18곳 ‘인력’에 발목",
           "source": "https://www.medicalworldnews.co.kr/",
@@ -19,17 +33,10 @@
           "region": "national"
         },
         {
-          "title": "순천시, 성가롤로병원 권역응급의료센터 한시적 중단 안내",
-          "source": "내외뉴스통신",
-          "date": "2026.12.30.(수) 11:52",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5SQklHcWVOVWtfeUtHOEthaDh6Q2JPMDQ0c2JKRmh0MWJQUUl1TmxHbmdwOVJkVl90ejlTRnRWYzhKa2RCalpfUUFZelZobnNGTTNSbU8yU2xZTzdfTlVLbkI4bEF6b0dFODZUOFRn0gFwQVVfeXFMTnN4WnNhUkcxNVlnMVhnRms0TmdJRjVEQnB6Zm1SakpyZVM0akNIcXYxMFFxb01QM1hrRklhR2dMc1IzUl9ucG52czBjbENhcEN0SHh5akZsNXh3OG9jbFBOc3dKdlhlS1oxZ0pxOXV0Rg?oc=5",
-          "region": "national"
-        },
-        {
           "title": "해운대백병원, 응급의료기관 평가 최고 A등급…부울경 1위",
-          "source": "뉴스1",
-          "date": "2026.12.30.(수) 11:37",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBIQWxCazBXM0xlTVBsZnp1VzZsRXpvOFVqNEExcXZvYXZmZ1JnNEVRcExURXpfcnpyTmREWlQ3S09FVW40RDJNTG5iYXF4TW5pYS1sMGJvYi11SlNaX3o4?oc=5",
+          "source": "파이낸셜뉴스",
+          "date": "2026.12.30.(수) 11:38",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9EVTJ3UUxCbklDajRsdVFwWXdvNmJDSlFxR28xQXNGNVlKZ0ZaSkhNMFFkTVVBMDJ4RzVYOWhpNUszOTBScVhPdXlwNWVldlRPeVBJNG9ELXR0dw?oc=5",
           "region": "national"
         },
         {
@@ -47,6 +54,13 @@
           "region": "national"
         },
         {
+          "title": "순천시, 성가롤로병원 권역응급의료센터 한시적 중단 안내",
+          "source": "장애인문화복지신문",
+          "date": "2026.12.30.(수) 11:09",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9QZktyVGI0Xzd3TS1EQzM5bi1LZ3p3MXliQjJ1ZVZKSHZhOEVQNVR0NXpOLUY0NEpMN3VOS0JSQnl1bUlhVFRpZC1wTnFtYTVacUE2WFZGZWttN2p4SUhRbVlNdVY0bC1yWHlR0gFvQVVfeXFMUEtkRHBFM0U1NEs0LXBKOXpKWEcxcmVRa0prNDhTS3NHbzlMM2Jsd1RMYkJkTl9lbngtb05tODg4T0FGa2NfRnJJclZZbV9adWtFZjlSdFhER19URTZIa3lkQ0ZURDQtbmlkbU11bm9J?oc=5",
+          "region": "national"
+        },
+        {
           "title": "해운대백병원, 응급의료기관 평가 부울경 1위·전국 5위",
           "source": "메드월드뉴스",
           "date": "2026.12.30.(수) 09:28",
@@ -54,10 +68,24 @@
           "region": "national"
         },
         {
+          "title": "근로복지공단 안산병원, 2026년 응급의료기관 평가 ‘최우수 A등급’",
+          "source": "재활뉴스",
+          "date": "2026.12.30.(수) 08:57",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBFZ2dMMlFycmh0TGtNa0lfcTJSaFZuUHZ6NEhRM3BLWDZqcGFwWlBpaExMd3dkbDN5OHk4MzFTSlZ2RXpyMjFiNnpSckRvS2s4amE4c05qaXNybHNsTGFaeGx0S1djOVZnckVj?oc=5",
+          "region": "national"
+        },
+        {
           "title": "해운대백병원, 응급의료 평가 전국 5위·부울경 1위",
           "source": "간호사신문",
           "date": "2026.12.30.(수) 08:51",
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBxRGJTMlhrVDRycHBmSjVXME5KLWc2bS12T3FncG1DNHdPWEx4R3doUDFQSjU4Y19kSXp1cl9aWXNWcDlJdm1BdXdBNFhOX1BnNTNxNG1sbEVaVGFKM2k5amJJRVJCRHBsSkdLbDl3?oc=5",
+          "region": "national"
+        },
+        {
+          "title": "원광대학교병원, 제6기 상급종합병원 재지정… 6회 연속 지정 쾌거",
+          "source": "뉴스21 통신",
+          "date": "2026.12.29.(화) 21:35",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE80Y3NDcmt1c25LQTZwTUlYQ2JmdS1pcHdybnBFbjBON0VBTk9LcE53b2h5ZUhCY3ZMUURSeHhkeVYtWU92ZzFneVY3Q2VUeXduLTMxWmRn?oc=5",
           "region": "national"
         },
         {
@@ -82,6 +110,13 @@
           "region": "national"
         },
         {
+          "title": "순천향대 부천병원, 응급의료체계 강화 유공 ‘경기도지사 표창’ 수상",
+          "source": "부천포커스",
+          "date": "2026.12.28.(월) 22:34",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9rZXBuNUZXSXV3ZjFnU085Yk9Od3FEQ056UG15TFNKeUgzX3VfaGRQd2o5T1BWczZZaGF6dngxRjl4MkpHY3pVVXFxS3NHSVhPT3JwUnN4cll5RGpRQks2ajJfSnQ4RTlJZXc?oc=5",
+          "region": "national"
+        },
+        {
           "title": "순천향대부천병원, 지역 응급환자 치료 앞장…경기도지사 표창",
           "source": "헬스경향",
           "date": "2026.12.28.(월) 16:48",
@@ -93,55 +128,6 @@
           "source": "전북도민일보",
           "date": "2026.12.28.(월) 15:52",
           "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQcmx4UEJKcmdtRktab3c4Q3J5NE92cEtuUlZlUkVhRzMwbWM2UXFzWDFGdm01RXR5cDBtd0hHblktX0RhMkc4V296SUduSm1IUlR1eERYZVl1ejU2NGlPVXdqSkxYSzFmNlpQZ01NV0RKR3hKU3hpejVVblB5bXl1aXlIcVFiZw?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "순천향대 부천병원, 지역 응급의료 기여 '경기도지사 표창'",
-          "source": "뉴시스",
-          "date": "2026.12.28.(월) 14:11",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1pcGxudkY5XzdibDJhSXV3TEMwdVg5TFZDdnFvX0RYTEQzaFlON0RmdjhJYXZBV19VeVdXaEowVmRaVVZzY2xseXh1SmhNS0lmOE1BVVRpaUxKbm5ibms3U9IBeEFVX3lxTE5hUnlyR1dLVHl5aE5xTkJhMm9VeHpfMUxGSTR0TW9GN2ZubWNJT0Jta2lOUDhuTjRfWEYwMVZSd0JrUFRQdVlWMEFUbU5pV3RKREFEM3JvWUJwaDFVTVQtUnQtWHdNMm1Hb213OWxmcGRRQUpZNjFYOQ?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "전북대병원 김소은·윤재철 교수, 응급·재난의료 '장관 표창'",
-          "source": "뉴시스",
-          "date": "2026.12.28.(월) 14:10",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE41MTEwZzIybklDOGI4VlE1aDVuSWRlNnhkLUNFbUQ3eEMtQzF5N3lHYWhhM2RaeHBvRGFyakt2UC1GZFdMMWZETmdmTEQxZ1AtYTk5TjBmWnBNNThKTHNsb9IBeEFVX3lxTFBJYjZ5WTB1c1JPVUxzZmVMS2FsazVKYjllMGQ1dHMxbW52a2wzUnJnZERxQXlHV1RTMFVScUdydlhReTQxNUNUNmw1d1BaWl9TY2VfR3g4NmlCa3lmSzg2WWRVUEt2X2dkTC1kSmg0TVl6a0RsMUU4UQ?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "순천향대 부천병원, 응급의료 유공 ‘경기도지사 표창’ 수상",
-          "source": "MEDI:GATE NEWS",
-          "date": "2026.12.28.(월) 14:04",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBXcUdmeklsWVJkczdYRzV1REU2TXR1emUzendFbVdGN29vS2J2QWNmbmtWa1B0ZG11TEg2SGNaNWplMG42VTNkM3AtVFNtdFdwNXBaWFdONA?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "전북대병원 김소은·윤재철 교수, 응급·재난의료 발전 기여 '장관 표창'",
-          "source": "뉴스1",
-          "date": "2026.12.28.(월) 13:43",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ReUJydU9hb0RfOWk4NHVjRG1VT3dGNUxaWjY1TkJ6S3VEODAyd0w5cVpDbVotRWFQbHc1RUZTNVlGLUpqRG0zazV0QllSYVZXRkk2YQ?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "원광대학교병원, 제6기 상급종합병원 6회 연속 지정",
-          "source": "메디포뉴스",
-          "date": "2026.12.28.(월) 12:03",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1iTzgtZHdBdVVCcXQ3WHZKY1pQVkJNYnVNZXVvY1N5QWpQRldQTzcwTnBpVm5aQzNKQlI2bG13bzRxQ1Y0Vi0tQ00tSTVkT2ZvVXhhWVMyQWNQY0tYTkZYMmZuY3Q?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "순천향대 부천병원, 응급의료체계 강화 유공 ‘경기도지사 표창’ 수상",
-          "source": "내외뉴스통신",
-          "date": "2026.12.28.(월) 11:42",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9aeUtCMlBXYl9kTDNzSHBMUW11Y3BFZEk3WFdUaGZsbmlnUThPT29GaHM2WkZmaGc0ZkM0c3VBSHpuVEdhS09nS01nU2dxd0VWTXBSTU9OeDVWcWFoeUFDc212ZndTQ2IzTy1iY3VQMlDSAXBBVV95cUxPWnlLQjJQV2JfZEwzc0hwTFFtdWNwRWRJN1hXVGhmbG5pZ1E4T09vRmhzNlpGZmhnNGZDNHN1QUh6blRHYUtPZ0tNZ1NncXdFVk1wUk1PTng1VnFhaHlBQ3NtdmZ3U0NiM08tYmN1UDJQ?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "순천향대 부천병원, 응급의료체계 강화 공로 경기도지사 표창 수상",
-          "source": "저널25방송",
-          "date": "2026.12.28.(월) 11:41",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5mTGk4S0N1amE5YWhSTmh3SmY3WGZPaXFGMV9WeG5qOV9YTndiaTVjbHhRUHAxUjlQLUVma3MxZ0FPZnp3bUhuaGI1bENHNnpMUDdRYzFVYk1nSHc0SUVxdlgycUtpaVdIY0lqXw?oc=5",
           "region": "national"
         }
       ],
@@ -155,6 +141,13 @@
     "disaster": {
       "label": "재난의료",
       "items": [
+        {
+          "title": "고흥군, 재난대응 안전한국훈련 5년 연속 우수기관 선정",
+          "source": "중앙이코노미뉴스",
+          "date": "2026.12.31.(목) 12:36",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9QMkhOd01oQjAxdnRQRE5KR3NGNFotYmdfRUNfZGxkQmZxMUtJc1JrQVAtZ0VJc0kzcDFVblRNOUNGdWI4NEJwaVpMSVgwa1BkNWFKVjRSbTVzdG5hQU1PNEJBaUxpbUdyck9ScXl4QnBFdw?oc=5",
+          "region": "national"
+        },
         {
           "title": "후에 중앙 병원의 이중 재난 대응 역량 강화",
           "source": "Vietnam.vn",
@@ -219,80 +212,10 @@
           "region": "national"
         },
         {
-          "title": "전북대병원 응급의학과 김소은·윤재철 교수, 보건복지부장관 표창",
-          "source": "전라일보",
-          "date": "2026.12.28.(월) 17:34",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBFaG9vaUthbXZDb056STYta1hka3RxbHo2SVpvTkRGb1U4bUR0UTAycjdLdlBrOTl0MGRtM0ZfN0xoMW9rall1akhOSGF6a3d4cGpnZC0tYWRyVG84VUxWWTJ6NkF3TC1NV3pZbzRyMVrSAXBBVV95cUxQRWhvb2lLYW12Q29Oekk2LWtYZGt0cWx6Nklab05ERm9VOG1EdFEwMnI3S3ZQazk5dDBkbTNGXzdMaDFva2pZdWpITkhhemt3eHBqZ2QtLWFkclRvOFVMVlkyejZBd0wtTVd6WW80cjFa?oc=5",
-          "region": "national"
-        },
-        {
           "title": "전북대학교병원 김소은·윤재철 교수, 보건복지부장관 표창 수상",
           "source": "전북도민일보",
           "date": "2026.12.28.(월) 15:52",
           "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQcmx4UEJKcmdtRktab3c4Q3J5NE92cEtuUlZlUkVhRzMwbWM2UXFzWDFGdm01RXR5cDBtd0hHblktX0RhMkc4V296SUduSm1IUlR1eERYZVl1ejU2NGlPVXdqSkxYSzFmNlpQZ01NV0RKR3hKU3hpejVVblB5bXl1aXlIcVFiZw?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "전북대병원 김소은·윤재철 교수, 보건복지부장관 표창",
-          "source": "전민일보",
-          "date": "2026.12.28.(월) 15:19",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBpRGRNY1lYRWNWVzJXSDM3LWJSQkVjWGdUa3p0WWRpcXF6UkZ1anlJZmJ3ZFZxU0d6d1VsSlVGS0VkY0xaazgxdWRkQkJkVElkbGdfUEZuYVBKQkxlUUpEODgycEJGUQ?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "전북대병원 김소은·윤재철 교수, 응급·재난의료 성과로 장관 표창",
-          "source": "전북제일신문",
-          "date": "2026.12.28.(월) 14:15",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE13M2M1U3pyZmZQWUVvWVkzenFVV29oaV9vdGRxeEJRN0p5R0gydDZNTWExbC1MRUJRLW9zbk1iakdiV1ZIbFhScDQ3M2F5ZENMRC1fWE9HTFNDaVgyVTJfQXQ5U21qcU5GVlE?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "전북대병원 김소은·윤재철 교수, 응급·재난의료 '장관 표창'",
-          "source": "뉴시스",
-          "date": "2026.12.28.(월) 14:10",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE41MTEwZzIybklDOGI4VlE1aDVuSWRlNnhkLUNFbUQ3eEMtQzF5N3lHYWhhM2RaeHBvRGFyakt2UC1GZFdMMWZETmdmTEQxZ1AtYTk5TjBmWnBNNThKTHNsb9IBeEFVX3lxTFBJYjZ5WTB1c1JPVUxzZmVMS2FsazVKYjllMGQ1dHMxbW52a2wzUnJnZERxQXlHV1RTMFVScUdydlhReTQxNUNUNmw1d1BaWl9TY2VfR3g4NmlCa3lmSzg2WWRVUEt2X2dkTC1kSmg0TVl6a0RsMUU4UQ?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "전북대병원 김소은·윤재철 교수, 응급·재난의료 발전 기여 '장관 표창'",
-          "source": "뉴스1",
-          "date": "2026.12.28.(월) 13:43",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ReUJydU9hb0RfOWk4NHVjRG1VT3dGNUxaWjY1TkJ6S3VEODAyd0w5cVpDbVotRWFQbHc1RUZTNVlGLUpqRG0zazV0QllSYVZXRkk2YQ?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "[동정]보건복지부 장관 표창 받아",
-          "source": "병원신문",
-          "date": "2026.12.28.(월) 12:57",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE13OEUwei1pRU9UVjNnVGxicWExSWtKY2tWN2dtNnYxY0FLTXlwWEgtdXJYdnlMSWxRZklXbXJrdHF6UFIyY0lwQVdONnVTVGtCX1A4S3lWblphU3otal9lNGhyMUxmT0c0S2c?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "'전국 TOP 3' 전북대병원, 응급·재난의료 장관 표창 '2관왕'",
-          "source": "프레시안",
-          "date": "2026.12.28.(월) 11:29",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9pcTVNR1JDenh6NG1YYXBYcnNlUzVsTExPVVhpbWxCV3pJVzZQQXBUaGtMTmZXQ3M3M2tqTEFsd3huckhwVkFSZEtVTGJvQWJfQlQ0MDdQR1FpUGVjMlNsNkNQYVJpbWZiRFNz?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "전북대병원 김소은·윤재철, '응급·재난의료 기여' 장관 표창",
-          "source": "연합뉴스",
-          "date": "2026.12.28.(월) 10:34",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE14aEZLWEF1NURjTUVNUjl2ZWJGMmFBVEpyQ19TMjdCZVJ1U2FwVHA1R1JXLTZmNFQ5ZXJneGpVTTVlN1R5WjRNYndlNHpxamRqVC1PRlVmc29ocE3SAWBBVV95cUxQNm9DZmcwRlpnZjc5T01DNXF4djBjYU1mV05hYkRHcXc4b0pMRlVUdVlRalZJbTJtUVNkOGJuY2txMjZoSXN2WnVvQjdLX1p3Q3hVS0Raa0lRMm1ka0gtbV8?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "전북대병원 '응급ㆍ재난의료 역량' 입증",
-          "source": "브레이크뉴스",
-          "date": "2026.12.28.(월) 10:30",
-          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1fSU44YVFPajVMZWxPY3dzVldDSVg0V0ZfdVJDMHhvN0RrS0l6UTZkWGlDSzhRYmlvTXNHemxNaHUxdw?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "전북대병원 김소은·윤재철 교수, 보건복지부장관 표창 수상",
-          "source": "투데이안",
-          "date": "2026.12.28.(월) 10:14",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1UWmRYbldVWTRkZlpEOFBfeGdOdl96ZWdERHFkNEZnZUg4UEFWT19OTlZ0dkdVdi1LZDA3ZS1ndVFQcks0dUxtcko2b3drZVRMMVMtVGdBOGN3NGhkMHUzeEYtcHNZNklUb1E?oc=5",
           "region": "national"
         }
       ],
@@ -315,10 +238,38 @@
       "label": "기타",
       "items": [
         {
+          "title": "빵 340개 굽고 2200만원 기탁…애큐온저축은행, 고립 가구 돌봄 확대",
+          "source": "뉴스탭",
+          "date": "2026.12.31.(목) 11:58",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAtMlZFbTJaM2ZkLTEyakRVOUd5SXpITzhsYTUwZ2ZXU3JPWUtOUkYwczVidDVyY1NjX2puRHNPck15RFlkTWg4d2VXNHFhVzMwR1dmVmExVGxkemt0My1CenZ3M1ZHWHp3Q2hGbg?oc=5",
+          "region": "national"
+        },
+        {
+          "title": "다이호앙 면의 경찰관들은 지역사회를 위해 자발적인 헌혈에 적극적으로 참여하고 있습니다.",
+          "source": "Vietnam.vn",
+          "date": "2026.12.31.(목) 09:54",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcThEai1jVjBybmJ1eVVRNmR5SEtnVUpvelZEcVQ2SmtfTzUzNU1DdHNOaFFrdnlXZXBhVDdYRThTY3gxMjlmWUZXeHA3VldpX3pHU01aQzFpcVg2amROd0o1U2xPSzYweEs0VWhQVUwyOG83eEJCeEhLYURWTkIzRGY0YTNVdFhjUkMtT0dEN0lzcGQzX3FiVnIxWlFackE?oc=5",
+          "region": "national"
+        },
+        {
+          "title": "충남 심폐소생술 시행률 60%↑…소방안전교육 참여 55만명 최다",
+          "source": "연합뉴스",
+          "date": "2026.12.31.(목) 09:22",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5NblRkRFRTTTJSQkw1dDZkcUMtVy1PU3I2MUc3bkZxbUtDTVBZNmtBU29BMHlCNUZ5WTM1ZE1HYXRhM1I3UGpkTkR4UWlHY3l0Y0tLdF84RlpXMHfSAWBBVV95cUxNLUN6X1BDY1I1dm5JYWg5eU1Xb2dPNWl6bTFENDlKU29RbGYxRzQyX0s5RzRWeUhaWkZ0TllwRXphY3Q2V3NzbVdDUHY3ZUt6Yi1rVDkzX0tGOWxYUk1SYkY?oc=5",
+          "region": "national"
+        },
+        {
           "title": "바오안 병동은 2026년까지 323단위의 혈액을 확보하는 것을 목표로 하고 있습니다.",
           "source": "Vietnam.vn",
           "date": "2026.12.31.(목) 00:16",
           "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTnp6cmFKcGxlUG1sMV9uekFSdkhhaHJRWGtZWUhpamFzUy1XZ05LWWhuamltNjBtcjRJOVI1UGp0NVVkOEZzc19ndFREWDdzVWdjcmVnOXFWWVpoUmJzOWlyX052NHJoQUVtTE9TNFNYMXVvZUt3Z3Y4dGpOaGx3Sktra1ZCdw?oc=5",
+          "region": "national"
+        },
+        {
+          "title": "출근길 심폐소생술로 생명 살린 버스기사들",
+          "source": "서울신문",
+          "date": "2026.12.30.(수) 23:24",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9mV2VvVkE2RkVQMmZ2Q1NQOTNaRGotN01TNnpSYXBZandSMENWQkZNQjZySE43dkVucHlnN1VnQkk2TFBldFlTSlVoX1czUDdHeExGeUVWWUZTMjk3V3JjY3dzbzFJT3hUNXZmZkRMZw?oc=5",
           "region": "national"
         },
         {
@@ -357,13 +308,6 @@
           "region": "national"
         },
         {
-          "title": "꽝응아이는 자발적 헌혈 운동에서 뛰어난 공헌을 한 단체와 개인을 기리는 상입니다.",
-          "source": "Vietnam.vn",
-          "date": "2026.12.30.(수) 18:29",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMnU2d1Fqd0pUSG1wU2ZWN1lnZDdnUjR5bzR3Y2Z5YWhzSmRwT01pUHhXY0UtWHN2M3ZSMGMtbjBobmpMdU4xWW5TYmZYNHJpYVBmcWlvTzI3ay1hXzRUX2ZSWDR1RF9SMWpYaHZralJuNDJYdEtoT1NXbjhEMWZ6dkpsaVItdnlUVDJhOGdQcDVVU1RScXNlWWU5TEcwRFZsUktoREtyVTRTQWFNeW51VzFKZw?oc=5",
-          "region": "national"
-        },
-        {
           "title": "[제보] 갑자기 쓰러진 승객 살린 버스기사…침착한 응급처치 빛났다",
           "source": "연합뉴스",
           "date": "2026.12.30.(수) 17:30",
@@ -382,6 +326,13 @@
           "source": "매일경제",
           "date": "2026.12.30.(수) 17:11",
           "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE40aEVHWXpjRnl0Z3lZd1RnalZaZHFqWGFpcTZBQnJjTUNmTGtWdEE2TjNXRkUxc0I5UmxfcWtoelJGQ2tkd3c?oc=5",
+          "region": "national"
+        },
+        {
+          "title": "“좋은 귀감 될 것”...엔하이픈 성훈, 통일부장관상 받았다",
+          "source": "매일경제",
+          "date": "2026.12.30.(수) 17:09",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5scmY3bE1PTVRnNzJlNGpXRlRnZGRYd0xEWVJURGRkZlo2X2lRQnQtbDZyZ2p1a0RBWWEwMlhYSzdZUGptSkE?oc=5",
           "region": "national"
         },
         {
@@ -424,13 +375,6 @@
           "source": "미주중앙일보",
           "date": "2026.12.30.(수) 14:05",
           "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9lVlMtdzZEVWt1d3g4ZUJSZlFRS0tnRXVfb29TekRUUDVwQjVEQmZpMkR0NUFGZi05aUZXdUxzTEpmd0V6MUNVWTdfbXJTV25JUjVwR3hQSzJfOTM5SzBvS2p3?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "권영진 의원 “의소대원 임명 시 범죄경력 검증 강화해야”:FPN Daily",
-          "source": "소방방재신문",
-          "date": "2026.12.30.(수) 13:20",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPeHVPNHpEWXcyM3FldnN4VGszX3otbnc4RF9RVDNwc0tRWl9wa3piOC1yWkFMaU55MkQ0U0JaNFdJMHFRdzlqY2tiRVowYlVObkg2WjlDN21FMWpmUEZncGNGa0VscmRTWGdQQlF4U2pWdTV5ZlNVaTZ1QTNmUF9FNTFDSzZpNjNOS1lWNW5QV1RKZFFtRkVJS19oYzhKdDl6WHFjSTJwU3dZcFVZWUhVZXAzeUs4cmhiZWRKaXUyTDkwUDg3M3RqcWJnWHM?oc=5",
           "region": "national"
         },
         {
@@ -501,27 +445,6 @@
           "source": "서울Pn",
           "date": "2026.12.29.(화) 17:41",
           "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBGUV8wSUtqWXRkYWtSaWxocXZWRkhleDVSeG9oUkNUQkRFVUtESDJuWXBWSi14eXQ4eWhUZXVDYld6Qmt1dTVUZFdnSGJnU0Zwbmt1XzROQTdhZ0ZCRjREWkN4WkdYenpKUFBfYXBYNGpyRVFhbjBCemo4WQ?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "금천소방서, 시민 유공자에 하트 세이버 인증서 수여",
-          "source": "소방방재신문",
-          "date": "2026.12.29.(화) 16:41",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1ZM3l6Z3FSVGlUWllEdVlEUXdGWldRQTA3UnhyUlR0N2FrY1hwZC04N2QzWnZjM0E3cGt6ZzEtZ1gwWF9wZ0E?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "동국대 WISE캠퍼스, 울산혈액원 관할 대학 헌혈 실적 1위",
-          "source": "경북일보",
-          "date": "2026.12.29.(화) 16:39",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBuSm1qblE1VWU4bWE3b25pMWlydEVZenpSUXg1V2dTTHdTc0d4Z1dDQzNsdWlKNFd0RXAxT25TaFZtTE5sR2ZmNVpFd2Y0ZmpCZXNwYkJUS1dVdmhQQW1FSTJHVlR0eVZ5SGlCRVBhVQ?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "마포소방서, 지역아동센터 대상 찾아가는 소방안전교육 운영",
-          "source": "소방방재신문",
-          "date": "2026.12.29.(화) 16:30",
-          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1aQ2hRV0hqVFZoRk9MSzFWQnY4N3RMVVlzTjhKYnlXN2s5N0p0NF9tTk1zVkN3RWxadkRFdDd3Rks5elJ6?oc=5",
           "region": "national"
         }
       ],
