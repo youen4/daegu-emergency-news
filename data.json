@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T07:10:51.869163+00:00",
+  "generatedAt": "2027-01-01T17:34:02.260579+00:00",
   "categories": {
     "emergency_general": {
       "label": "응급의료 일반",
@@ -37,6 +37,20 @@
           "source": "메디칼타임즈",
           "date": "2026.12.31.(목) 17:42",
           "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ZZDJEYmlRQ0kydC1pQzJkZUxWZGRFQVl5Y20zY1k0enRFRGhYRmVQZUNYNW1QR3FRVnlsVHJuNHo5U0ZqTlEtb3RYZ1lNTjJfWHIzTGxlcmpKdWRldVVsc0Rja2RoR216SnZwZnJLUmp2Zw?oc=5",
+          "region": "national"
+        },
+        {
+          "title": "필수의료 배상보험 지원 확대…의료사고 안전망 강화",
+          "source": "보험매일",
+          "date": "2026.12.31.(목) 12:32",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9uZU1YNWdpLTY0M1p6bmhoVlN6RmVvVHdLN1phZ3BYNVkyRnNhd3R0OWc2dVl2blNUV0Q1dk05NG9IRzUyN05Wdjd0VmM0VG5WVVRaMV9FUmMwQ2MwY0FxdEtrUUtnbVNl?oc=5",
+          "region": "national"
+        },
+        {
+          "title": "대한의료법인연합회, ‘응급콜AI’ 공동구매 협약 체결",
+          "source": "병원신문",
+          "date": "2026.12.31.(목) 11:43",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE40bDhUek11aUxzRXRHVWZCckhJbTY5S3Jtdjhabl9yb01hekVBY25UOTJYa0dhUVJad1FaMV9lT1lvNTZoMVRwUmFtb09xTUVvX0xQN19TNFlUZk9EazVpNXo2bmVJSmg5emc?oc=5",
           "region": "national"
         },
         {
@@ -89,17 +103,17 @@
           "region": "national"
         },
         {
+          "title": "근로복지공단 안산병원, 2026년 응급의료기관 평가 ‘최우수 A등급’",
+          "source": "재활뉴스",
+          "date": "2026.12.30.(수) 08:57",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBFZ2dMMlFycmh0TGtNa0lfcTJSaFZuUHZ6NEhRM3BLWDZqcGFwWlBpaExMd3dkbDN5OHk4MzFTSlZ2RXpyMjFiNnpSckRvS2s4amE4c05qaXNybHNsTGFaeGx0S1djOVZnckVj?oc=5",
+          "region": "national"
+        },
+        {
           "title": "해운대백병원, 응급의료 평가 전국 5위·부울경 1위",
           "source": "간호사신문",
           "date": "2026.12.30.(수) 08:51",
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBxRGJTMlhrVDRycHBmSjVXME5KLWc2bS12T3FncG1DNHdPWEx4R3doUDFQSjU4Y19kSXp1cl9aWXNWcDlJdm1BdXdBNFhOX1BnNTNxNG1sbEVaVGFKM2k5amJJRVJCRHBsSkdLbDl3?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "응급의료 평가 A등급 128곳…병원장들이 꼽은 비결은 ‘원팀·최종치료’",
-          "source": "https://www.medicalworldnews.co.kr/",
-          "date": "2026.12.29.(화) 17:01",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE43anFTT2Y2QWRwcmhpSmxBSVhLcmctbnhGZnRYTzF0WW9KdFBIYmlqbzZXNkoxVmg1Qmd6YVJ1aGdRTjZnSzJUazNJN1Z5ZXlLTGpERGJxSGwwYnBnak93dkg4b083UThVVlhXRG9SeHI?oc=5",
           "region": "national"
         }
       ],
@@ -114,6 +128,13 @@
       "label": "재난의료",
       "items": [
         {
+          "title": "보령시, 시민 삶 곳곳에서 인정받았다... 각종 평가서 43건 수상",
+          "source": "엠뉴스",
+          "date": "2026.12.31.(목) 20:58",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1IQlFZbnR6dzM1ZEpWdW1DXzgwakxmcVY2djBOLWlQZEhJd2ZWQ0E2WV94M0Fna1E2dWJYUjdNQTI2QzdLYjRQakxmTkF4QVZWOE9aWi1EYzl1Y1JhVmY5cE5lZHZHZms?oc=5",
+          "region": "national"
+        },
+        {
           "title": "고흥군, 재난대응 안전한국훈련 5년 연속 우수기관 선정",
           "source": "중앙이코노미뉴스",
           "date": "2026.12.31.(목) 12:36",
@@ -121,17 +142,10 @@
           "region": "national"
         },
         {
-          "title": "보령시, 시민 삶 곳곳에서 인정받았다... 각종 평가서 43건 수상",
-          "source": "중부시사신문",
-          "date": "2026.12.31.(목) 09:10",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE04N0J6NWZIS3ptRGl2VjN1NHRfWTI4MVBoYTFFLXVXN1hDSjlpM3BXY3ZBQi1RS1F2NDRtUmU2Z1lKd1B0UFNKc3BjS0tmS1E1bEo4WFVkUlI2U0RCWVJGQUh6RQ?oc=5",
-          "region": "national"
-        },
-        {
           "title": "주차로봇부터 이동형 병원까지…국토부, 규제특례 29건 승인",
           "source": "노컷뉴스",
           "date": "2026.12.30.(수) 15:00",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA1elc4Y2NjZXYtMlJ5MGRCa2VMNm43NGYtRnZhb0ZEZ09ORExvRzFqZENhWTNkQWFsc290dVdnT3lsZ3pScDJuU3lpZnRzajJaZEhjUA?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9OejFkOHhmQkE4eXlGZ0Y2Ry1TQ20tTWVCcWRBOU00a1hibGxNMXNhcnlUbjFBRVRWbUNTenBKcXphNF9kSmdzbGpTV0otM291OTVBSlViOEk?oc=5",
           "region": "national"
         },
         {
@@ -146,41 +160,6 @@
           "source": "Vietnam.vn",
           "date": "2026.12.30.(수) 08:44",
           "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWVpjeUNwYVh5UzNNTy1POXduRnZnLU1PYXBxelJMbElhNHoxblhPSlVQMHJYbUFlSEt2ZklsaTk5T294ODVaVjl5TTh4SW5DcTZhQ1VGUGdkaFlQQU9hN29qTW52MlRCLVk3dFUtTjQycmt4Ukd0YXRpZ2NxY0swX2h0RGhydw?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "후에 중앙 병원의 이중 재난 대응 역량 강화",
-          "source": "Vietnam.vn",
-          "date": "2026.12.29.(화) 23:46",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRDRVYks2Y1pvaGVPWm5sd0VsRkZ1RFhsZ0dta1VQUV9TNjF4TEhLMXhBYUJkcDhEbHRLT2pvc01FWHlfZEZYX3dFRzhjY2FEdmZKdllpcFp0Unk2N2ptU19EVnh4eDA2M0xJNlNOR3R5Y01uekEtSWIzeURJRTZyV2U0aVg3WmVKN3dHaVczTkl6eFYzcUhSTA?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "이중 재난 시나리오를 가정한 대규모 사상자 ​​대피 훈련.",
-          "source": "Vietnam.vn",
-          "date": "2026.12.29.(화) 22:04",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPczZNWWNYSGstOUV2S0FOUUlKaEVpU3pfcE94YTY2c3RZSk1CcFNZSXBJbElzYVkxVXFpNHpCLUh2U1hqOFJXME1QdHl4bUE0bGZ3NXNxaENwV0pFUHZndEY4RlM3eERQN3VhNjkycGxpNW5Id0ZEYjA2ZXl6dS1FUnFkZHZUVk1hOHc?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "후: 홍수 및 테러 공격 의심 상황에 대응하여 실시된 의료 훈련.",
-          "source": "Vietnam.vn",
-          "date": "2026.12.29.(화) 19:39",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNzJWX3BnUnRDNFNsSnFtelhDOG1FdXFNMUZYRWVPSzJDTVB5Y000ckFqLWtqSm5CU01IbDBZcGRXZXcwMXRvay1FRUMzRWMtOXBVUGZrUFNXQlZNb2dFT3BWUFMtM3NvbTZHVGljWUNEdEpmY3hkUEJfNFYwcFZWYUNWVk9SWU9zS1lBMVFSRlY?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "모든 자연재해 상황에서 안전을 확보하고 의료 지원을 제공합니다.",
-          "source": "Vietnam.vn",
-          "date": "2026.12.29.(화) 17:18",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNd0psMGRBTXN3OE9BdWk2dVFSYWo0YlJndWZNT0dJR19qSUZaZlQ3UTg5bjBzQzkyOFc3OGliSUtaRF82b1FCUUVyMVU3cy1nN1F3ZGFiUE96ZmwteVlWd3BwbXFqNHM3MHhxWHc1ZnJSdllMMlQ4M18zM25mWVBsVHdzOGI2Wmk3MXdOWFFR?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "후에에서는 복합적인 재난 대응 훈련이 진행되고 있습니다.",
-          "source": "Vietnam.vn",
-          "date": "2026.12.29.(화) 17:16",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNOUVQY2NyUVhJaXpJWmdpakRvcjF2OFVXWXpxYnJBRTZ1X1l2WUpndmRKZGpIbVhKY2dxRmZSOThfM09ucjZPQVJINUJRYmhBeEc0VVJyeXdrdHk2OFNaM0YzTkdYSEQyc3JBZjAtdjVTeVB5OE8ta1FBb3VKcTVTZXhB?oc=5",
           "region": "national"
         }
       ],
@@ -202,6 +181,20 @@
     "etc_misc": {
       "label": "기타",
       "items": [
+        {
+          "title": "신년인터뷰·김동수〉 “5·18 시민 헌혈·연대 정신, 기념 넘어 일상 속 실천으로 이어가야”",
+          "source": "전남일보|진일보",
+          "date": "2027.01.02.(토) 00:00",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9oN20taGpZb3NWOWQ1TnQwNl95WXZmR2NTZU9xMmhlYTg4X2V5TXRQQUdMcmNzdDkxWDNncHV6UWJDdkpQck5CbWtlc2ZDQS1OUmZxNDdPbGtPUkpwazMwTUxWSHQ3WTA4bmRPSmc1RQ?oc=5",
+          "region": "national"
+        },
+        {
+          "title": "양산시, ‘천성산 해맞이 행사’ 안전사고 없이 마무리",
+          "source": "뉴스미터",
+          "date": "2027.01.01.(금) 13:27",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE12UUlaR3llZ1R3VzYwOEZGWmFoZWppZ1J1WGZPSHpXeHZVNThKLWprc1IxcUJIUlJselRMcVByMmhvTEdzVEt3dk1rNnVnXy1R?oc=5",
+          "region": "national"
+        },
         {
           "title": "심정지 승객 살리고 안전사고 막은 '지하철 의인' 서울시민 15명",
           "source": "연합뉴스",
@@ -252,10 +245,24 @@
           "region": "national"
         },
         {
+          "title": "꽝응아이성 인민위원회는 2026년 자발적 헌혈 장려에 있어 이룬 성과를 인정받아 표창을 받았다.",
+          "source": "Vietnam.vn",
+          "date": "2026.12.31.(목) 14:20",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUy1HVDdsU25KbHltYnl0M0laQlZJRzA1NkxmVUpmOXFMbEp3M1VLS0c1b0tNX3dZa0hoVXBNSlFJRmFSVGRBZF9qSllMeVdlRTVMdEJxTk5aSV91UzIyUEx0WG1BR3d0SFZvOWtPNHA1T1dZM0RKY1cxYWFwZ1EzM2ktWDBBcGlBQ3dINW1Qc2wwblNaN1IxU2xib3J3YlFjOWtaZXBwbFduMHpEMU44MF91OVNFTC1lT2c?oc=5",
+          "region": "national"
+        },
+        {
           "title": "동작구공단, 소아암 환아에 헌혈증 121매 기부",
           "source": "시정일보",
           "date": "2026.12.31.(목) 14:15",
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9INjhxY3hPbEpwQ1B6Q3REYmFTVzhrMi0xeHR3a1BIWkY1QU5KV3laVE4tUUg1cTZ6MHBpb1M3dWZscndNWGxyektwQlA5by1WRkFKN2hESFpGRlpGUHZQd3RYTUdBaU92bUsw?oc=5",
+          "region": "national"
+        },
+        {
+          "title": "'청소년 교복 행진' 집회서 불거진 사찰 의혹? [뉴스퀘어 2PM]",
+          "source": "YTN",
+          "date": "2026.12.31.(목) 14:13",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBLN1JOQUllTkRiamllRUJFNXVMbjFaeldFeG9LQ3R6aWpfTTBJRGFKby1rMkF4RUt5aTh3dUFVcDVDS19ZSkxiMDlmYndyX1dvWDNxeHItbUNxWnQyV3c?oc=5",
           "region": "national"
         },
         {
@@ -322,13 +329,6 @@
           "region": "national"
         },
         {
-          "title": "엔하이픈 성훈, '대한민국사회공헌대상' 통일부장관상",
-          "source": "뉴시스",
-          "date": "2026.12.30.(수) 19:40",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9XclZRRDVBRUhINzA2cTZIa0hlYXAtQnVTdFVFbG5rTTVnMmg1WGt2OGlfeVZZa09zV3Rqd1NRa0diTjZ5UnlRclFta1hNSF9xbkdma0VOa2xlX09yZ0sxYtIBeEFVX3lxTE4tUG1BYi1VSVFpX3pUMDNGaUVUd0syS3o3eHJxYzB0TW5McjBIb19XV0I1M1BoeXFEUER6VmMwZGYybk1CQlpDclRHQjEyZk90SUl6QmZUTDU2Si1PdGtpajJnOU1HbVVQN1UtWnQzOXNacWZVT2pWRg?oc=5",
-          "region": "national"
-        },
-        {
           "title": "엔하이픈 성훈, 통일부장관상 수상…스포츠·헌혈 캠페인 공로 인정",
           "source": "https://www.ppss.kr/",
           "date": "2026.12.30.(수) 19:00",
@@ -343,6 +343,20 @@
           "region": "national"
         },
         {
+          "title": "꽝응아이는 자발적 헌혈 운동에서 뛰어난 공헌을 한 단체와 개인을 기리는 상입니다.",
+          "source": "Vietnam.vn",
+          "date": "2026.12.30.(수) 18:29",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMnU2d1Fqd0pUSG1wU2ZWN1lnZDdnUjR5bzR3Y2Z5YWhzSmRwT01pUHhXY0UtWHN2M3ZSMGMtbjBobmpMdU4xWW5TYmZYNHJpYVBmcWlvTzI3ay1hXzRUX2ZSWDR1RF9SMWpYaHZralJuNDJYdEtoT1NXbjhEMWZ6dkpsaVItdnlUVDJhOGdQcDVVU1RScXNlWWU5TEcwRFZsUktoREtyVTRTQWFNeW51VzFKZw?oc=5",
+          "region": "national"
+        },
+        {
+          "title": "엔하이픈 성훈, 통일부장관상 수상",
+          "source": "bnt뉴스",
+          "date": "2026.12.30.(수) 18:01",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBxRkljeHQ4MXNwZ2NwczdFSjE5RmplcTNaY1I4aEZNOHBqOGs4RFExaWRGV0RmRjdCYnZic2lhbnhBQkZ1ZkxiT3NuS1ZuRmdqRzB2TFo0c2pfVlpGNUM1YUpGUFQ?oc=5",
+          "region": "national"
+        },
+        {
           "title": "완주군, 군청 민원인 주차장서 9일 사랑의 헌혈 캠페인 실시",
           "source": "전북금강일보",
           "date": "2026.12.30.(수) 17:51",
@@ -354,13 +368,6 @@
           "source": "연합뉴스",
           "date": "2026.12.30.(수) 17:48",
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9pWHJIRFNIalYtZTFacTRJRU53Sll3V1R4ZXV0MEpPRUdKazRfV3JHcmsxRkxxVkJKdUFqZERNWFpxTU5ESG5fYjJZcnZUWjhkUjdZVmpKMHdPMFHSAWBBVV95cUxOSGE3bUVENG84d1RUZ0ZDSFJVbWNRdHhvZFo2OTB5b0FYRUlVMDJxYm9OTzYzeHBRWjAxVUs1bFdocmRTbUJ6TDY1emhONTFvUkVRZ29VQ01MTkRHYks4eno?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "엔하이픈 성훈, 통일부장관상 수상…무대 밖 선한 영향력 인정",
-          "source": "ER 이코노믹리뷰",
-          "date": "2026.12.30.(수) 17:45",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE53WS1UcGNIemt4SHAydnNDMnhsMjZpam9feFVyWTFva1BHRkRyNFVGRC12TFY0SDV4S2ZSMmNmQlFsbExTOTRCdHd3TW1mbzJoR3p0WVZEc1BUY1JlQWRQakozdFNPeEszOVYzOQ?oc=5",
           "region": "national"
         },
         {
@@ -382,34 +389,6 @@
           "source": "뉴스핌",
           "date": "2026.12.30.(수) 17:07",
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9TSWtNTXNocnluNUpMZzRfUlpZVTJ5Q3Qwak1JRVUyMTZDV2g4d1pUVnZGdUd0RzRFdnRKYW1aSWpHOUxRNDNjMWktVThoZDdNTTJ4Y2ZkeDdaVTdE?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "엔하이픈 성훈, 대한민국사회공헌대상 통일부장관상",
-          "source": "톱스타뉴스",
-          "date": "2026.12.30.(수) 16:53",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB1LS15cnhRTFB3S0FIb0ZMaE1FWXAzQ3pQMmh5dWEtSEsxZkdzZUktbS1iQjA0OUVSQkVCaWpRak8td1NudEVSVmVpYzhIS1VLRlFURWF5OUZVbFIyTXpuR0hrZnFaRlhNZnpTNlJMRlBZQQ?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "경동대 메디컬캠퍼스, 강원도내 대학 중 헌혈 실적 1위",
-          "source": "강원일보",
-          "date": "2026.12.30.(수) 15:51",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1mWjN2LTZSMUFfZFQ0a0hpTEJXSFRmYWR5c1VaUDhyOF9uMkc5bWFjMm56UW1nWjBzWVllbXozdXhZOXZiblNBbjZNX2tYNEZ3U24yTDlBRm9KaEU?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "대전소방, 하트·브레인·트라우마·베이비세이버 161명 선정",
-          "source": "연합뉴스",
-          "date": "2026.12.30.(수) 15:49",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Wb3JWYjZBRG9IWFlKQWZtdmJSVmtfUEVPMUd2WUNnX0hPcThhYmx1WGdiOGtmLUFDUTZST09RN3dSMVVGaDR2ODhpTWRjek1NdzRXNzB3WENCRUnSAWBBVV95cUxQZDVzNnJxbm5WeFY5dkVhZEM3T1RiWHRNZDg2WElBRHgteXVjYS1ocFlnbEkyUXpSUDVQV0Nwb0VHNFo1M3g5cVVUV2xMYmozcTR6WU11UXhDZWpRNlJLUEE?oc=5",
-          "region": "national"
-        },
-        {
-          "title": "이틀연속 버스기사가 쓰러진 승객 구조…운전대 놓고 CPR(종합)",
-          "source": "연합뉴스",
-          "date": "2026.12.30.(수) 15:19",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9mSS1ISkE5YXJDT3d5R0thMlhlTlVnU2EwQ0lXNGJtMzVMbkZGU2hCSVR5UTdULWVKREtCblZZN0Q2OXVZNGM5QkFUbmZtR2MyYnlXNk9NZElrWW_SAWBBVV95cUxQUTIzMU5Sa1N3c3JUTXBrcWQ0VWVsdS14UDlZeFBVaXhhMlBhSjZPV1MycnVlRTNhdzY1QURnVGFfQW1KekRCbkt6cV9qQ2p2SWEwVjh6clJBMkd3clBvc1Q?oc=5",
           "region": "national"
         }
       ],
